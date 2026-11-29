@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T19:44:07.257959+00:00",
+  "generated_at": "2026-11-29T19:52:21.970503+00:00",
   "item_count": 333,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 4
+    "high": 0,
+    "normal": 5
   },
   "superseded_count": 130,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1305
+        "ms": 1018
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 157083
+        "ms": 75047
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 1,
         "error": null,
-        "ms": 43371
+        "ms": 20139
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 345
+        "ms": 104
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 204
+        "ms": 322
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 33,
         "error": null,
-        "ms": 183
+        "ms": 376
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1051
+        "ms": 1052
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 139
+        "ms": 410
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 388
+        "ms": 730
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 200
+        "ms": 214
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 428
+        "ms": 400
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 254
+        "ms": 88
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 212
+        "ms": 203
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
@@ -865,48 +865,6 @@
       "spoken": "Major fire erupts at a fuel station in Lagos."
     },
     {
-      "title": "France slips into recession: What next for ailing economy as elections loom",
-      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-      "snippet": "France&#039;s national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-      "published_at": "2026-11-29T14:40:04+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 37,
-      "tags": [
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 4.5,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 36,
-        "recency_multiplier": 0.79
-      },
-      "matched": {
-        "oil_macro": [
-          "recession"
-        ],
-        "geography": [
-          "france"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/83cf762f793f851555747f558f15a080d6b8eb2b.mp3",
-      "spoken": "France slips into recession. What next for ailing economy as elections loom."
-    },
-    {
       "title": "Iraq Delays Up to 30 Million Barrels of Crude Oil Shipments",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Delays-Up-to-30-Million-Barrels-of-Crude-Oil-Shipments.html",
       "snippet": "Iraq’s SOMO has delayed loadings of crude oil cargoes to the tune of between 20 and 30 million barrels, according to a Bloomberg report citing unnamed sources. The reason for the delays has not been established yet, but the cargoes were supposed to be loaded this month; now, only some of them will b",
@@ -1119,6 +1077,48 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "France slips into recession: What next for ailing economy as elections loom",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+      "snippet": "France&#039;s national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
+      "published_at": "2026-11-29T14:40:04+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 36,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 4.5,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 36,
+        "recency_multiplier": 0.78
+      },
+      "matched": {
+        "oil_macro": [
+          "recession"
+        ],
+        "geography": [
+          "france"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/83cf762f793f851555747f558f15a080d6b8eb2b.mp3",
+      "spoken": "France slips into recession. What next for ailing economy as elections loom."
     },
     {
       "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
