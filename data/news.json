@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T07:31:03.034857+00:00",
+  "generated_at": "2026-11-30T07:35:49.528718+00:00",
   "item_count": 334,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "normal": 8
   },
   "superseded_count": 128,
@@ -17,95 +17,143 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 805
+        "ms": 970
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 115882
+        "ms": 101862
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 1,
         "error": null,
-        "ms": 2230
+        "ms": 2754
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 233
+        "ms": 65
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 257
+        "ms": 285
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 33,
         "error": null,
-        "ms": 114
+        "ms": 123
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 730
+        "ms": 830
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 96
+        "ms": 107
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 551
+        "ms": 547
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 80
+        "ms": 91
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 252
+        "ms": 238
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 169
+        "ms": 78
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 117
+        "ms": 113
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Corduff Flexgen (FG2) (GU_403680) - GU_403680",
+      "url": "https://umm.nordpoolgroup.com/#/messages/d786ac0b-3b28-48fa-8ad2-9d91dd6ff84c/1",
+      "snippet": "Published: 30.11.2026 08:29:04 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Start up fault Remarks: Start up fault Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel T",
+      "published_at": "2026-11-30T07:29:04+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 70,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 74.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned",
+          "fault"
+        ],
+        "unplanned": [
+          "unplanned",
+          "fault",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-11-29T17:35:30+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/65c1ff9be5ee57cc823164bc76073c1954a9f15c.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Corduff Flexgen, FG2, GU_403680, GU_403680."
+    },
     {
       "title": "Enagas: Musel LNG terminal enters Spain’s regulated gas framework",
       "url": "https://lngprime.com/europe/enagas-musel-lng-terminal-enters-spains-regulated-gas-framework/200715/",
@@ -225,7 +273,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 42.1,
-        "recency_multiplier": 0.89
+        "recency_multiplier": 0.88
       },
       "matched": {
         "geopolitics": [
@@ -1480,52 +1528,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Poolbeg Flexgen (PB7) (GU_403620)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/9eb67b86-564d-415b-b95b-7111643c75c6/1",
-      "snippet": "Published: 29.11.2026 18:46:58 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Software issues. Remarks: Software issues. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fu",
-      "published_at": "2026-11-29T17:46:58+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 35,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.41
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [],
-      "first_seen_at": "2026-11-29T17:35:30+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9bfec73adfd29a1ec501a95ac72e300bebeb6e44.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Poolbeg Flexgen, PB7, GU_403620."
     },
     {
       "title": "Why is Israel celebrating Costa Rica’s ban on Francesca Albanese?",
@@ -4090,8 +4092,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 13,
-      "thread_started_at": "2026-11-16T07:30:00+00:00"
+      "update_count": 12,
+      "thread_started_at": "2026-11-17T06:55:26+00:00"
     },
     {
       "title": "India busts cyberfraud and trafficking network rescuing 164 foreigners",
