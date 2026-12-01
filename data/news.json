@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T20:40:03.436134+00:00",
-  "item_count": 338,
+  "generated_at": "2026-12-01T05:59:20.688863+00:00",
+  "item_count": 336,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 8
+    "high": 0,
+    "normal": 9
   },
-  "superseded_count": 124,
+  "superseded_count": 120,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,252 +17,185 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1393
+        "ms": 974
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 227656
+        "ms": 80665
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3415
+        "ms": 3251
       },
       {
         "id": "ofgem",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "error": null,
-        "ms": 45
+        "ms": 373
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 516
+        "ms": 205
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 34,
         "error": null,
-        "ms": 216
+        "ms": 142
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1543
+        "ms": 713
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 84
+        "ms": 128
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 918
+        "ms": 598
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 270
+        "ms": 93
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 468
+        "ms": 431
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 28,
+        "count": 29,
         "error": null,
-        "ms": 294
+        "ms": 222
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 240
+        "ms": 88
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Dublin Bay - GU_400500 (DB1)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/0c3ee6d2-74e8-4848-86c2-fe32914702e8/2",
-      "snippet": "Published: 30.11.2026 21:06:10 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Unit tripped Remarks: Unit tripped Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel Type ",
-      "published_at": "2026-11-30T20:06:10+00:00",
+      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+      "snippet": "Foreign minister says Canada&#039;s trade portal was temporarily suspended following a security breach.",
+      "published_at": "2026-12-01T04:01:01+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 63,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 62.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "offline",
+          "suspended"
+        ],
+        "unplanned": [
+          "suspended"
+        ],
+        "urgency": [
+          "suspended"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/04711686ebcc542010873e045afccf0c23fb2530.mp3",
+      "spoken": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks."
+    },
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Ringhals block 4",
+      "url": "https://umm.nordpoolgroup.com/#/messages/3948e79d-0ec2-49db-a87d-c55f506bc461/1",
+      "snippet": "Published: 30.11.2026 22:09:26 Publisher: Ringhals AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Power reduction due to seal leakage. Remarks: Start power decrease 01.12.2026 at 00.00.&#xa; Production Units Unit Name Unit EIC Area Installed C",
+      "published_at": "2026-11-30T21:09:26+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 68,
+      "score": 47,
       "tags": [
-        "supply_disruption",
-        "nuclear"
+        "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 12.8,
+        "themes": 8.4,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 70.7,
-        "recency_multiplier": 1
+        "raw": 66.3,
+        "recency_multiplier": 0.59
       },
       "matched": {
         "supply_disruption": [
           "unplanned"
         ],
-        "nuclear": [
-          "tripped"
-        ],
         "unplanned": [
           "unplanned",
-          "failure",
-          "tripped"
+          "failure"
         ],
         "urgency": [
           "unplanned"
         ]
       },
-      "duplicate_count": 4,
+      "duplicate_count": 3,
       "also_reported_by": [],
-      "first_seen_at": "2026-11-30T08:40:57+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/98625355a6846a3e31cf3d797baeb2ee788a6064.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Dublin Bay, GU_400500, DB1."
-    },
-    {
-      "title": "Japan Expects Little Change in Middle East Crude Share for 2027",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
-      "snippet": "Japan is not expected to change the share of Middle Eastern crude term supplies in 2027 compared to 2026, despite the Iran war and the disruption to oil supply. Japan, a major oil and LNG importer, earlier this year scrambled to secure supplies after the Strait of Hormuz disruption hit deliveries an",
-      "published_at": "2026-11-30T16:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 55,
-      "tags": [
-        "geopolitics",
-        "supply_disruption",
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 34.1,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 58.8,
-        "recency_multiplier": 0.85
-      },
-      "matched": {
-        "geopolitics": [
-          "war",
-          "strait of hormuz"
-        ],
-        "supply_disruption": [
-          "disruption"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "oil_macro": [
-          "crude"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-11-24T10:35:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21b3c6a924394580dcf371ef25cc2835c57365e5.mp3",
-      "spoken": "Update. Japan Expects Little Change in Middle East Crude Share for 2027."
-    },
-    {
-      "title": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
-      "url": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/?rss=true",
-      "snippet": "Iberdrola and BP began production at a 25-megawatt renewable hydrogen plant to replace some of the fossil fuel-generated hydrogen used at the British company's refinery in Castellon, Spain.",
-      "published_at": "2026-11-30T15:28:00+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 52,
-      "tags": [
-        "supply_disruption",
-        "oil_macro"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.9,
-        "themes": 11.1,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 58,
-        "recency_multiplier": 0.78
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "oil_macro": [
-          "refinery"
-        ],
-        "geography": [
-          "british"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1169a827ca21c6c650599177b7ce72daea00f78e.mp3",
-      "spoken": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant."
+      "first_seen_at": "2026-11-30T15:37:07+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/0ac1f6a98ed05bcbdc3f179152619db0adecc9d8.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Ringhals block 4."
     },
     {
       "title": "Palisades enters cold shutdown on road to restart",
@@ -356,6 +289,50 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4dfff09857976b871db3cfdf2892826426585967.mp3",
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
+    },
+    {
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+      "snippet": "Back in September, the U.S. Federal Reserve announced a 0.25% rate hike to a target range of 3.75-4.00%, marking its first rate hike in three years thanks to surging inflation amid high energy prices. Overall U.S. energy prices were up more than 20% year-over-year in September, with the Iran and Ukr",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 44,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 45.7,
+        "recency_multiplier": 0.79
+      },
+      "matched": {
+        "oil_macro": [
+          "inflation",
+          "rates"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 3,
+      "thread_started_at": "2026-11-24T13:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/03b8efa350704e4642a31332ed51358e202a0fc4.mp3",
+      "spoken": "Update. Global Central Banks Hike Interest Rates Amid High Energy Prices."
     },
     {
       "title": "Fire breaks out following drone strikes on a residential area in Al Damazin",
@@ -720,48 +697,6 @@
       "spoken": "Fire sprinkler sprays water at flame-covered sign in China."
     },
     {
-      "title": "US bank outage: What caused Chase problems and Zelle payment delays?",
-      "url": "https://www.aljazeera.com/news/2026/11/17/us-bank-outage-what-caused-chase-problems-and-zelle-payment-delays?traffic_source=rss",
-      "snippet": "A Chase software bug disrupted US banking transactions and delayed some Zelle payments. Here&#039;s what happened.",
-      "published_at": "2026-11-17T05:19:34+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 41,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 46.3,
-        "recency_multiplier": 0.71
-      },
-      "matched": {
-        "supply_disruption": [
-          "outage",
-          "disrupted"
-        ],
-        "unplanned": [
-          "delayed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5fc372fa1cae90d0eeea894171c394647e195d6e.mp3",
-      "spoken": "US bank outage. What caused Chase problems and Zelle payment delays?"
-    },
-    {
       "title": "Europe’s hot autumn of protests is a symptom of economic breakdown",
       "url": "https://www.aljazeera.com/opinions/2026/11/23/europes-hot-autumn-of-protests-is-a-symptom-of-economic-breakdown-2?traffic_source=rss",
       "snippet": "European governments beholden to corporate interests no longer have the wellbeing of their nations as a top priority.",
@@ -889,7 +824,7 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 59,
+      "update_count": 44,
       "thread_started_at": "2026-11-16T23:00:00+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c6cadb6d5776b4efd31d2f4fcdc25edcf0facc88.mp3",
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says."
@@ -945,53 +880,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2a53ef1e69a61454eaaceb9e5b158dbfcd1c51d8.mp3",
       "spoken": "Oil Prices Climb as Middle East Supply Risks Overshadow Glut Fears."
-    },
-    {
-      "title": "Spanish economist to become new European Central Bank chief",
-      "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief?traffic_source=rss",
-      "snippet": "Economist Pablo Hernandez de Cos was announced after a meeting of eurozone leaders.",
-      "published_at": "2026-11-26T16:20:54+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 39,
-      "tags": [
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.3,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.8,
-        "recency_multiplier": 0.7
-      },
-      "matched": {
-        "oil_macro": [
-          "central bank"
-        ],
-        "geography": [
-          "european"
-        ],
-        "urgency": [
-          "announced"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-11-24T13:00:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/96ef845be4b07adc278083661a5243f940cc90aa.mp3",
-      "spoken": "Update. Spanish economist to become new European Central Bank chief."
     },
     {
       "title": "Saipem staying on subsea inspection and intervention duty at Equinor’s oil & gas field through 2034",
@@ -1778,6 +1666,45 @@
       "also_reported_by": []
     },
     {
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "snippet": "Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.",
+      "published_at": "2026-12-01T03:47:08+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 35,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 17.9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 27.4,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "attack"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 22,
+      "thread_started_at": "2026-11-19T10:30:00+00:00"
+    },
+    {
       "title": "Cheniere takes FID on first Sabine Pass LNG expansion phase",
       "url": "https://lngprime.com/lng-terminals/cheniere-takes-fid-on-first-sabine-pass-lng-expansion-phase/200778/",
       "snippet": "US LNG exporting giant Cheniere has made a final investment decision (FID) on the first phase of the Sabine Pass LNG expansion project in Louisiana. The company has also issued full notice to proceed to EPC contractor Bechtel.",
@@ -2561,6 +2488,49 @@
       "spoken": "Another Adnoc Vessel Attacked."
     },
     {
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "published_at": "2026-11-30T22:03:24+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 33,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 8.4,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 39.6,
+        "recency_multiplier": 0.63
+      },
+      "matched": {
+        "supply_disruption": [
+          "shutdown"
+        ],
+        "geography": [
+          "russia"
+        ],
+        "urgency": [
+          "shut"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "Taiwan votes in favour of return to nuclear energy",
       "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
       "snippet": "Taiwanese voters have backed the use of nuclear power and an end to the government's nuclear phase-out policy, preliminary results of a national referendum indicate.",
@@ -3049,6 +3019,64 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "Japan Expects Little Change in Middle East Crude Share for 2027",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
+      "snippet": "Japan is not expected to change the share of Middle Eastern crude term supplies in 2027 compared to 2026, despite the Iran war and the disruption to oil supply. Japan, a major oil and LNG importer, earlier this year scrambled to secure supplies after the Strait of Hormuz disruption hit deliveries an",
+      "published_at": "2026-11-30T16:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "geopolitics",
+        "supply_disruption",
+        "lng",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 34.1,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 58.8,
+        "recency_multiplier": 0.41
+      },
+      "matched": {
+        "geopolitics": [
+          "war",
+          "strait of hormuz"
+        ],
+        "supply_disruption": [
+          "disruption"
+        ],
+        "lng": [
+          "lng"
+        ],
+        "oil_macro": [
+          "crude"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 4,
+      "thread_started_at": "2026-11-24T10:35:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21b3c6a924394580dcf371ef25cc2835c57365e5.mp3",
+      "spoken": "Update. Japan Expects Little Change in Middle East Crude Share for 2027."
     },
     {
       "title": "YPF, Eni, and XRG take FID on Argentina LNG project",
@@ -4060,6 +4088,55 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
+      "url": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/?rss=true",
+      "snippet": "Iberdrola and BP began production at a 25-megawatt renewable hydrogen plant to replace some of the fossil fuel-generated hydrogen used at the British company's refinery in Castellon, Spain.",
+      "published_at": "2026-11-30T15:28:00+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "supply_disruption",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.9,
+        "themes": 11.1,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 58,
+        "recency_multiplier": 0.38
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "oil_macro": [
+          "refinery"
+        ],
+        "geography": [
+          "british"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1169a827ca21c6c650599177b7ce72daea00f78e.mp3",
+      "spoken": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant."
     },
     {
       "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
@@ -9377,6 +9454,60 @@
       "spoken": "Shell kicks off production at Malaysian gas field."
     },
     {
+      "title": "Spanish economist to become new European Central Bank chief",
+      "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief?traffic_source=rss",
+      "snippet": "Economist Pablo Hernandez de Cos was announced after a meeting of eurozone leaders.",
+      "published_at": "2026-11-26T16:20:54+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 12,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.3,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.8,
+        "recency_multiplier": 0.7
+      },
+      "matched": {
+        "oil_macro": [
+          "central bank"
+        ],
+        "geography": [
+          "european"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 2,
+      "thread_started_at": "2026-11-24T13:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/96ef845be4b07adc278083661a5243f940cc90aa.mp3",
+      "spoken": "Update. Spanish economist to become new European Central Bank chief.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+        "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+        "published_at": "2026-12-01T01:00:00+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Osaka Gas invests in Australian biomethane developer",
       "url": "https://lngprime.com/australia-and-oceania/osaka-gas-invests-in-australian-biomethane-developer/200729/",
       "snippet": "Japan’s city gas supplier and LNG importer, Osaka Gas, has agreed to invest in Australian biomethane project developer Optimal Renewable Gas.",
@@ -9631,9 +9762,9 @@
       "spoken": "Update. Iran war live. Tanker on fire in Hormuz as fighting in Yemen continues.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -9984,9 +10115,9 @@
       "spoken": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10038,9 +10169,9 @@
       "spoken": "Update. Egypt detains driver over Cairo fuel tanker fire that killed 31.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10096,9 +10227,9 @@
       "spoken": "Update. Attack on Saudi’s Jazan refinery kills one person, disrupts operations.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10298,9 +10429,9 @@
       "thread_started_at": "2026-11-25T18:55:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10409,9 +10540,9 @@
       "thread_started_at": "2026-11-15T00:00:08+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10459,9 +10590,9 @@
       "spoken": "Update. Highway explosion in Giza. How deadly are Egypt’s roads and railways?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10618,9 +10749,9 @@
       "thread_started_at": "2026-11-25T22:18:06+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10723,9 +10854,9 @@
       "spoken": "Update. South Korea’s central bank hikes interest rates, raises GDP growth forecast.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief?traffic_source=rss",
-        "title": "Spanish economist to become new European Central Bank chief",
-        "published_at": "2026-11-26T16:20:54+00:00"
+        "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+        "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+        "published_at": "2026-12-01T01:00:00+00:00"
       },
       "hidden": true
     },
@@ -10831,9 +10962,9 @@
       "spoken": "Update. Deadly truck fire is latest of Egypt’s transport disasters.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10883,9 +11014,9 @@
       "spoken": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -10930,9 +11061,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3319d4804b8839aaaa19c338fa1265420cf08a07.mp3",
@@ -11029,9 +11160,9 @@
       "spoken": "Update. Oil Jumps Over 2 percent as Saudi Arabia Downs Drones Over Ras Tanura.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -11632,9 +11763,9 @@
       "spoken": "Update. Saudi Arabia Sees Smaller Economic Slump as More Oil Reaches Market.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -11741,9 +11872,9 @@
       "spoken": "Update. Iran Faces a Deepening Natural Gas Crisis Ahead of Winter.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -11965,9 +12096,9 @@
       "spoken": "Update. South Korea Says Its Crude Supply Is Stable Through the Winter.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief?traffic_source=rss",
-        "title": "Spanish economist to become new European Central Bank chief",
-        "published_at": "2026-11-26T16:20:54+00:00"
+        "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+        "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+        "published_at": "2026-12-01T01:00:00+00:00"
       },
       "hidden": true
     },
@@ -12016,9 +12147,9 @@
       "spoken": "Update. UK sanctions Yemen’s Houthi group, four senior officials.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -12181,9 +12312,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dc0a22952f2ca3449e65a91b270ea517ccbd30e8.mp3",
@@ -12953,9 +13084,9 @@
       "spoken": "Update. Saudi Arabia intercepts drone, missile as Houthis report attack on Sanaa.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -13420,9 +13551,9 @@
       "spoken": "Update. Saudi Arabia Expands Oil Storage in Japan as Tokyo Restocks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -13856,9 +13987,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7342d0bfd87e514ba11705c06c65bf9fefd0ec57.mp3",
@@ -13920,9 +14051,9 @@
       "spoken": "Update. Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -13965,9 +14096,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -14179,9 +14310,9 @@
       "spoken": "Update. India’s Oil Imports Hit Record High as Saudi Shipments Surge.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-        "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-        "published_at": "2026-11-27T08:03:11+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "published_at": "2026-12-01T03:47:08+00:00"
       },
       "hidden": true
     },
@@ -15691,267 +15822,6 @@
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/46cba5492784ed934b5d729ac60344552c4fe41c.mp3",
       "spoken": "Update. Oil Prices Slide as Global Glut Fears Eclipse Hormuz Attacks."
-    },
-    {
-      "title": "Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field",
-      "url": "https://www.aljazeera.com/news/2026/11/17/tankers-hit-in-strait-of-hormuz-as-drone-raises-alarm-at-iraq-gas-field?traffic_source=rss",
-      "snippet": "Iran reports tanker mine strikes as a drone alert in Iraq and the arrival of a US aircraft carrier raise tensions.",
-      "published_at": "2026-11-17T03:12:54+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 38.7,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 64.2,
-        "recency_multiplier": 0.63
-      },
-      "matched": {
-        "geopolitics": [
-          "drone",
-          "strait of hormuz"
-        ],
-        "lng": [
-          "tanker",
-          "carrier"
-        ],
-        "infrastructure": [
-          "gas field"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/78f74af01219f09c83f876dd0d77c4530c06934e.mp3",
-      "spoken": "Update. Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field."
-    },
-    {
-      "title": "Why Iraq Just Fast-Tracked Chevron’s Takeover Of A 14-Billion-Barrel Supergiant",
-      "url": "https://oilprice.com/Energy/Energy-General/Why-Iraq-Just-Fast-Tracked-Chevrons-Takeover-Of-A-14-Billion-Barrel-Supergiant.html",
-      "snippet": "U.S. supermajor Chevron has moved from open-ended negotiations under its previous USD200 million exclusivity window to finalising commercial terms for Iraq’s supergiant West Qurna 2 oilfield. Whilst the American firm originally had until February 2027 to use its one-year exclusivity window, followin",
-      "published_at": "2026-11-17T01:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 11.6,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 32.4,
-        "recency_multiplier": 0.77
-      },
-      "matched": {
-        "geopolitics": [
-          "negotiations"
-        ],
-        "oil_macro": [
-          "barrel"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Ukraine holds peace talks with US, Europe as conflict escalates",
-      "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates?traffic_source=rss",
-      "snippet": "Kushner reports progress towards a deal, but Moscow says it has not agreed to European participation in the next talks.",
-      "published_at": "2026-11-17T00:45:11+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 17.9,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.4,
-        "recency_multiplier": 0.59
-      },
-      "matched": {
-        "geopolitics": [
-          "conflict",
-          "peace talks"
-        ],
-        "geography": [
-          "europe",
-          "european"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
-        "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-        "published_at": "2026-11-30T11:30:00+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ae1b63a90fce4748f9ef38fad60b3b5a38c6e475.mp3",
-      "spoken": "Update. Ukraine holds peace talks with US, Europe as conflict escalates."
-    },
-    {
-      "title": "Iran war live: Bahrain targeted by drone barrage; new Hormuz warning issued",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/16/live-houthis-advance-in-yemen-as-tankers-hit-sea-mines-in-strait-of-hormuz?traffic_source=rss",
-      "snippet": "IRGC says it launched a drone attack targeting a US radar system at the Sheikh Isa Airbase in Bahrain.",
-      "published_at": "2026-11-16T23:57:49+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 26.9,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 52.4,
-        "recency_multiplier": 0.58
-      },
-      "matched": {
-        "geopolitics": [
-          "drone",
-          "war",
-          "attack"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4e56eb2b5b973d5a4934d48c132b15997d84c40b.mp3",
-      "spoken": "Update. Live. Houthis advance in Yemen as tankers hit sea mines in Strait of Hormuz."
-    },
-    {
-      "title": "Uganda Pushes First Oil to Mid-2027 as Iran War Holds Up Equipment",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Uganda-Pushes-First-Oil-to-Mid-2027-as-Iran-War-Holds-Up-Equipment.html",
-      "snippet": "Uganda’s dream to achieve its first commercial oil production and crude exports has been delayed yet again, extending the country’s wait to more than two decades since commercial oil reserves were first discovered in the country in 2006. Officials from the Uganda National Oil Company (UNOC) and the ",
-      "published_at": "2026-11-16T23:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 11.6,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 40.4,
-        "recency_multiplier": 0.54
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "oil_macro": [
-          "crude"
-        ],
-        "unplanned": [
-          "delayed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published_at": "2026-11-30T03:57:40+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b661a809a5cd52803fdfc574f71e2bac1c797a8b.mp3",
-      "spoken": "Update. Uganda Pushes First Oil to Mid-2027 as Iran War Holds Up Equipment."
     }
   ]
 }
