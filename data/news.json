@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T08:03:00.065329+00:00",
-  "item_count": 285,
+  "generated_at": "2026-12-05T11:29:19.700582+00:00",
+  "item_count": 282,
   "alert_counts": {
     "critical": 0,
     "high": 0,
-    "normal": 12
+    "normal": 10
   },
-  "superseded_count": 102,
+  "superseded_count": 101,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,199 +17,95 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1294
+        "ms": 1283
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 168049
+        "ms": 114593
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 15936
+        "ms": 2409
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 169
+        "ms": 507
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 234
+        "ms": 269
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 200
+        "ms": 229
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 1548
+        "ms": 824
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 87
+        "ms": 79
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 780
+        "ms": 590
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 246
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20164
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 462
+        "ms": 409
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 32,
+        "count": 28,
         "error": null,
-        "ms": 139
+        "ms": 318
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 121
+        "ms": 164
       }
     ]
   },
   "items": [
-    {
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "snippet": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-      "published_at": "2026-12-05T02:14:48+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 58,
-      "tags": [
-        "supply_disruption",
-        "geopolitics"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 26.8,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 72.3,
-        "recency_multiplier": 0.75
-      },
-      "matched": {
-        "supply_disruption": [
-          "malfunction",
-          "fire"
-        ],
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ],
-        "unplanned": [
-          "malfunction",
-          "fire"
-        ]
-      },
-      "duplicate_count": 2,
-      "also_reported_by": [
-        "BBC World"
-      ],
-      "update_count": 48,
-      "thread_started_at": "2026-11-21T08:39:35+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e59c4b251468b3348a60b9d6ecfcefce51416643.mp3",
-      "spoken": "Update. US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’."
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "snippet": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "published_at": "2026-12-05T06:05:38+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 51,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.6,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "china"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [
-        "Al Jazeera"
-      ],
-      "first_seen_at": "2026-12-05T04:42:38+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7849b54dd8f5e5e3c795c43b950589baa7689b23.mp3",
-      "spoken": "Highway tunnel fire in China kills 26, state media reports."
-    },
     {
       "title": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains",
       "url": "https://lngprime.com/americas/nextdecade-seeks-ok-to-start-pre-filing-process-for-two-rio-grande-liquefaction-trains/200890/",
@@ -253,54 +149,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c96a0de39f71345d5c910bf2f70ec230a55db509.mp3",
       "spoken": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Grange IL6 (GU_407600)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/2c2c3faa-a236-4b3b-8af6-2c12de5e20ff/1",
-      "snippet": "Published: 04.12.2026 22:59:20 Publisher: Grange Backup Power Limited Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Issue on fire fight system Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fu",
-      "published_at": "2026-12-04T21:59:20+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 48,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 74.7,
-        "recency_multiplier": 0.54
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "fire"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure",
-          "fire"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 5,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-04T21:45:59+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7f0a2172497166b3f2018fee778cad89a6e7f3e4.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Grange IL6, GU_407600."
     },
     {
       "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
@@ -441,45 +289,46 @@
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
     },
     {
-      "title": "Massive fire engulfs St. Louis warehouse in US",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-      "snippet": "Massive fire engulfs St. Louis warehouse in US",
-      "published_at": "2026-12-05T07:31:48+00:00",
+      "title": "Stopping war in Trump’s age of hard power | Episode 3",
+      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "snippet": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+      "published_at": "2026-12-05T10:39:19+00:00",
       "type": "news",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 46,
+      "score": 44,
       "tags": [
-        "supply_disruption"
+        "geopolitics"
       ],
       "alert": "normal",
-      "nature": "unplanned",
+      "nature": "",
       "why": {
         "authority": 9.5,
-        "themes": 8.4,
+        "themes": 26.9,
         "geography": 0,
-        "event_nature": 20,
+        "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 37.9,
+        "raw": 36.4,
         "recency_multiplier": 1
       },
       "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
+        "geopolitics": [
+          "drone",
+          "conflict",
+          "war"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/99abb4c6dcdf5fa31f0c5e4f33004167e7edf11e.mp3",
-      "spoken": "Massive fire engulfs St. Louis warehouse in US."
+      "update_count": 49,
+      "thread_started_at": "2026-11-21T08:39:35+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/56a99994aac259e17ea6b0564bf285460452eea1.mp3",
+      "spoken": "Update. Stopping war in Trump’s age of hard power | Episode 3."
     },
     {
       "title": "Netherlands was top destination for US LNG in September",
@@ -570,6 +419,54 @@
       "spoken": "Fire breaks out following drone strikes on a residential area in Al Damazin."
     },
     {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "snippet": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "published_at": "2026-12-05T06:05:38+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 42,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 8.4,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.6,
+        "recency_multiplier": 0.77
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "china"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "first_seen_at": "2026-12-05T04:42:38+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7849b54dd8f5e5e3c795c43b950589baa7689b23.mp3",
+      "spoken": "Highway tunnel fire in China kills 26, state media reports."
+    },
+    {
       "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
       "snippet": "Dangote Petroleum Refinery and Petrochemicals will start trading on the Nigeria stock exchange on Tuesday after raising $2 billion in Africa’s biggest IPO The Dangote refinery on Monday announced it had increased the share sale by 30%, exercising the so-called greenshoe option, due to the strong int",
@@ -655,6 +552,47 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ffbf778222cee71162d793c72e81128da79adf9a.mp3",
       "spoken": "Several students killed in blast beside Afghan school."
+    },
+    {
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+      "snippet": "Massive fire engulfs St. Louis warehouse in US",
+      "published_at": "2026-12-05T07:31:48+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.86
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/99abb4c6dcdf5fa31f0c5e4f33004167e7edf11e.mp3",
+      "spoken": "Massive fire engulfs St. Louis warehouse in US."
     },
     {
       "title": "Oil Climbs as Supply Risks Intensify",
@@ -884,51 +822,6 @@
       "spoken": "Brent Drops Below $90 as Wall Street Splits on 2027 Oil Outlook."
     },
     {
-      "title": "Fire sprinkler sprays water at flame-covered sign in China",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/fire-sprinkler-sprays-water-at-flame-covered-sign-in-china?traffic_source=rss",
-      "snippet": "An automatic sprinkler system repeatedly sprayed a barbecue sign depicting flames at China’s Wanlong Ski Resort.",
-      "published_at": "2026-11-21T09:20:40+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 41,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.9,
-        "recency_multiplier": 0.77
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "china"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e47c150ec2c76fc83929c17367f4a2c32d91dcca.mp3",
-      "spoken": "Fire sprinkler sprays water at flame-covered sign in China."
-    },
-    {
       "title": "Europe’s hot autumn of protests is a symptom of economic breakdown",
       "url": "https://www.aljazeera.com/opinions/2026/11/23/europes-hot-autumn-of-protests-is-a-symptom-of-economic-breakdown-2?traffic_source=rss",
       "snippet": "European governments beholden to corporate interests no longer have the wellbeing of their nations as a top priority.",
@@ -1014,6 +907,54 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Grange IL6 (GU_407600)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/2c2c3faa-a236-4b3b-8af6-2c12de5e20ff/1",
+      "snippet": "Published: 04.12.2026 22:59:20 Publisher: Grange Backup Power Limited Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Issue on fire fight system Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fu",
+      "published_at": "2026-12-04T21:59:20+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 74.7,
+        "recency_multiplier": 0.41
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned",
+          "fire"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure",
+          "fire"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 5,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-04T21:45:59+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7f0a2172497166b3f2018fee778cad89a6e7f3e4.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Grange IL6, GU_407600."
     },
     {
       "title": "Oil Prices Climb as Middle East Supply Risks Overshadow Glut Fears",
@@ -2531,47 +2472,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2bedd1e1e67019e27fe20328875c65d75394097d.mp3",
       "spoken": "Search continues for dozens missing after Indonesia candy factory fire."
-    },
-    {
-      "title": "Deadly fire engulfs power station in southern Iraq",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/deadly-fire-engulfs-power-station-in-southern-iraq?traffic_source=rss",
-      "snippet": "At least four people were killed and 30 injured after a fire tore through the Hartha power station complex.",
-      "published_at": "2026-11-21T11:02:29+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/8bcd47af2cf4a3440695fafb948cd170a0b6270a.mp3",
-      "spoken": "Update. Deadly fire engulfs power station in southern Iraq."
     },
     {
       "title": "Carbon capture and storage Annual Iteration Process 2026",
@@ -8128,6 +8028,69 @@
       "also_reported_by": []
     },
     {
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "snippet": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "published_at": "2026-12-05T02:14:48+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 17,
+      "tags": [
+        "supply_disruption",
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 26.8,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 72.3,
+        "recency_multiplier": 0.75
+      },
+      "matched": {
+        "supply_disruption": [
+          "malfunction",
+          "fire"
+        ],
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "malfunction",
+          "fire"
+        ]
+      },
+      "duplicate_count": 4,
+      "also_reported_by": [
+        "BBC World"
+      ],
+      "update_count": 48,
+      "thread_started_at": "2026-11-21T08:39:35+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e59c4b251468b3348a60b9d6ecfcefce51416643.mp3",
+      "spoken": "Update. US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
       "snippet": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
@@ -8138,7 +8101,7 @@
       "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 1,
+      "score": 0,
       "tags": [
         "geopolitics"
       ],
@@ -8170,9 +8133,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -8226,9 +8189,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8380,9 +8343,9 @@
       "thread_started_at": "2026-11-20T18:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8483,9 +8446,9 @@
       "spoken": "Update. Iran war live. Tehran threatens to hit regional energy hubs if attacked.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8541,9 +8504,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -8604,9 +8567,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8659,9 +8622,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8720,9 +8683,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8829,9 +8792,9 @@
       "thread_started_at": "2026-11-27T08:37:52+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -8883,9 +8846,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
@@ -8994,9 +8957,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9398,9 +9361,9 @@
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9446,9 +9409,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9498,9 +9461,9 @@
       "spoken": "Update. Flames rise from burning ship near Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9612,9 +9575,9 @@
       "spoken": "Update. Iran war live. Tanker on fire in Hormuz as fighting in Yemen continues.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9665,9 +9628,9 @@
       "spoken": "Update. Iran war live. Italy says drone in deadly Kuwait attack was made in Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9714,9 +9677,9 @@
       "thread_started_at": "2026-11-14T20:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -9803,9 +9766,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10009,9 +9972,9 @@
       "spoken": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10063,9 +10026,9 @@
       "spoken": "Update. Egypt detains driver over Cairo fuel tanker fire that killed 31.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10178,9 +10141,9 @@
       "spoken": "Update. Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10278,9 +10241,9 @@
       "thread_started_at": "2026-11-16T23:57:49+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10329,9 +10292,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10377,9 +10340,9 @@
       "thread_started_at": "2026-11-25T18:55:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10439,9 +10402,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10538,9 +10501,9 @@
       "spoken": "Update. Highway explosion in Giza. How deadly are Egypt’s roads and railways?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10697,9 +10660,9 @@
       "thread_started_at": "2026-11-25T22:18:06+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10858,9 +10821,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ec8020bb20c71dd5a589f58a93316d8869fdb6b0.mp3",
@@ -10910,9 +10873,9 @@
       "spoken": "Update. Deadly truck fire is latest of Egypt’s transport disasters.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -10962,9 +10925,9 @@
       "spoken": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -11009,9 +10972,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3319d4804b8839aaaa19c338fa1265420cf08a07.mp3",
@@ -11166,9 +11129,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0a702c82a1e10d9d058ee53be42d96c2717b459.mp3",
@@ -11325,9 +11288,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -11377,9 +11340,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4a156e8047bb6adffe4b4b871a4ae464433fee0c.mp3",
@@ -11431,9 +11394,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6ba6749416d67722517a2e5f09862a6122a4d5f6.mp3",
@@ -11820,9 +11783,9 @@
       "spoken": "Update. Iran Faces a Deepening Natural Gas Crisis Ahead of Winter.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -11930,9 +11893,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/85871887b59d0f7e2febc7a3308b88623699741d.mp3",
@@ -12095,9 +12058,9 @@
       "spoken": "Update. UK sanctions Yemen’s Houthi group, four senior officials.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -12260,9 +12223,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dc0a22952f2ca3449e65a91b270ea517ccbd30e8.mp3",
@@ -12412,9 +12375,9 @@
       "spoken": "Update. Iran war live. Iran says three ships catch fire after hitting Hormuz mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -12504,9 +12467,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -12665,9 +12628,9 @@
       "spoken": "Update. South Korea Asks Qatar for Priority L N G Once Hormuz Reopens.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -12711,9 +12674,9 @@
       "thread_started_at": "2026-11-10T05:20:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -13031,9 +12994,9 @@
       "spoken": "Update. Iran war live. Tankers set ablaze in Hormuz as IRGC warns of unrest threat.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -13246,9 +13209,9 @@
       "spoken": "Update. Bahrain says Iranian attack causes fire at industrial facility.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -13309,9 +13272,9 @@
       "spoken": "Update. Tankers hit in Strait of Hormuz as Iran tightens grip on shipping.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
+        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+        "title": "Stopping war in Trump’s age of hard power | Episode 3",
+        "published_at": "2026-12-05T10:39:19+00:00"
       },
       "hidden": true
     },
@@ -13432,112 +13395,6 @@
         "published_at": "2026-11-23T17:30:00+00:00"
       },
       "hidden": true
-    },
-    {
-      "title": "Iran’s IRGC downs US drone over Hormuz as efforts to end war remain stalled",
-      "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled?traffic_source=rss",
-      "snippet": "Iran reiterates conditions for Hormuz reopening as US slaps sanctions on four Iranians it says acted as &#039;oil trustees&#039;.",
-      "published_at": "2026-11-21T09:30:24+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 26.9,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 52.4,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "geopolitics": [
-          "sanctions",
-          "drone",
-          "war"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 64,
-      "thread_started_at": "2026-11-07T15:34:58+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/02b26256ce2cf024350136ceebdc908ee0b467c5.mp3",
-      "spoken": "Update. Iran’s IRGC downs US drone over Hormuz as efforts to end war remain stalled.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Swimmer braves tanker attacks to expose Hormuz contamination",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/swimmer-braves-tanker-attacks-to-expose-hormuz-contamination?traffic_source=rss",
-      "snippet": "As tankers burned in Hormuz, swimmer Lewis Pugh exposed another casualty of the US-Israeli war on Iran: marine life.",
-      "published_at": "2026-11-21T08:39:35+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 13.3,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 38.8,
-        "recency_multiplier": 0.76
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "lng": [
-          "tanker"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "published_at": "2026-12-05T02:14:48+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0e65f19e226586ad2eccb094a3f721e58c3c6e9.mp3",
-      "spoken": "Update. Swimmer braves tanker attacks to expose Hormuz contamination."
     }
   ]
 }
