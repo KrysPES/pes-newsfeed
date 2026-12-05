@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T12:44:30.624784+00:00",
-  "item_count": 282,
+  "generated_at": "2026-12-05T12:49:42.242881+00:00",
+  "item_count": 281,
   "alert_counts": {
     "critical": 0,
     "high": 0,
     "normal": 11
   },
-  "superseded_count": 100,
+  "superseded_count": 99,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 814
+        "ms": 793
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 146302
+        "ms": 138617
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2648
+        "ms": 2677
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 100
+        "ms": 165
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 260
+        "ms": 285
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 89
+        "ms": 130
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 817
+        "ms": 825
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 103
+        "ms": 61
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 560
+        "ms": 568
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 107
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20087
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 403
+        "ms": 389
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 28,
         "error": null,
-        "ms": 35
+        "ms": 36
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 257
+        "ms": 179
       }
     ]
   },
@@ -895,7 +895,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 43.6,
-        "recency_multiplier": 0.7
+        "recency_multiplier": 0.69
       },
       "matched": {
         "supply_disruption": [
@@ -8070,7 +8070,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 3,
+      "score": 1,
       "tags": [
         "geopolitics",
         "supply_disruption",
@@ -13306,69 +13306,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "published_at": "2026-12-05T12:28:39+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Crew evacuated amid battle to put out fire on Russian ship hit by drones",
-      "url": "https://www.aljazeera.com/news/2026/11/21/russia-says-kaliningrad-bound-ship-struck-by-drones-in-gulf-of-finland?traffic_source=rss",
-      "snippet": "Finnish authorities say two drones attack cargo ship that has links to Russia&#039;s armed forces.",
-      "published_at": "2026-11-21T12:45:24+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "supply_disruption",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 16.5,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 51,
-        "recency_multiplier": 0.62
-      },
-      "matched": {
-        "geopolitics": [
-          "attack"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "lng": [
-          "cargo"
-        ],
-        "geography": [
-          "russia",
-          "russian"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 8,
-      "thread_started_at": "2026-11-10T09:07:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/623ed4ea303378cf5e95735e124138033aba56d7.mp3",
-      "spoken": "Update. Crew evacuated amid battle to put out fire on Russian ship hit by drones.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
-        "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
-        "published_at": "2026-12-04T14:30:00+00:00"
       },
       "hidden": true
     }
