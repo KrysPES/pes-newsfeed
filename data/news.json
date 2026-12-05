@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T05:32:35.156704+00:00",
-  "item_count": 284,
+  "generated_at": "2026-12-05T05:42:19.792068+00:00",
+  "item_count": 285,
   "alert_counts": {
     "critical": 0,
     "high": 0,
@@ -17,21 +17,21 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 986
+        "ms": 1610
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 155706
+        "ms": 135356
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3388
+        "ms": 8329
       },
       {
         "id": "ofgem",
@@ -45,63 +45,63 @@
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 316
+        "ms": 89
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 178
+        "ms": 169
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 1664
+        "ms": 1571
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 113
+        "ms": 83
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 837
+        "ms": 803
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 239
+        "ms": 271
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 392
+        "ms": 337
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 35,
         "error": null,
-        "ms": 115
+        "ms": 116
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 200
+        "ms": 144
       }
     ]
   },
@@ -134,7 +134,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 72.3,
-        "recency_multiplier": 0.9
+        "recency_multiplier": 0.89
       },
       "matched": {
         "supply_disruption": [
@@ -188,7 +188,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 74.7,
-        "recency_multiplier": 0.65
+        "recency_multiplier": 0.64
       },
       "matched": {
         "supply_disruption": [
@@ -609,6 +609,47 @@
       "spoken": "Several students killed in blast beside Afghan school."
     },
     {
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "snippet": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+      "published_at": "2026-12-05T05:28:55+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 17.9,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 32.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "missile",
+          "attack"
+        ],
+        "geography": [
+          "russian"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "Oil Climbs as Supply Risks Intensify",
       "url": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/?rss=true",
       "snippet": "Tanker attacks and dwindling US emergency reserves supported oil prices despite rising commercial stockpiles.",
@@ -881,60 +922,6 @@
       "spoken": "Fire sprinkler sprays water at flame-covered sign in China."
     },
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "published_at": "2026-12-04T18:19:52+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 40,
-      "tags": [
-        "supply_disruption",
-        "nuclear"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 12.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 64,
-        "recency_multiplier": 0.49
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion"
-        ],
-        "nuclear": [
-          "nuclear"
-        ],
-        "geography": [
-          "russian"
-        ],
-        "unplanned": [
-          "emergency",
-          "explosion",
-          "incident"
-        ],
-        "urgency": [
-          "emergency"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21a6cb4d8951271054e32f778869f00d7f17ece8.mp3",
-      "spoken": "Five killed in explosion at Russian nuclear centre, officials say."
-    },
-    {
       "title": "Europe’s hot autumn of protests is a symptom of economic breakdown",
       "url": "https://www.aljazeera.com/opinions/2026/11/23/europes-hot-autumn-of-protests-is-a-symptom-of-economic-breakdown-2?traffic_source=rss",
       "snippet": "European governments beholden to corporate interests no longer have the wellbeing of their nations as a top priority.",
@@ -979,6 +966,60 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dc91b54022f8ca50308426bd9ce23e4455f53a20.mp3",
       "spoken": "Europe’s hot autumn of protests is a symptom of economic breakdown."
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "published_at": "2026-12-04T18:19:52+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "supply_disruption",
+        "nuclear"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 12.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 64,
+        "recency_multiplier": 0.49
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion"
+        ],
+        "nuclear": [
+          "nuclear"
+        ],
+        "geography": [
+          "russian"
+        ],
+        "unplanned": [
+          "emergency",
+          "explosion",
+          "incident"
+        ],
+        "urgency": [
+          "emergency"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21a6cb4d8951271054e32f778869f00d7f17ece8.mp3",
+      "spoken": "Five killed in explosion at Russian nuclear centre, officials say."
     },
     {
       "title": "Oil Prices Climb as Middle East Supply Risks Overshadow Glut Fears",
@@ -8106,7 +8147,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 51.1,
-        "recency_multiplier": 0.76
+        "recency_multiplier": 0.75
       },
       "matched": {
         "geopolitics": [
