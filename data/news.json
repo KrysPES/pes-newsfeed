@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T23:43:21.763970+00:00",
-  "item_count": 280,
+  "generated_at": "2026-12-05T23:48:18.902693+00:00",
+  "item_count": 281,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 12
+    "high": 1,
+    "normal": 11
   },
-  "superseded_count": 99,
+  "superseded_count": 101,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,95 +17,151 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 994
+        "ms": 1068
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 61492
+        "ms": 73176
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 21187
+        "ms": 6249
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 189
+        "ms": 191
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 136
+        "ms": 133
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 240
+        "ms": 159
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 1318
+        "ms": 1182
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 43
+        "ms": 31
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 790
+        "ms": 791
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 335
+        "ms": 305
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 554
+        "ms": 609
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 30
+        "ms": 37
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 55
+        "ms": 103
       }
     ]
   },
   "items": [
+    {
+      "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "snippet": "Iran&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.",
+      "published_at": "2026-12-05T23:34:18+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 67,
+      "tags": [
+        "geopolitics",
+        "supply_disruption",
+        "oil_macro"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 23.2,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 68.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "oil_macro": [
+          "crude"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 21,
+      "thread_started_at": "2026-11-23T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4699b269495871e1d87c4e47dea107bbea330187.mp3",
+      "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says."
+    },
     {
       "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Forsmark Block2",
       "url": "https://umm.nordpoolgroup.com/#/messages/9854def2-8ecf-468f-b748-cb35985790fc/1",
@@ -384,49 +440,6 @@
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
     },
     {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "snippet": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "published_at": "2026-12-05T20:16:36+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 44,
-      "tags": [
-        "supply_disruption",
-        "geopolitics"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 29.4,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 39.6,
-        "recency_multiplier": 0.89
-      },
-      "matched": {
-        "supply_disruption": [
-          "offline",
-          "taken offline"
-        ],
-        "geopolitics": [
-          "attack"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4586a994d7084de594a3819a9f461b7a93284771.mp3",
-      "spoken": "Greece tax site temporarily taken offline over cyber-attack."
-    },
-    {
       "title": "Netherlands was top destination for US LNG in September",
       "url": "https://lngprime.com/americas/netherlands-was-top-destination-for-us-lng-in-september/200839/",
       "snippet": "LNG import terminals in the Netherlands were the top destinations for US liquefied natural gas cargoes in September this year, according to the Department of Energy’s LNG monthly report.",
@@ -470,10 +483,10 @@
       "spoken": "Netherlands was top destination for US L N G in September."
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "published_at": "2026-12-05T19:04:15+00:00",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "snippet": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "published_at": "2026-12-05T20:16:36+00:00",
       "type": "news",
       "source": "bbc_world",
       "source_name": "BBC World",
@@ -482,37 +495,35 @@
       "has_magnitude": false,
       "score": 43,
       "tags": [
+        "supply_disruption",
         "geopolitics"
       ],
       "alert": "normal",
       "nature": "",
       "why": {
         "authority": 10.2,
-        "themes": 16.6,
-        "geo_band": "chokepoint",
-        "geography": 16,
+        "themes": 29.4,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 42.9,
-        "recency_multiplier": 0.82
+        "raw": 39.6,
+        "recency_multiplier": 0.89
       },
       "matched": {
-        "geopolitics": [
-          "strait of hormuz"
+        "supply_disruption": [
+          "offline",
+          "taken offline"
         ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
+        "geopolitics": [
+          "attack"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-11-24T13:32:24+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
-      "spoken": "Update. Pilot rescued after US fighter jet downed in Strait of Hormuz."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4586a994d7084de594a3819a9f461b7a93284771.mp3",
+      "spoken": "Greece tax site temporarily taken offline over cyber-attack."
     },
     {
       "title": "Fire breaks out following drone strikes on a residential area in Al Damazin",
@@ -945,7 +956,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 37.9,
-        "recency_multiplier": 0.82
+        "recency_multiplier": 0.81
       },
       "matched": {
         "supply_disruption": [
@@ -1433,7 +1444,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 31.7,
-        "recency_multiplier": 0.88
+        "recency_multiplier": 0.87
       },
       "matched": {
         "geopolitics": [
@@ -1446,7 +1457,7 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 38,
+      "update_count": 23,
       "thread_started_at": "2026-11-22T23:59:22+00:00"
     },
     {
@@ -3937,54 +3948,6 @@
       "also_reported_by": [],
       "update_count": 1,
       "thread_started_at": "2026-11-30T22:03:24+00:00"
-    },
-    {
-      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
-      "snippet": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of p",
-      "published_at": "2026-12-04T16:44:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "oil_macro",
-        "gas_storage"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 17.5,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.2,
-        "recency_multiplier": 0.52
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "barrel",
-          "demand"
-        ],
-        "gas_storage": [
-          "inventories"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93afd72b4dcfefbe22ea9fd103c3353a17651e7e.mp3",
-      "spoken": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks."
     },
     {
       "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
@@ -8024,6 +7987,111 @@
       "spoken": "AI Boom Forces Massive Investment in Power Grids Worldwide."
     },
     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "published_at": "2026-12-05T19:04:15+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 13,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 16.6,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 42.9,
+        "recency_multiplier": 0.81
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
+      },
+      "hidden": true,
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
+      "spoken": "Update. Pilot rescued after US fighter jet downed in Strait of Hormuz."
+    },
+    {
+      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "snippet": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of p",
+      "published_at": "2026-12-04T16:44:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "oil_macro",
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 17.5,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 42.2,
+        "recency_multiplier": 0.52
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrel",
+          "demand"
+        ],
+        "gas_storage": [
+          "inventories"
+        ],
+        "geography": [
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93afd72b4dcfefbe22ea9fd103c3353a17651e7e.mp3",
+      "spoken": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
       "snippet": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
@@ -8066,9 +8134,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -8184,9 +8252,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "published_at": "2026-12-05T19:04:15+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -8617,9 +8685,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "published_at": "2026-12-05T19:04:15+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -8952,9 +9020,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -9356,9 +9424,9 @@
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -9404,9 +9472,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -9456,9 +9524,9 @@
       "spoken": "Update. Flames rise from burning ship near Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "published_at": "2026-12-05T19:04:15+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -10236,9 +10304,9 @@
       "spoken": "Update. Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -10336,9 +10404,9 @@
       "thread_started_at": "2026-11-16T23:57:49+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -10387,9 +10455,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -10497,9 +10565,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -10916,9 +10984,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ec8020bb20c71dd5a589f58a93316d8869fdb6b0.mp3",
@@ -11224,9 +11292,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0a702c82a1e10d9d058ee53be42d96c2717b459.mp3",
@@ -11383,9 +11451,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -11435,9 +11503,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4a156e8047bb6adffe4b4b871a4ae464433fee0c.mp3",
@@ -11489,9 +11557,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6ba6749416d67722517a2e5f09862a6122a4d5f6.mp3",
@@ -11988,9 +12056,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "published_at": "2026-12-05T19:04:15+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/85871887b59d0f7e2febc7a3308b88623699741d.mp3",
@@ -12562,9 +12630,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
@@ -12723,9 +12791,9 @@
       "spoken": "Update. South Korea Asks Qatar for Priority L N G Once Hormuz Reopens.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-        "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-        "published_at": "2026-12-05T20:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+        "published_at": "2026-12-05T23:34:18+00:00"
       },
       "hidden": true
     },
