@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:15:19.300477+00:00",
+  "generated_at": "2026-12-05T12:20:19.692093+00:00",
   "item_count": 281,
   "alert_counts": {
     "critical": 0,
@@ -8,7 +8,7 @@
   },
   "superseded_count": 99,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 802
+        "ms": 772
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 163739
+        "ms": 176457
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 33816
+        "ms": 2392
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 231
+        "ms": 41
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 183
+        "ms": 257
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 169
+        "ms": 70
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 977
+        "ms": 820
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 182
+        "ms": 145
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 379
+        "ms": 611
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 146
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20105
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 530
+        "ms": 369
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 28,
         "error": null,
-        "ms": 216
+        "ms": 94
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 160
+        "ms": 128
       }
     ]
   },
@@ -804,7 +804,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 43.6,
-        "recency_multiplier": 0.73
+        "recency_multiplier": 0.72
       },
       "matched": {
         "supply_disruption": [
@@ -817,8 +817,11 @@
           "fire"
         ]
       },
-      "duplicate_count": 0,
-      "also_reported_by": [],
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "first_seen_at": "2026-12-05T04:42:38+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7849b54dd8f5e5e3c795c43b950589baa7689b23.mp3",
       "spoken": "Highway tunnel fire in China kills 26, state media reports."
     },
