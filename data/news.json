@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T22:58:42.978775+00:00",
+  "generated_at": "2026-12-05T23:05:02.126548+00:00",
   "item_count": 280,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 11
+    "high": 0,
+    "normal": 12
   },
   "superseded_count": 99,
   "sources": {
@@ -17,42 +17,42 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1022
+        "ms": 1092
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 97664
+        "ms": 177869
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 6178
+        "ms": 3840
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 166
+        "ms": 455
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 88
+        "ms": 650
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 149
+        "ms": 213
       },
       {
         "id": "world_nuclear_news",
@@ -66,86 +66,84 @@
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 63
+        "ms": 41
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 441
+        "ms": 454
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 328
+        "ms": 341
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 427
+        "ms": 561
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 24,
         "error": null,
-        "ms": 42
+        "ms": 29
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 59
+        "ms": 211
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, FI, Olkiluoto 3 - B3",
-      "url": "https://umm.nordpoolgroup.com/#/messages/916a06ae-c9c2-4f06-be06-79d5105c9694/7",
-      "snippet": "Published: 05.12.2026 19:41:29 Publisher: PD Power Oy Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: OL3 will be synchronized to the grid on 6 December 2026 at 10.00 after the valve fault in the secondary circuit has been repaired. The power incr",
-      "published_at": "2026-12-05T18:41:29+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Forsmark Block2",
+      "url": "https://umm.nordpoolgroup.com/#/messages/9854def2-8ecf-468f-b748-cb35985790fc/1",
+      "snippet": "Published: 05.12.2026 21:06:54 Publisher: Forsmarks Kraftgrupp AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Turbine valve failure. Remarks: More information will be given when availible. Production Units Unit Name Unit EIC Area Installed Cap",
+      "published_at": "2026-12-05T20:06:54+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption",
-        "infrastructure"
+        "regulation"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 20.8,
+        "themes": 12.1,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 78.7,
-        "recency_multiplier": 0.84
+        "raw": 70,
+        "recency_multiplier": 0.93
       },
       "matched": {
         "supply_disruption": [
-          "unplanned",
-          "fault"
+          "unplanned"
         ],
-        "infrastructure": [
-          "grid"
+        "regulation": [
+          "cap"
         ],
         "unplanned": [
           "unplanned",
-          "fault",
           "failure"
         ],
         "urgency": [
@@ -154,8 +152,9 @@
       },
       "duplicate_count": 1,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/65a79d014f5b3e633cc49680353c6ddbdea1ff6b.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, FI, Olkiluoto 3, B3."
+      "first_seen_at": "2026-12-05T18:41:29+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d6fad50faa1c14a136e8cf4f315293c8de8852c6.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Forsmark Block2."
     },
     {
       "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
@@ -411,7 +410,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 39.6,
-        "recency_multiplier": 0.95
+        "recency_multiplier": 0.94
       },
       "matched": {
         "supply_disruption": [
@@ -673,7 +672,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 37.9,
-        "recency_multiplier": 0.87
+        "recency_multiplier": 0.86
       },
       "matched": {
         "supply_disruption": [
@@ -1127,7 +1126,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 31.7,
-        "recency_multiplier": 0.93
+        "recency_multiplier": 0.92
       },
       "matched": {
         "geopolitics": [
