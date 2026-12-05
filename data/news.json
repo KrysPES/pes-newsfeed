@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T11:29:19.700582+00:00",
+  "generated_at": "2026-12-05T11:34:42.521895+00:00",
   "item_count": 282,
   "alert_counts": {
     "critical": 0,
     "high": 0,
-    "normal": 10
+    "normal": 11
   },
-  "superseded_count": 101,
+  "superseded_count": 100,
   "sources": {
-    "healthy": 11,
+    "healthy": 12,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,95 +17,143 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1283
+        "ms": 1010
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 114593
+        "ms": 155148
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2409
+        "ms": 5433
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 507
+        "ms": 108
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 269
+        "ms": 241
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 229
+        "ms": 102
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 824
+        "ms": 819
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 79
+        "ms": 86
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 590
+        "ms": 608
       },
       {
         "id": "rigzone",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
-        "ms": 20164
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "ms": 135
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 409
+        "ms": 266
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 28,
         "error": null,
-        "ms": 318
+        "ms": 327
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 164
+        "ms": 207
       }
     ]
   },
   "items": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "published_at": "2026-12-05T11:20:56+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 50,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 16.6,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 42.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "first_seen_at": "2026-12-05T02:14:48+00:00",
+      "update_count": 44,
+      "thread_started_at": "2026-11-21T15:01:18+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
+      "spoken": "Update. Pilot rescued after US fighter jet downed in Strait of Hormuz."
+    },
     {
       "title": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains",
       "url": "https://lngprime.com/americas/nextdecade-seeks-ok-to-start-pre-filing-process-for-two-rio-grande-liquefaction-trains/200890/",
@@ -325,8 +373,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 49,
-      "thread_started_at": "2026-11-21T08:39:35+00:00",
+      "update_count": 2,
+      "thread_started_at": "2026-11-27T08:37:52+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/56a99994aac259e17ea6b0564bf285460452eea1.mp3",
       "spoken": "Update. Stopping war in Trump’s age of hard power | Episode 3."
     },
@@ -445,7 +493,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 43.6,
-        "recency_multiplier": 0.77
+        "recency_multiplier": 0.76
       },
       "matched": {
         "supply_disruption": [
@@ -579,7 +627,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 37.9,
-        "recency_multiplier": 0.86
+        "recency_multiplier": 0.85
       },
       "matched": {
         "supply_disruption": [
@@ -8028,69 +8076,6 @@
       "also_reported_by": []
     },
     {
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "snippet": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-      "published_at": "2026-12-05T02:14:48+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 17,
-      "tags": [
-        "supply_disruption",
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 26.8,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 72.3,
-        "recency_multiplier": 0.75
-      },
-      "matched": {
-        "supply_disruption": [
-          "malfunction",
-          "fire"
-        ],
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ],
-        "unplanned": [
-          "malfunction",
-          "fire"
-        ]
-      },
-      "duplicate_count": 4,
-      "also_reported_by": [
-        "BBC World"
-      ],
-      "update_count": 48,
-      "thread_started_at": "2026-11-21T08:39:35+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e59c4b251468b3348a60b9d6ecfcefce51416643.mp3",
-      "spoken": "Update. US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
-      },
-      "hidden": true
-    },
-    {
       "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
       "snippet": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
@@ -8133,9 +8118,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -8189,9 +8174,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8343,9 +8328,9 @@
       "thread_started_at": "2026-11-20T18:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8446,9 +8431,9 @@
       "spoken": "Update. Iran war live. Tehran threatens to hit regional energy hubs if attacked.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8504,9 +8489,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -8567,9 +8552,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8622,9 +8607,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8683,9 +8668,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -8846,9 +8831,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
@@ -8957,9 +8942,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9361,9 +9346,9 @@
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9409,9 +9394,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9461,9 +9446,9 @@
       "spoken": "Update. Flames rise from burning ship near Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9575,9 +9560,9 @@
       "spoken": "Update. Iran war live. Tanker on fire in Hormuz as fighting in Yemen continues.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9628,9 +9613,9 @@
       "spoken": "Update. Iran war live. Italy says drone in deadly Kuwait attack was made in Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9677,9 +9662,9 @@
       "thread_started_at": "2026-11-14T20:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -9972,9 +9957,9 @@
       "spoken": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10026,9 +10011,9 @@
       "spoken": "Update. Egypt detains driver over Cairo fuel tanker fire that killed 31.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10141,9 +10126,9 @@
       "spoken": "Update. Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10241,9 +10226,9 @@
       "thread_started_at": "2026-11-16T23:57:49+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10292,9 +10277,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10340,9 +10325,9 @@
       "thread_started_at": "2026-11-25T18:55:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10402,9 +10387,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10501,9 +10486,9 @@
       "spoken": "Update. Highway explosion in Giza. How deadly are Egypt’s roads and railways?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10660,9 +10645,9 @@
       "thread_started_at": "2026-11-25T22:18:06+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10821,9 +10806,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ec8020bb20c71dd5a589f58a93316d8869fdb6b0.mp3",
@@ -10873,9 +10858,9 @@
       "spoken": "Update. Deadly truck fire is latest of Egypt’s transport disasters.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10925,9 +10910,9 @@
       "spoken": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -10972,9 +10957,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3319d4804b8839aaaa19c338fa1265420cf08a07.mp3",
@@ -11129,9 +11114,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0a702c82a1e10d9d058ee53be42d96c2717b459.mp3",
@@ -11288,9 +11273,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -11340,9 +11325,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4a156e8047bb6adffe4b4b871a4ae464433fee0c.mp3",
@@ -11394,9 +11379,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6ba6749416d67722517a2e5f09862a6122a4d5f6.mp3",
@@ -11783,9 +11768,9 @@
       "spoken": "Update. Iran Faces a Deepening Natural Gas Crisis Ahead of Winter.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -11893,9 +11878,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/85871887b59d0f7e2febc7a3308b88623699741d.mp3",
@@ -12058,9 +12043,9 @@
       "spoken": "Update. UK sanctions Yemen’s Houthi group, four senior officials.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -12223,9 +12208,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dc0a22952f2ca3449e65a91b270ea517ccbd30e8.mp3",
@@ -12375,9 +12360,9 @@
       "spoken": "Update. Iran war live. Iran says three ships catch fire after hitting Hormuz mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -12467,9 +12452,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -12628,9 +12613,9 @@
       "spoken": "Update. South Korea Asks Qatar for Priority L N G Once Hormuz Reopens.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -12674,9 +12659,9 @@
       "thread_started_at": "2026-11-10T05:20:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -12778,9 +12763,9 @@
       "spoken": "Libya’s Oil Output Plunges as Armed Groups Shut Key Pipelines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-        "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-        "published_at": "2026-11-30T06:35:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Libya-and-Iraq-Could-Be-the-Next-Big-Headache-for-Oil-Markets.html",
+        "title": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
+        "published_at": "2026-11-24T15:21:00+00:00"
       },
       "hidden": true
     },
@@ -12994,9 +12979,9 @@
       "spoken": "Update. Iran war live. Tankers set ablaze in Hormuz as IRGC warns of unrest threat.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -13209,9 +13194,9 @@
       "spoken": "Update. Bahrain says Iranian attack causes fire at industrial facility.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
@@ -13272,9 +13257,9 @@
       "spoken": "Update. Tankers hit in Strait of Hormuz as Iran tightens grip on shipping.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "published_at": "2026-12-05T11:20:56+00:00"
       },
       "hidden": true
     },
