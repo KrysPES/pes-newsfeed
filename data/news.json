@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T00:38:34.435443+00:00",
+  "generated_at": "2026-12-06T00:43:34.081503+00:00",
   "item_count": 281,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 11
+    "high": 2,
+    "normal": 10
   },
   "superseded_count": 103,
   "sources": {
@@ -17,28 +17,28 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 996
+        "ms": 1353
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 93169
+        "ms": 90753
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2555
+        "ms": 3473
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 178
+        "ms": 300
       },
       {
         "id": "ec_energy",
@@ -52,60 +52,111 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 145
+        "ms": 329
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 1156
+        "ms": 1321
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 27
+        "ms": 60
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 761
+        "ms": 810
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 302
+        "ms": 304
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 511
+        "ms": 436
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 44
+        "ms": 106
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 93
+        "ms": 106
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Dublin Bay - GU_400500 (DB1)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/9a57e511-b84b-4c80-9420-9504f64efdb6/1",
+      "snippet": "Published: 06.12.2026 01:37:18 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Trip: Investigating Remarks: Trip: Investigating Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capac",
+      "published_at": "2026-12-06T00:37:18+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 68,
+      "tags": [
+        "supply_disruption",
+        "nuclear"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 12.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 70.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "nuclear": [
+          "trip"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure",
+          "trip"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-05T20:06:54+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2bd12441db10623f7a8f64db445e861cec2025c8.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Dublin Bay, GU_400500, DB1."
+    },
     {
       "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
       "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
@@ -217,56 +268,6 @@
       "thread_started_at": "2026-11-23T09:43:15+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d14bc638082efc538f95c9e61bcb8ba998c05bd.mp3",
       "spoken": "Update. Russia Nears a Second Gas Route to China as Europe Closes Its Market."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Forsmark Block2",
-      "url": "https://umm.nordpoolgroup.com/#/messages/9854def2-8ecf-468f-b748-cb35985790fc/1",
-      "snippet": "Published: 05.12.2026 21:06:54 Publisher: Forsmarks Kraftgrupp AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Turbine valve failure. Remarks: More information will be given when availible. Production Units Unit Name Unit EIC Area Installed Cap",
-      "published_at": "2026-12-05T20:06:54+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 61,
-      "tags": [
-        "supply_disruption",
-        "regulation"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 12.1,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 70,
-        "recency_multiplier": 0.82
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "regulation": [
-          "cap"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-05T18:41:29+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d6fad50faa1c14a136e8cf4f315293c8de8852c6.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Forsmark Block2."
     },
     {
       "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
@@ -7940,7 +7941,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 42.9,
-        "recency_multiplier": 0.76
+        "recency_multiplier": 0.75
       },
       "matched": {
         "geopolitics": [
@@ -7990,7 +7991,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 31.7,
-        "recency_multiplier": 0.82
+        "recency_multiplier": 0.81
       },
       "matched": {
         "geopolitics": [
