@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T12:48:02.373667+00:00",
+  "generated_at": "2026-12-06T12:52:00.809702+00:00",
   "item_count": 282,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 10
+    "high": 0,
+    "normal": 11
   },
   "superseded_count": 103,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1373
+        "ms": 1094
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 176784
+        "ms": 165587
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 54275
+        "ms": 3959
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 169
+        "ms": 134
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 324
+        "ms": 300
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 273
+        "ms": 282
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 959
+        "ms": 935
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 163
+        "ms": 132
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 628
+        "ms": 648
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 204
+        "ms": 185
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 384
+        "ms": 284
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 26,
         "error": null,
-        "ms": 224
+        "ms": 392
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 209
+        "ms": 231
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
@@ -1233,62 +1233,6 @@
       "spoken": "Major fire erupts at a fuel station in Lagos."
     },
     {
-      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-      "snippet": "Gazprom expects to open a second pipeline route to China in January 2027, the same month the EU’s ban on Russian LNG takes full effect. On December 1, Gazprom officials announced that the 828-kilometer Belogorsk–Khabarovsk pipeline was 98.5% complete and connected at both ends. Once in service, it w",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 37,
-      "tags": [
-        "regulation",
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 18.2,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 64.9,
-        "recency_multiplier": 0.44
-      },
-      "matched": {
-        "regulation": [
-          "ban on"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "infrastructure": [
-          "pipeline"
-        ],
-        "geography": [
-          "europe",
-          "eu"
-        ],
-        "urgency": [
-          "announced"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 6,
-      "thread_started_at": "2026-11-23T09:43:15+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d14bc638082efc538f95c9e61bcb8ba998c05bd.mp3",
-      "spoken": "Update. Russia Nears a Second Gas Route to China as Europe Closes Its Market."
-    },
-    {
       "title": "Consultation on Asset Health Inspectorate regulatory arrangements",
       "url": "https://www.ofgem.gov.uk/consultation/consultation-asset-health-inspectorate-regulatory-arrangements",
       "snippet": "This policy consultation seeks views on the proposed Asset Health Licence Conditions and draft Asset Health Inspectorate Audit Methodology.",
@@ -1372,6 +1316,62 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+      "snippet": "Gazprom expects to open a second pipeline route to China in January 2027, the same month the EU’s ban on Russian LNG takes full effect. On December 1, Gazprom officials announced that the 828-kilometer Belogorsk–Khabarovsk pipeline was 98.5% complete and connected at both ends. Once in service, it w",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 36,
+      "tags": [
+        "regulation",
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 18.2,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 64.9,
+        "recency_multiplier": 0.43
+      },
+      "matched": {
+        "regulation": [
+          "ban on"
+        ],
+        "lng": [
+          "lng"
+        ],
+        "infrastructure": [
+          "pipeline"
+        ],
+        "geography": [
+          "europe",
+          "eu"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 6,
+      "thread_started_at": "2026-11-23T09:43:15+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d14bc638082efc538f95c9e61bcb8ba998c05bd.mp3",
+      "spoken": "Update. Russia Nears a Second Gas Route to China as Europe Closes Its Market."
     },
     {
       "title": "UKMTO reports another LNG carrier incident",
@@ -1814,7 +1814,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 27.4,
-        "recency_multiplier": 0.97
+        "recency_multiplier": 0.96
       },
       "matched": {
         "geopolitics": [
