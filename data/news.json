@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T03:53:58.467187+00:00",
+  "generated_at": "2026-12-08T07:50:07.684725+00:00",
   "item_count": 275,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "normal": 18
   },
-  "superseded_count": 96,
+  "superseded_count": 102,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,143 +17,147 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1038
+        "ms": 1018
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 198178
+        "ms": 101966
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 19282
+        "ms": 3225
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 37
+        "ms": 308
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 556
+        "ms": 261
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 16,
         "error": null,
-        "ms": 154
+        "ms": 106
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 1176
+        "ms": 843
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 173
+        "ms": 88
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 434
+        "ms": 315
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 312
+        "ms": 95
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 537
+        "ms": 261
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 33,
+        "count": 22,
         "error": null,
-        "ms": 90
+        "ms": 75
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 136
+        "ms": 93
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, FI, Olkiluoto 3 - B3",
-      "url": "https://umm.nordpoolgroup.com/#/messages/c2950ee1-6cc2-4917-80b9-8beb2335be62/3",
-      "snippet": "Published: 07.12.2026 23:29:55 Publisher: PD Power Oy Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Updated schedule. OL3 power increase is delayed due to an ongoing investigation into a turbine-side fault. Production output is limited to approx",
-      "published_at": "2026-12-07T22:29:55+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
+      "title": "UKMTO reports LNG carrier incident in Hormuz",
+      "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+      "snippet": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Monday while transiting outbound through the Strait of Hormuz, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
+      "published_at": "2026-12-08T07:34:25+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
       "has_magnitude": false,
-      "score": 60,
+      "score": 70,
       "tags": [
-        "supply_disruption"
+        "geopolitics",
+        "lng"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
-        "authority": 21.9,
-        "themes": 16.8,
-        "geography": 0,
+        "authority": 13.1,
+        "themes": 25.4,
+        "geo_band": "chokepoint",
+        "geography": 16,
         "event_nature": 20,
-        "urgency": 16,
+        "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 74.7,
-        "recency_multiplier": 0.77
+        "raw": 74.5,
+        "recency_multiplier": 1
       },
       "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "fault"
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "lng": [
+          "lng",
+          "carrier"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
         ],
         "unplanned": [
-          "unplanned",
-          "fault",
-          "failure",
-          "delayed"
-        ],
-        "urgency": [
-          "unplanned"
+          "incident"
         ]
       },
-      "duplicate_count": 12,
+      "duplicate_count": 0,
       "also_reported_by": [],
-      "first_seen_at": "2026-12-07T10:35:20+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/52a7f8afd4eb4d4eff368185df7a78c85d72e8c3.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, FI, Olkiluoto 3, B3."
+      "update_count": 22,
+      "thread_started_at": "2026-11-24T13:32:24+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2ad348b11536e5255d5d23a55ca9873d1c66312.mp3",
+      "spoken": "Update. Ukmto reports L N G carrier incident in Hormuz."
     },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
@@ -207,6 +211,61 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a5d6e3b1493439cf43179ce117887524e6161e76.mp3",
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
+    },
+    {
+      "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+      "snippet": "Crude oil prices moved lower today, with Brent crude falling below $90 per barrel as optimism about supply security outweighed worry about continued attacks on tankers in the Strait of Hormuz. At the time of writing, Brent was trading at $89.81 per barrel, and West Texas Intermediate was trading at ",
+      "published_at": "2026-12-08T06:00:01+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 57,
+      "tags": [
+        "geopolitics",
+        "oil_macro",
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 27.3,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 52,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "oil_macro": [
+          "crude",
+          "brent",
+          "barrel"
+        ],
+        "lng": [
+          "tanker"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 6,
+      "thread_started_at": "2026-12-02T15:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/acfe2e8565898c05473d9762a3cc9e63f3ea9aee.mp3",
+      "spoken": "Update. Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks."
     },
     {
       "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
@@ -306,57 +365,53 @@
       "spoken": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide."
     },
     {
-      "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
-      "url": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
-      "snippet": "LG Energy, a major producer of rechargeable lithium-ion batteries, suspended production across its global manufacturing network after detecting a cyberattack over the weekend. By Monday morning, the South Korean company had restored operations at seven of its 15 manufacturing plants. The disruption ",
-      "published_at": "2026-12-07T21:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
+      "title": "Unplanned, Unavailability of electricity facilities: Production, FI, Olkiluoto 3 - B3",
+      "url": "https://umm.nordpoolgroup.com/#/messages/c2950ee1-6cc2-4917-80b9-8beb2335be62/3",
+      "snippet": "Published: 07.12.2026 23:29:55 Publisher: PD Power Oy Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Updated schedule. OL3 power increase is delayed due to an ongoing investigation into a turbine-side fault. Production output is limited to approx",
+      "published_at": "2026-12-07T22:29:55+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
       "has_magnitude": false,
-      "score": 53,
+      "score": 50,
       "tags": [
-        "supply_disruption",
-        "infrastructure",
-        "power_system"
+        "supply_disruption"
       ],
       "alert": "normal",
       "nature": "unplanned",
       "why": {
-        "authority": 8.8,
-        "themes": 22.8,
+        "authority": 21.9,
+        "themes": 16.8,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 67.6,
-        "recency_multiplier": 0.69
+        "raw": 74.7,
+        "recency_multiplier": 0.57
       },
       "matched": {
         "supply_disruption": [
-          "disruption",
-          "suspended"
-        ],
-        "infrastructure": [
-          "network"
-        ],
-        "power_system": [
-          "battery"
+          "unplanned",
+          "fault"
         ],
         "unplanned": [
-          "suspended"
+          "unplanned",
+          "fault",
+          "failure",
+          "delayed"
         ],
         "urgency": [
-          "suspended"
+          "unplanned"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 10,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93fad5d80afbdee669185b71aeead26e5b2b82f7.mp3",
-      "spoken": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network."
+      "first_seen_at": "2026-12-07T15:20:42+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/52a7f8afd4eb4d4eff368185df7a78c85d72e8c3.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, FI, Olkiluoto 3, B3."
     },
     {
       "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
@@ -586,6 +641,49 @@
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
     },
     {
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "snippet": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+      "published_at": "2026-12-08T06:38:08+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 46,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 17,
+      "thread_started_at": "2026-11-24T10:48:38+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cdb542d0200f243749aefdb5292c6ed0573381a8.mp3",
+      "spoken": "Update. California sentences Park Fire arsonist to 34 years to life in prison."
+    },
+    {
       "title": "Approval of the modified Access Rules and Charging Methodology for the IFA and IFA2 Interconnectors",
       "url": "https://www.ofgem.gov.uk/decision/approval-modified-access-rules-and-charging-methodology-ifa-and-ifa2-interconnectors",
       "snippet": "Our decision to approve changes to the Access Rules and Charging Methodology in line with SLC 10 and 11A of the electricity interconnector licence.",
@@ -627,50 +725,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ed9b7234d4312e789b68bcf59e8bc3304180c487.mp3",
       "spoken": "Approval of the modified Access Rules and Charging Methodology for the I F A and I F A 2 Interconnectors."
-    },
-    {
-      "title": "US admits F-16 shot down by ‘friendly fire’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
-      "snippet": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
-      "published_at": "2026-12-07T06:14:58+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 44,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 53.9,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ],
-        "urgency": [
-          "confirmed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/78273725a8fc526dba228e0e883e6983a61b2e1f.mp3",
-      "spoken": "US admits F-16 shot down by ‘friendly fire’."
     },
     {
       "title": "Netherlands was top destination for US LNG in September",
@@ -755,49 +809,57 @@
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
     },
     {
-      "title": "Fire breaks out following drone strikes on a residential area in Al Damazin",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/fire-breaks-out-following-drone-strikes-on-a-residential-area-in-al-damazin?traffic_source=rss",
-      "snippet": "Flames seen engulfing a house in Sudan’s Blue Nile state, following a large-scale drone strike carried out by the RSF.",
-      "published_at": "2026-11-25T11:50:50+00:00",
+      "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+      "url": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
+      "snippet": "LG Energy, a major producer of rechargeable lithium-ion batteries, suspended production across its global manufacturing network after detecting a cyberattack over the weekend. By Monday morning, the South Korean company had restored operations at seven of its 15 manufacturing plants. The disruption ",
+      "published_at": "2026-12-07T21:00:00+00:00",
       "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 43,
+      "score": 42,
       "tags": [
-        "geopolitics",
-        "supply_disruption"
+        "supply_disruption",
+        "infrastructure",
+        "power_system"
       ],
       "alert": "normal",
       "nature": "unplanned",
       "why": {
-        "authority": 9.5,
-        "themes": 14,
+        "authority": 8.8,
+        "themes": 22.8,
         "geography": 0,
         "event_nature": 20,
-        "urgency": 0,
+        "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 43.5,
-        "recency_multiplier": 0.8
+        "raw": 67.6,
+        "recency_multiplier": 0.51
       },
       "matched": {
-        "geopolitics": [
-          "drone"
-        ],
         "supply_disruption": [
-          "fire"
+          "disruption",
+          "suspended"
+        ],
+        "infrastructure": [
+          "network"
+        ],
+        "power_system": [
+          "battery"
         ],
         "unplanned": [
-          "fire"
+          "suspended"
+        ],
+        "urgency": [
+          "suspended"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a11f6129fac20547da8ef3a6b71e75ca5c67c579.mp3",
-      "spoken": "Fire breaks out following drone strikes on a residential area in Al Damazin."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93fad5d80afbdee669185b71aeead26e5b2b82f7.mp3",
+      "spoken": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network."
     },
     {
       "title": "MOL secures charter deal for LNG-powered bulker",
@@ -1159,6 +1221,46 @@
       "spoken": "South Korea’s LG battery plants hit by cyberattack. What we know."
     },
     {
+      "title": "Marubeni seals Papua LNG deal",
+      "url": "https://lngprime.com/australia-and-oceania/marubeni-seals-papua-lng-deal/201173/",
+      "snippet": "Japan’s Marubeni has agreed to buy Papua LNG volumes from a joint venture between France's TotalEnergies and Papua New Guinea state-related entities Kumul Petroleum and MRDC.",
+      "published_at": "2026-12-08T07:35:56+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 7.3,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 30.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "france"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
       "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
       "snippet": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
@@ -1482,47 +1584,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6689e344bbe89dce728b8d3b42a9f7fe08649bcd.mp3",
       "spoken": "Baker Hughes clinches L N G Canada gig."
-    },
-    {
-      "title": "Jerusalem Daily: Israeli settlers set fire to a Palestinian vehicle",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/jerusalem-daily-israeli-settlers-set-fire-to-a-palestinian-vehicle?traffic_source=rss",
-      "snippet": "Al Jazeera’s Ava Warriner has the latest in Jerusalem Daily.",
-      "published_at": "2026-11-26T15:23:25+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 38,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.78
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/797013c4f1336dd9abc6b04dc9825ea7dc2e5262.mp3",
-      "spoken": "Jerusalem Daily. Israeli settlers set fire to a Palestinian vehicle."
     },
     {
       "title": "Consultation on Asset Health Inspectorate regulatory arrangements",
@@ -2052,49 +2113,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 45,
+      "update_count": 15,
       "thread_started_at": "2026-11-24T07:05:00+00:00"
-    },
-    {
-      "title": "Massive fire engulfs two warehouses in St Louis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-      "snippet": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis&#039;s Near North Riverfront neighbourhood.",
-      "published_at": "2026-12-05T19:06:12+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 35,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.7
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4218e76a06eb54aa714238ae3f92546a39ea2914.mp3",
-      "spoken": "Massive fire engulfs two warehouses in St Louis."
     },
     {
       "title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
@@ -2579,51 +2599,6 @@
       "spoken": "Roof raised on second German L N G tank."
     },
     {
-      "title": "Police officer set on fire during Albania protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-      "snippet": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
-      "published_at": "2026-11-29T01:47:57+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 14,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.5,
-        "recency_multiplier": 0.59
-      },
-      "matched": {
-        "geopolitics": [
-          "escalated"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cfe289bba5c62de663e1f8e9a41d523589a8ba91.mp3",
-      "spoken": "Police officer set on fire during Albania protests."
-    },
-    {
       "title": "Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
       "snippet": "Depleted inventories are setting the stage for a major stockpiling push next year, which will support oil prices despite an expected market surplus, Energy Aspect’s founder and director Amrita Sen told Bloomberg TV in an interview on Friday. China will lead the global stockpiling in the coming month",
@@ -3026,47 +3001,6 @@
       "also_reported_by": []
     },
     {
-      "title": "‘Playing with fire’: Trump faces GOP backlash over Nvidia CEO’s return",
-      "url": "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
-      "snippet": "Former Trump officials warn his push to reinstate NVIDIA&#039;s CEO could be the final straw for Republicans.",
-      "published_at": "2026-11-27T15:12:09+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 33,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.65
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-11-24T10:48:38+00:00"
-    },
-    {
       "title": "Europe Diesel Demand Set to Trail Covid Levels in 2026",
       "url": "https://www.rigzone.com/news/wire/europe_diesel_demand_set_to_trail_covid_levels_in_2026-26-nov-2026-185178-article/?rss=true",
       "snippet": "In Italy and France, road diesel consumption saw double-digit percentage drops last month, while Germany's declined by 10 percent year-on-year in the first eight months of 2026.",
@@ -3225,6 +3159,46 @@
       "matched": {
         "lng": [
           "final investment decision"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "published_at": "2026-12-08T03:23:34+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 8.4,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 28.6,
+        "recency_multiplier": 0.83
+      },
+      "matched": {
+        "supply_disruption": [
+          "halt"
+        ],
+        "geography": [
+          "europe"
         ]
       },
       "duplicate_count": 0,
@@ -4087,58 +4061,6 @@
       "also_reported_by": []
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "snippet": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "published_at": "2026-12-07T10:49:32+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 14,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 60.2,
-        "recency_multiplier": 0.36
-      },
-      "matched": {
-        "geopolitics": [
-          "drone"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "hormuz"
-        ],
-        "unplanned": [
-          "fire",
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 5,
-      "thread_started_at": "2026-11-24T13:32:24+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c2be529a29b1b9f18c1776f94c05236d226f71f9.mp3",
-      "spoken": "Update. Fighter jet downed near Hormuz was 'friendly fire' incident, US military says."
-    },
-    {
       "title": "South Africa's ports face fresh disruption after cyber threat",
       "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
       "snippet": "The threat has been contained but it will likely add more pressure to a struggling port network.",
@@ -4392,51 +4314,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4586a994d7084de594a3819a9f461b7a93284771.mp3",
       "spoken": "Greece tax site temporarily taken offline over cyber-attack."
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "snippet": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "published_at": "2026-12-05T06:05:38+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.6,
-        "recency_multiplier": 0.51
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "china"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7849b54dd8f5e5e3c795c43b950589baa7689b23.mp3",
-      "spoken": "Highway tunnel fire in China kills 26, state media reports."
     },
     {
       "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
@@ -5453,55 +5330,6 @@
       "thread_started_at": "2026-11-24T10:35:00+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21b3c6a924394580dcf371ef25cc2835c57365e5.mp3",
       "spoken": "Update. Japan Expects Little Change in Middle East Crude Share for 2027."
-    },
-    {
-      "title": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
-      "url": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/?rss=true",
-      "snippet": "Iberdrola and BP began production at a 25-megawatt renewable hydrogen plant to replace some of the fossil fuel-generated hydrogen used at the British company's refinery in Castellon, Spain.",
-      "published_at": "2026-11-30T15:28:00+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "supply_disruption",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.9,
-        "themes": 11.1,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 58,
-        "recency_multiplier": 0.38
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "oil_macro": [
-          "refinery"
-        ],
-        "geography": [
-          "british"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1169a827ca21c6c650599177b7ce72daea00f78e.mp3",
-      "spoken": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant."
     },
     {
       "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
@@ -7876,84 +7704,413 @@
       "thread_started_at": "2026-11-20T09:17:25+00:00"
     },
     {
-      "title": "Australia warns tech giants of multibillion-dollar fines for online ‘harm’",
-      "url": "https://www.aljazeera.com/news/2026/11/24/australia-warns-tech-giants-of-multibillion-dollar-fines-for-online-harm?traffic_source=rss",
-      "snippet": "New internet safety bill expected to pass this week could impose fines of up to 5 percent of firms&#039; global revenue.",
-      "published_at": "2026-11-24T07:02:52+00:00",
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+      "snippet": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "published_at": "2026-12-07T06:14:58+00:00",
       "type": "news",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "authority": 13,
       "tier": 2,
-      "has_magnitude": true,
-      "score": 30,
+      "has_magnitude": false,
+      "score": 13,
       "tags": [
-        "oil_macro"
+        "supply_disruption"
       ],
       "alert": "low",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
         "authority": 9.5,
-        "themes": 4.5,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
         "speculative": 0,
-        "raw": 31,
-        "recency_multiplier": 0.71
+        "raw": 53.9,
+        "recency_multiplier": 0.67
       },
       "matched": {
-        "oil_macro": [
-          "dollar"
+        "supply_disruption": [
+          "fire"
         ],
-        "geography": [
-          "australia"
+        "unplanned": [
+          "fire"
+        ],
+        "urgency": [
+          "confirmed"
         ]
       },
-      "duplicate_count": 0,
-      "also_reported_by": []
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "BBC World"
+      ],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/78273725a8fc526dba228e0e883e6983a61b2e1f.mp3",
+      "spoken": "US admits F-16 shot down by ‘friendly fire’.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
     },
     {
-      "title": "Himalaya secures new charter deal for LNG-fueled bulker",
-      "url": "https://lngprime.com/europe/himalaya-secures-new-charter-deal-for-lng-fueled-bulker/200466/",
-      "snippet": "Himalaya Shipping has signed a new time charter deal for LNG dual-fuel Newcastlemax bulk carrier Mount Ita.",
-      "published_at": "2026-11-24T06:45:17+00:00",
+      "title": "Fire breaks out following drone strikes on a residential area in Al Damazin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/fire-breaks-out-following-drone-strikes-on-a-residential-area-in-al-damazin?traffic_source=rss",
+      "snippet": "Flames seen engulfing a house in Sudan’s Blue Nile state, following a large-scale drone strike carried out by the RSF.",
+      "published_at": "2026-11-25T11:50:50+00:00",
       "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 30,
+      "score": 13,
       "tags": [
-        "lng"
+        "geopolitics",
+        "supply_disruption"
       ],
       "alert": "low",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
-        "authority": 13.1,
-        "themes": 21.8,
+        "authority": 9.5,
+        "themes": 14,
         "geography": 0,
-        "event_nature": 0,
+        "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 35,
-        "recency_multiplier": 0.62
+        "raw": 43.5,
+        "recency_multiplier": 0.8
       },
       "matched": {
-        "lng": [
-          "lng",
-          "carrier",
-          "charter"
+        "geopolitics": [
+          "drone"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/8f18874b8800090d0b1d57fc49417cbd1603f795.mp3",
-      "spoken": "Himalaya secures new charter deal for L N G-fueled bulker."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a11f6129fac20547da8ef3a6b71e75ca5c67c579.mp3",
+      "spoken": "Fire breaks out following drone strikes on a residential area in Al Damazin.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Jerusalem Daily: Israeli settlers set fire to a Palestinian vehicle",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/jerusalem-daily-israeli-settlers-set-fire-to-a-palestinian-vehicle?traffic_source=rss",
+      "snippet": "Al Jazeera’s Ava Warriner has the latest in Jerusalem Daily.",
+      "published_at": "2026-11-26T15:23:25+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 11,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.78
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/797013c4f1336dd9abc6b04dc9825ea7dc2e5262.mp3",
+      "spoken": "Jerusalem Daily. Israeli settlers set fire to a Palestinian vehicle.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Massive fire engulfs two warehouses in St Louis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+      "snippet": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis&#039;s Near North Riverfront neighbourhood.",
+      "published_at": "2026-12-05T19:06:12+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 10,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.7
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4218e76a06eb54aa714238ae3f92546a39ea2914.mp3",
+      "spoken": "Massive fire engulfs two warehouses in St Louis.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Police officer set on fire during Albania protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+      "snippet": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+      "published_at": "2026-11-29T01:47:57+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 10,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 14,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.5,
+        "recency_multiplier": 0.59
+      },
+      "matched": {
+        "geopolitics": [
+          "escalated"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cfe289bba5c62de663e1f8e9a41d523589a8ba91.mp3",
+      "spoken": "Police officer set on fire during Albania protests.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "‘Playing with fire’: Trump faces GOP backlash over Nvidia CEO’s return",
+      "url": "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
+      "snippet": "Former Trump officials warn his push to reinstate NVIDIA&#039;s CEO could be the final straw for Republicans.",
+      "published_at": "2026-11-27T15:12:09+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 10,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.65
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-11-24T10:48:38+00:00",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "snippet": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "published_at": "2026-12-05T06:05:38+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 8.4,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.6,
+        "recency_multiplier": 0.51
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "china"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7849b54dd8f5e5e3c795c43b950589baa7689b23.mp3",
+      "spoken": "Highway tunnel fire in China kills 26, state media reports.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
+      "url": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/?rss=true",
+      "snippet": "Iberdrola and BP began production at a 25-megawatt renewable hydrogen plant to replace some of the fossil fuel-generated hydrogen used at the British company's refinery in Castellon, Spain.",
+      "published_at": "2026-11-30T15:28:00+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "supply_disruption",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.9,
+        "themes": 11.1,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 58,
+        "recency_multiplier": 0.38
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "oil_macro": [
+          "refinery"
+        ],
+        "geography": [
+          "british"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1169a827ca21c6c650599177b7ce72daea00f78e.mp3",
+      "spoken": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
+      },
+      "hidden": true
     },
     {
       "title": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
@@ -8008,9 +8165,9 @@
       "spoken": "Update. U.S. Strikes Tanker Trying to Breach Blockade Against Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true
     },
@@ -8063,9 +8220,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5e8b1f550cd129e2ab29ff36caa9ca70ce70cb52.mp3",
@@ -8116,9 +8273,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a6b1a9752e2122ac7253750c0f8c48dc9c7f7acc.mp3",
@@ -8175,9 +8332,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d3baf89e24f6bc6d8fafbcf2392439ecd277b316.mp3",
@@ -8384,9 +8541,9 @@
       "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -8480,9 +8637,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "published_at": "2026-12-07T10:49:32+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
@@ -8531,9 +8688,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -8642,9 +8799,9 @@
       "spoken": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -8707,9 +8864,9 @@
       "thread_started_at": "2026-12-02T16:12:47+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true
     },
@@ -8823,9 +8980,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "published_at": "2026-12-07T10:49:32+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -8929,9 +9086,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2c220ff575e41c0b7c8294287389ecfa2334cc48.mp3",
@@ -9138,9 +9295,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -9201,9 +9358,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+        "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+        "published_at": "2026-12-08T06:00:01+00:00"
       },
       "hidden": true
     },
@@ -9256,9 +9413,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "published_at": "2026-12-07T10:49:32+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -9643,9 +9800,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -10047,9 +10204,9 @@
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -10095,9 +10252,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -10147,9 +10304,9 @@
       "spoken": "Update. Flames rise from burning ship near Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "published_at": "2026-12-07T10:49:32+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -10706,9 +10863,9 @@
       "spoken": "My dad's watch stopped the moment he died, I found it in the ashes of Hong Kong tower fire.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-        "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-        "published_at": "2026-11-30T03:06:39+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -10812,9 +10969,9 @@
       "spoken": "Update. Egypt detains driver over Cairo fuel tanker fire that killed 31.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -10927,9 +11084,9 @@
       "spoken": "Update. Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -11027,9 +11184,9 @@
       "thread_started_at": "2026-11-16T23:57:49+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -11078,9 +11235,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -11126,9 +11283,9 @@
       "thread_started_at": "2026-11-25T18:55:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -11188,9 +11345,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -11287,9 +11444,9 @@
       "spoken": "Update. Highway explosion in Giza. How deadly are Egypt’s roads and railways?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -11446,9 +11603,9 @@
       "thread_started_at": "2026-11-25T22:18:06+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -11607,9 +11764,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ec8020bb20c71dd5a589f58a93316d8869fdb6b0.mp3",
@@ -11659,9 +11816,9 @@
       "spoken": "Update. Deadly truck fire is latest of Egypt’s transport disasters.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -11711,9 +11868,9 @@
       "spoken": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -11758,9 +11915,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3319d4804b8839aaaa19c338fa1265420cf08a07.mp3",
@@ -11915,9 +12072,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0a702c82a1e10d9d058ee53be42d96c2717b459.mp3",
@@ -12074,9 +12231,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true
     },
@@ -12126,9 +12283,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4a156e8047bb6adffe4b4b871a4ae464433fee0c.mp3",
@@ -12180,9 +12337,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6ba6749416d67722517a2e5f09862a6122a4d5f6.mp3",
@@ -12679,9 +12836,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "published_at": "2026-12-07T10:49:32+00:00"
+        "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-in-hormuz/201181/",
+        "title": "UKMTO reports LNG carrier incident in Hormuz",
+        "published_at": "2026-12-08T07:34:25+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/85871887b59d0f7e2febc7a3308b88623699741d.mp3",
@@ -12892,9 +13049,9 @@
       "spoken": "Was Jensen Huang too big to fire? Why Nvidia, Trump brought him back.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
-        "title": "‘Playing with fire’: Trump faces GOP backlash over Nvidia CEO’s return",
-        "published_at": "2026-11-27T15:12:09+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+        "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+        "published_at": "2026-12-08T06:38:08+00:00"
       },
       "hidden": true
     },
@@ -12958,109 +13115,6 @@
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
         "title": "Japan Expects Little Change in Middle East Crude Share for 2027",
         "published_at": "2026-11-30T16:30:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Oil Prices Hold Near Three-Month Lows Despite Hormuz Mine Claims",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Near-Three-Month-Lows-Despite-Hormuz-Mine-Claims.html",
-      "snippet": "Crude oil prices remained subdued in early trading on Tuesday, with Brent trading below $90 per barrel despite Iranian claims that three oil tankers had struck mines in the Strait of Hormuz. At the time of writing, Brent crude was trading at $88.67 per barrel, with West Texas Intermediate at $79.59 ",
-      "published_at": "2026-11-24T07:05:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 24.7,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 49.5,
-        "recency_multiplier": 0.53
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "oil_macro": [
-          "crude",
-          "brent",
-          "barrel"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-        "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-        "published_at": "2026-12-08T00:00:00+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dc0a22952f2ca3449e65a91b270ea517ccbd30e8.mp3",
-      "spoken": "Update. Oil Prices Hold Near Three-Month Lows Despite Hormuz Mine Claims."
-    },
-    {
-      "title": "Open season launched for Italian small-scale LNG facility",
-      "url": "https://lngprime.com/europe/open-season-launched-for-italian-small-scale-lng-facility/200480/",
-      "snippet": "Italy's GNL Med, a joint venture between Quiris Holding Industriale and Sofipa, has launched an open season for a planned small-scale LNG and bio-LNG coastal facility in the port of Vado Ligure in northwestern Italy.",
-      "published_at": "2026-11-24T06:40:15+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 30.4,
-        "recency_multiplier": 0.72
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "italy"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://lngprime.com/contracts-and-tenders/gas-and-heat-secures-contract-for-italian-small-scale-lng-terminal/200546/",
-        "title": "Gas and Heat secures contract for Italian small-scale LNG terminal",
-        "published_at": "2026-11-25T12:08:23+00:00"
       },
       "hidden": true
     }
