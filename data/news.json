@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T07:14:13.474760+00:00",
-  "item_count": 244,
+  "generated_at": "2026-12-11T17:35:35.682801+00:00",
+  "item_count": 240,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 23
+    "high": 1,
+    "normal": 25
   },
-  "superseded_count": 88,
+  "superseded_count": 87,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,191 +17,145 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1602
+        "ms": 1532
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 104529
+        "ms": 188990
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3319
+        "ms": 11987
       },
       {
         "id": "ofgem",
         "ok": true,
-        "count": 0,
+        "count": 5,
         "error": null,
-        "ms": 401
+        "ms": 400
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 360
+        "ms": 496
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 161
+        "ms": 136
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1061
+        "ms": 1040
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 142
+        "ms": 220
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 800
+        "ms": 433
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 270
+        "ms": 220
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 413
+        "ms": 519
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 31,
+        "count": 25,
         "error": null,
-        "ms": 108
+        "ms": 137
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 167
+        "ms": 168
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LV, CHP-2 Block-2",
-      "url": "https://umm.nordpoolgroup.com/#/messages/7a64cada-2566-47f7-b2f1-485d68cad76a/2",
-      "snippet": "Published: 11.12.2026 04:54:50 Publisher: AS Latvenergo Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: CHP-2 Block-2 Failure. Reason Unknown. Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available ",
-      "published_at": "2026-12-11T03:54:50+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Dublin Bay - GU_400500 (DB1)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/c4d594d0-2cac-4242-bcf4-e26b95441b21/3",
+      "snippet": "Published: 11.12.2026 16:25:44 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Trip: Investigating Remarks: Trip: Investigating Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capac",
+      "published_at": "2026-12-11T15:25:44+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 62,
+      "score": 68,
       "tags": [
-        "supply_disruption"
+        "supply_disruption",
+        "nuclear"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 8.4,
+        "themes": 12.8,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.9
+        "raw": 70.7,
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
           "unplanned"
         ],
+        "nuclear": [
+          "trip"
+        ],
         "unplanned": [
           "unplanned",
-          "failure"
+          "failure",
+          "trip"
         ],
         "urgency": [
           "unplanned"
         ]
       },
-      "duplicate_count": 2,
+      "duplicate_count": 4,
       "also_reported_by": [],
-      "first_seen_at": "2026-12-10T15:47:11+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/896ed2a3c0f5a80327013314530bb917dee4ff57.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LV, CHP-2 Block-2."
-    },
-    {
-      "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-      "snippet": "India is moving to position its waters as an alternative to ship-to-ship (STS) transfers of cargoes that have safely exited the Strait of Hormuz, amid rising threats to navigation in the top STS locations in the Gulf of Oman. Last week, the Port Authority of Kochi in southwestern India slashed key p",
-      "published_at": "2026-12-10T10:15:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 59,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 36.4,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 61.1,
-        "recency_multiplier": 0.91
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz",
-          "gulf of oman"
-        ],
-        "lng": [
-          "cargoes"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz",
-          "gulf of oman"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 16,
-      "thread_started_at": "2026-11-29T12:55:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/723d7e31b3235d294f8df418e1e7b11b349d3752.mp3",
-      "spoken": "Update. India Seeks to Become a Safe Haven for Gulf Oil Transfers."
+      "first_seen_at": "2026-12-11T03:54:50+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/42ccf4371a40a6d57118e6126f21850b3cdcaa8b.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Dublin Bay, GU_400500, DB1."
     },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
@@ -257,46 +211,6 @@
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
     },
     {
-      "title": "US LNG exports rise to 40 shipments",
-      "url": "https://lngprime.com/americas/us-lng-exports-rise-to-40-shipments/201369/",
-      "snippet": "US liquefied natural gas (LNG) plants sent 40 cargoes during the week ending December 10, up 3 shipments from the previous week, according to the Energy Information Administration.",
-      "published_at": "2026-12-11T07:00:17+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 56,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 26,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 51.1,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargoes",
-          "lng exports"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93541a75a5bb8d988dcf7b904746383567bf51fd.mp3",
-      "spoken": "US L N G exports rise to 40 shipments."
-    },
-    {
       "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
       "snippet": "LG Energy Solution has suspended battery production worldwide following a cyberattack, the company said today in a regulatory filing, as quoted by Reuters. The cyberattack was detected early on Sunday. Cybercriminals targeted LG Energy Solution’s cloud-based PC systems, the company’s IT services pro",
@@ -344,6 +258,56 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d2bada90a536bce4de4028bf03a6d1c285175ab5.mp3",
       "spoken": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide."
+    },
+    {
+      "title": "EDF takes EPR2 programme final investment decision",
+      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+      "snippet": "The final investment decision for the construction of three pairs of EPR2 reactors, at the Penly, Gravelines and Bugey sites in France, has been unanimously approved by EDF's board of directors.",
+      "published_at": "2026-12-11T16:08:03+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 53,
+      "tags": [
+        "lng",
+        "regulation",
+        "nuclear"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 22.9,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 46.8,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "final investment decision"
+        ],
+        "regulation": [
+          "approved by"
+        ],
+        "nuclear": [
+          "reactors"
+        ],
+        "geography": [
+          "france"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9475acb526a19771db3164596dcf26b039df3230.mp3",
+      "spoken": "E D F takes EPR2 programme final investment decision."
     },
     {
       "title": "UK’s South Hook terminal gets first Golden Pass LNG cargo",
@@ -545,6 +509,52 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c96a0de39f71345d5c910bf2f70ec230a55db509.mp3",
       "spoken": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains."
+    },
+    {
+      "title": "Europe’s Gas Prices Slide as LNG Imports Near Record Highs",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
+      "snippet": "Europe’s benchmark natural gas prices slumped by 2.8% on Friday morning in Amsterdam and were on track for their fourth consecutive weekly decline, as European LNG imports soared to near record highs. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas tr",
+      "published_at": "2026-12-11T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 48,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 20.8,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 51.6,
+        "recency_multiplier": 0.79
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ],
+        "geography": [
+          "europe",
+          "european",
+          "ttf",
+          "dutch"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2a8edc5554c7a464dad03916573c81589cf5964.mp3",
+      "spoken": "Europe’s Gas Prices Slide as L N G Imports Near Record Highs."
     },
     {
       "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
@@ -778,6 +788,104 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4dfff09857976b871db3cfdf2892826426585967.mp3",
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
+    },
+    {
+      "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+      "snippet": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery. Geopolitics has been a bullish factor for oil prices for most of 2026, yet this week’s political developments were overwhelmingly bearish. The ou",
+      "published_at": "2026-12-11T15:36:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 46,
+      "tags": [
+        "oil_macro",
+        "weather"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 12.7,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 38.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "brent",
+          "refinery"
+        ],
+        "weather": [
+          "forecast"
+        ],
+        "geography": [
+          "gulf"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 11,
+      "thread_started_at": "2026-12-02T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/10aadc0f0c4d4bb223c0c1aae8f039e00de0d32e.mp3",
+      "spoken": "Update. Oil Prices Slide 7 percent as Peace Hopes Outrun Gulf Risks."
+    },
+    {
+      "title": "Wood bags Iraq LNG terminal gig",
+      "url": "https://lngprime.com/contracts-and-tenders/wood-bags-iraq-lng-terminal-gig/201391/",
+      "snippet": "UK-based consulting and engineering firm Wood has secured a project management consultancy contract from US FSRU player Excelerate Energy to support the construction of Iraq’s first LNG import terminal, located at the Khor Al Zubair port in southern Iraq.",
+      "published_at": "2026-12-11T07:49:30+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 45,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 37.5,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.7,
+        "recency_multiplier": 0.55
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "fsru",
+          "lng terminal"
+        ],
+        "infrastructure": [
+          "terminal",
+          "import terminal"
+        ],
+        "geography": [
+          "uk"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a0bef3ac3f3e5b074d908d7a8bc5d5a8b55cab05.mp3",
+      "spoken": "Wood bags Iraq L N G terminal gig."
     },
     {
       "title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
@@ -1042,6 +1150,52 @@
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
     },
     {
+      "title": "Italy’s Edison to get Qatari LNG cargo",
+      "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+      "snippet": "Italian energy firm Edison, a unit of EDF, said it expects to receive a cargo of liquefied natural gas from state-owned LNG giant QatarEnergy later this month, the first shipment since April due to the ongoing Middle East crisis.",
+      "published_at": "2026-12-11T10:43:53+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 42,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 26,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 49.1,
+        "recency_multiplier": 0.69
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "lng cargo"
+        ],
+        "geography": [
+          "italy"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 5,
+      "thread_started_at": "2026-11-29T12:55:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/49a00c9e18e76b0b07bbe14b4adb6929acf9543f.mp3",
+      "spoken": "Update. Italy’s Edison to get Qatari L N G cargo."
+    },
+    {
       "title": "MOL secures charter deal for LNG-powered bulker",
       "url": "https://lngprime.com/asia/mol-secures-charter-deal-for-lng-powered-bulker/201141/",
       "snippet": "Japan’s MOL has signed a charter agreement with a unit China Baowu Steel Group, one of the world's largest steel producers, for a newbuilding LNG dual-fuel bulk carrier.",
@@ -1172,6 +1326,92 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ffbf778222cee71162d793c72e81128da79adf9a.mp3",
       "spoken": "Several students killed in blast beside Afghan school."
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "snippet": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "published_at": "2026-12-11T17:03:26+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "weather"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 6.2,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 32.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "weather": [
+          "cyclone"
+        ],
+        "urgency": [
+          "declared"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+      "snippet": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies lin",
+      "published_at": "2026-12-11T16:00:11+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "geopolitics",
+        "infrastructure",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 23.5,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 32.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "sanctions",
+          "attack"
+        ],
+        "infrastructure": [
+          "network"
+        ],
+        "oil_macro": [
+          "crude"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 27,
+      "thread_started_at": "2026-11-27T10:31:20+00:00"
     },
     {
       "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
@@ -1411,6 +1651,85 @@
       "spoken": "Update. Blaze at Hong Kong warehouse triggers probe and inspections."
     },
     {
+      "title": "TotalEnergies, Kumul Bag 15-Year LNG Deal to Supply Marubeni",
+      "url": "https://www.rigzone.com/news/totalenergies_kumul_bag_15year_lng_deal_to_supply_marubeni-11-dec-2026-185299-article/?rss=true",
+      "snippet": "The deal brings Papua LNG closer to a Final Investment Decision 'in the coming weeks', TotalEnergies' Mansur Zhakupov said.",
+      "published_at": "2026-12-11T15:21:21+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 40,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 20.8,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.8,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "final investment decision"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Spanish LNG imports climb in November",
+      "url": "https://lngprime.com/europe/spanish-lng-imports-climb-in-november/201431/",
+      "snippet": "Spanish liquefied natural gas (LNG) imports jumped in November compared with the same month the previous year, with the US remaining the biggest LNG supplier, according to a preliminary monthly report by LNG terminal operator Enagas.",
+      "published_at": "2026-12-11T11:30:09+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 40,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 30,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.2,
+        "recency_multiplier": 0.73
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng terminal",
+          "lng imports"
+        ],
+        "infrastructure": [
+          "terminal"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
       "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
       "snippet": "Trump says a shutdown would force troop withdrawals from Asia, Europe and Africa. Analysts question whether he can.",
@@ -1502,6 +1821,49 @@
       "spoken": "South Korea’s LG battery plants hit by cyberattack. What we know."
     },
     {
+      "title": "Preferred location for new Dutch nuclear power plants named",
+      "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+      "snippet": "The Dutch cabinet has informed parliament that the seaport town of Terneuzen in the province of Zeeland is the preferred location for the potential construction of two new nuclear power plants in the Netherlands.",
+      "published_at": "2026-12-11T16:27:31+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 7.3,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear"
+        ],
+        "geography": [
+          "netherlands",
+          "dutch"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-07T16:18:20+00:00"
+    },
+    {
       "title": "Pertamina working to reactivate two Bontang liquefaction trains",
       "url": "https://lngprime.com/asia/pertamina-working-to-reactivate-two-bontang-liquefaction-trains/201241/",
       "snippet": "Indonesia's state-owned oil and gas firm Pertamina is working to reactivate two liquefaction trains at its Bontang liquefied natural gas (LNG) export terminal in Indonesia.",
@@ -1537,45 +1899,6 @@
         ],
         "infrastructure": [
           "terminal"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "snippet": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "published_at": "2026-12-11T04:17:38+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 38,
-      "tags": [
-        "weather"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 6.2,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 32.4,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "weather": [
-          "cyclone"
-        ],
-        "urgency": [
-          "declared"
         ]
       },
       "duplicate_count": 0,
@@ -1864,52 +2187,50 @@
       "spoken": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply."
     },
     {
-      "title": "China Faces Its Biggest Oil Demand Slump on Record",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-      "snippet": "Crude oil demand in the world’s largest importer could drop by 8% this year, according to state energy major Sinopec. This would be the sharpest demand drop in China on record, Bloomberg reported today. Demand for crude oil in the country could drop to 716 million tons this year as a result of the w",
-      "published_at": "2026-12-10T08:30:00+00:00",
+      "title": "Australia's Federal Court Upholds North West Shelf Life Extension",
+      "url": "https://www.rigzone.com/news/australias_federal_court_upholds_north_west_shelf_life_extension-11-dec-2026-185293-article/?rss=true",
+      "snippet": "'The court's ruling provides certainty for the ongoing operation of the project beyond 2030', operator Woodside said.",
+      "published_at": "2026-12-11T13:26:53+00:00",
       "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
       "tier": 2,
-      "has_magnitude": true,
+      "has_magnitude": false,
       "score": 36,
       "tags": [
-        "oil_macro"
+        "nuclear",
+        "regulation"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 8.8,
-        "themes": 9,
+        "authority": 10.9,
+        "themes": 17.2,
         "geo_band": "tertiary",
         "geography": 5,
         "event_nature": 0,
         "urgency": 0,
-        "magnitude": 12,
+        "magnitude": 0,
         "speculative": 0,
-        "raw": 34.7,
-        "recency_multiplier": 0.79
+        "raw": 33.2,
+        "recency_multiplier": 0.85
       },
       "matched": {
-        "oil_macro": [
-          "crude",
-          "demand"
+        "nuclear": [
+          "life extension"
+        ],
+        "regulation": [
+          "ruling"
         ],
         "geography": [
-          "china"
+          "australia"
         ]
       },
-      "duplicate_count": 1,
-      "also_reported_by": [
-        "Rigzone"
-      ],
-      "first_seen_at": "2026-12-10T07:59:56+00:00",
-      "update_count": 8,
-      "thread_started_at": "2026-11-27T15:12:09+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/44950fa3266acd0e2ba07d3f9f10ac55f23abcc5.mp3",
-      "spoken": "Update. China Faces Its Biggest Oil Demand Slump on Record."
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-10T12:00:00+00:00"
     },
     {
       "title": "Hanwha Ocean secures $359 million FSRU order",
@@ -2290,91 +2611,80 @@
       "spoken": "Fireworks hit crowd in Myanmar balloon festival malfunction."
     },
     {
-      "title": "Tokyo Gas to supply rocket fuel from Hitachi LNG terminal",
-      "url": "https://lngprime.com/asia/tokyo-gas-to-supply-rocket-fuel-from-hitachi-lng-terminal/200691/",
-      "snippet": "Japan’s city gas supplier and LNG importer, Tokyo Gas, and its units have decided to construct a new facility to produce high-purity liquefied methane for rocket fuel at its Hitachi terminal in Ibaraki prefecture.",
-      "published_at": "2026-11-27T07:50:53+00:00",
+      "title": "Electricity Prices Are Falling, But Household Bills Keep Climbing",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Electricity-Prices-Are-Falling-But-Household-Bills-Keep-Climbing.html",
+      "snippet": "Wholesale electricity prices in New York are expected to plunge 38% this winter. New York City residents, meanwhile, are being told to expect higher electric bills. According to the Energy Information Administration's latest forecast, wholesale electricity prices in New York will average $71 per meg",
+      "published_at": "2026-12-11T16:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 35,
+      "tags": [
+        "weather"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 6.2,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 26.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "weather": [
+          "forecast"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "US LNG exports rise to 40 shipments",
+      "url": "https://lngprime.com/americas/us-lng-exports-rise-to-40-shipments/201369/",
+      "snippet": "US liquefied natural gas (LNG) plants sent 40 cargoes during the week ending December 10, up 3 shipments from the previous week, according to the Energy Information Administration.",
+      "published_at": "2026-12-11T07:00:17+00:00",
       "type": "news",
       "source": "lng_prime",
       "source_name": "LNG Prime",
       "authority": 18,
       "tier": 2,
-      "has_magnitude": false,
-      "score": 36,
+      "has_magnitude": true,
+      "score": 35,
       "tags": [
-        "lng",
-        "infrastructure"
+        "lng"
       ],
       "alert": "low",
       "nature": "",
       "why": {
         "authority": 13.1,
-        "themes": 24.8,
-        "geo_band": "tertiary",
-        "geography": 5,
+        "themes": 26,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
-        "magnitude": 0,
+        "magnitude": 12,
         "speculative": 0,
-        "raw": 43,
-        "recency_multiplier": 0.65
+        "raw": 51.1,
+        "recency_multiplier": 0.52
       },
       "matched": {
         "lng": [
           "lng",
-          "lng terminal"
-        ],
-        "infrastructure": [
-          "terminal"
-        ],
-        "geography": [
-          "japan"
+          "cargoes",
+          "lng exports"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/82c28cc317d93155050d181e1a4822150360a70b.mp3",
-      "spoken": "Tokyo Gas to supply rocket fuel from Hitachi L N G terminal."
-    },
-    {
-      "title": "TC Moray West OFTO Limited: notice of confirmation of determination to grant the licence",
-      "url": "https://www.ofgem.gov.uk/decision/tc-moray-west-ofto-limited-notice-confirmation-determination-grant-licence",
-      "snippet": "This notice confirms the determination made by the Authority on 18 November 2026 to grant an offshore transmission licence to TC Moray West OFTO Limited.",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "type": "regulation",
-      "source": "ofgem",
-      "source_name": "Ofgem",
-      "authority": 22,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 35,
-      "tags": [
-        "infrastructure",
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 16.1,
-        "themes": 10.4,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 26.5,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "infrastructure": [
-          "transmission"
-        ],
-        "regulation": [
-          "licence"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": []
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93541a75a5bb8d988dcf7b904746383567bf51fd.mp3",
+      "spoken": "US L N G exports rise to 40 shipments."
     },
     {
       "title": "Galileo joins forces with Solgas to expand small-scale LNG plant in Peru",
@@ -2545,40 +2855,90 @@
       "spoken": "Cheniere takes FID on first Sabine Pass L N G expansion phase."
     },
     {
-      "title": "Why is Israel celebrating Costa Rica’s ban on Francesca Albanese?",
-      "url": "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss",
-      "snippet": "Costa Rica is under pressure over its decision to bar the UN expert who has documented Israel&#039;s genocidal war on Gaza.",
-      "published_at": "2026-11-27T14:17:25+00:00",
+      "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+      "snippet": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2",
+      "published_at": "2026-12-11T17:30:00+00:00",
       "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 35,
+      "score": 34,
       "tags": [
-        "regulation",
-        "geopolitics"
+        "geopolitics",
+        "oil_macro"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 9.5,
-        "themes": 16.8,
-        "geography": 0,
+        "authority": 8.8,
+        "themes": 11.6,
+        "geo_band": "tertiary",
+        "geography": 5,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 26.3,
+        "raw": 25.4,
         "recency_multiplier": 1
       },
       "matched": {
-        "regulation": [
-          "ban on"
-        ],
         "geopolitics": [
           "war"
+        ],
+        "oil_macro": [
+          "demand"
+        ],
+        "geography": [
+          "china"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 9,
+      "thread_started_at": "2026-11-27T15:12:09+00:00"
+    },
+    {
+      "title": "Europa Oil to File New Permit Application for Cloughton Gas Field",
+      "url": "https://www.rigzone.com/news/europa_oil_to_file_new_permit_application_for_cloughton_gas_field-11-dec-2026-185290-article/?rss=true",
+      "snippet": "Europa Oil & Gas decided to withdraw its appeal with the UK Planning Inspectorate for an appraisal well in the Cloughton natural gas project in North Yorkshire and instead plans to submit a new application for a 'full-field development'.",
+      "published_at": "2026-12-11T10:23:41+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 34,
+      "tags": [
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 24,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 39,
+        "recency_multiplier": 0.67
+      },
+      "matched": {
+        "infrastructure": [
+          "gas field",
+          "field development"
+        ],
+        "geography": [
+          "uk"
+        ],
+        "speculative": [
+          "plans to"
         ]
       },
       "duplicate_count": 0,
@@ -2905,134 +3265,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/115a4ce38e9cf7c5d73e31de515866daeca4e9e9.mp3",
       "spoken": "Roof raised on second German L N G tank."
-    },
-    {
-      "title": "Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
-      "snippet": "Depleted inventories are setting the stage for a major stockpiling push next year, which will support oil prices despite an expected market surplus, Energy Aspect’s founder and director Amrita Sen told Bloomberg TV in an interview on Friday. China will lead the global stockpiling in the coming month",
-      "published_at": "2026-11-27T12:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "gas_storage"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 13.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 27.2,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "gas_storage": [
-          "inventories",
-          "depleted"
-        ],
-        "geography": [
-          "china"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "MISC reports lower LNG earnings in Q3",
-      "url": "https://lngprime.com/asia/misc-reports-lower-lng-earnings-in-q3/200648/",
-      "snippet": "Malaysia’s LNG shipping player MISC, a unit of Petronas, said its LNG business posted lower operating profit and revenue in the third quarter of this year. MISC also expects spot LNG carrier rates to remain under pressure in the near term amid ongoing Middle East LNG supply disruptions.",
-      "published_at": "2026-11-27T09:26:33+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 17.2,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 35.4,
-        "recency_multiplier": 0.74
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "carrier"
-        ],
-        "oil_macro": [
-          "rates"
-        ],
-        "geography": [
-          "middle east"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aaee72373f050de18d7f08853c494cfe18c86898.mp3",
-      "spoken": "MISC reports lower L N G earnings in Q3."
-    },
-    {
-      "title": "Elenger receives another US LNG shipment via Finnish FSRU",
-      "url": "https://lngprime.com/americas/elenger-receives-another-us-lng-shipment-via-finnish-fsru/200693/",
-      "snippet": "Elenger, a unit of Estonian investment firm Infortar, has received another shipment of US liquefied natural gas (LNG) via the FSRU-based LNG import facility in Inkoo, Finland.",
-      "published_at": "2026-11-27T07:52:59+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 26,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 39.1,
-        "recency_multiplier": 0.65
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "fsru",
-          "lng shipment"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-11-25T13:47:07+00:00"
     },
     {
       "title": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
@@ -3522,48 +3754,45 @@
       "spoken": "U.S. Builds Just 10 percent of Power Lines Needed to Meet Demand."
     },
     {
-      "title": "Decommissioning projects in Germany and Switzerland near completion",
-      "url": "https://www.world-nuclear-news.org/articles/decommissioning-projects-in-germany-and-switzerland-near-completion",
-      "snippet": "The dismantling of the steel sphere of the containment vessel has begun at the decommissioned Stade nuclear power plant in Germany. Meanwhile, the demolition of the remaining concrete structure of Switzerland's Saphir research reactor is set to start.",
-      "published_at": "2026-11-27T14:09:46+00:00",
+      "title": "USA Crude Oil Stocks Rise Over 2MM Barrels Week on Week",
+      "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_over_2mm_barrels_week_on_week-11-dec-2026-185298-article/?rss=true",
+      "snippet": "Commercial crude oil stocks, not including the SPR, came in at 424.555 million barrels on December 4, the EIA's latest weekly petroleum status report revealed.",
+      "published_at": "2026-12-11T15:00:51+00:00",
       "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
       "tier": 2,
       "has_magnitude": false,
-      "score": 32,
+      "score": 31,
       "tags": [
-        "nuclear"
+        "oil_macro",
+        "gas_storage"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 13.9,
-        "themes": 21.8,
-        "geo_band": "secondary",
-        "geography": 10,
+        "authority": 10.9,
+        "themes": 13,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 45.7,
-        "recency_multiplier": 0.52
+        "raw": 23.9,
+        "recency_multiplier": 0.96
       },
       "matched": {
-        "nuclear": [
-          "nuclear",
-          "reactor",
-          "decommissioning"
+        "oil_macro": [
+          "crude",
+          "barrels"
         ],
-        "geography": [
-          "germany"
+        "gas_storage": [
+          "stocks"
         ]
       },
       "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7e18baf454e057494c75e4c9749ca3c60f090751.mp3",
-      "spoken": "Decommissioning projects in Germany and Switzerland near completion."
+      "also_reported_by": []
     },
     {
       "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
@@ -3616,54 +3845,6 @@
       "spoken": "Update. U.S. Sanctions Oil Smuggling Network With Russian Ties."
     },
     {
-      "title": "Australia Passes Landmark Law to Reserve Gas for Domestic Consumers",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Passes-Landmark-Law-to-Reserve-Gas-for-Domestic-Consumers.html",
-      "snippet": "The Australian parliament today passed a law that would mandate LNG exporters to set aside gas equivalent to up to 20% of their annual export volumes for the domestic market, beginning in 2028. The scheme, a brainchild of the Labor government, aims to make sure Australia does not over-export its gas",
-      "published_at": "2026-11-27T07:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 31,
-      "tags": [
-        "lng",
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 11,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 36.7,
-        "recency_multiplier": 0.63
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "regulation": [
-          "mandate"
-        ],
-        "geography": [
-          "australia"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-11-23T11:59:03+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b264e7ce96383132ed64fbefec1dd0abff1089c8.mp3",
-      "spoken": "Update. Australia Passes Landmark Law to Reserve Gas for Domestic Consumers."
-    },
-    {
       "title": "Category 2 Hurricane Isaias nears landfall, leading to production shut-ins",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68284",
       "snippet": "As of 4:00 a.m. central time on October 9, the National Oceanic and Atmospheric Administration expects Hurricane Isaias to make landfall on the Gulf Coast late Friday or early Saturday, creating the potential for significant disruptions to energy infrastructure. Hurricane Isaias is the first hurrica",
@@ -3701,6 +3882,47 @@
         ],
         "urgency": [
           "shut"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
+      "snippet": "Nigeria raised its crude oil and condensate sales in October, amid essentially flat production compared with the previous month, data by the Nigerian National Petroleum Company (NNPC) showed. Nigeria’s crude oil production inched down to 1.44 million barrels per day (bpd) in October from 1.45 millio",
+      "published_at": "2026-12-11T15:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 22.7,
+        "recency_multiplier": 0.99
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrels"
+        ],
+        "geography": [
+          "nigeria"
         ]
       },
       "duplicate_count": 0,
@@ -5005,47 +5227,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/93fad5d80afbdee669185b71aeead26e5b2b82f7.mp3",
       "spoken": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network."
-    },
-    {
-      "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
-      "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-      "snippet": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor.",
-      "published_at": "2026-12-07T16:18:20+00:00",
-      "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "nuclear"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.9,
-        "themes": 14.6,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 38.4,
-        "recency_multiplier": 0.57
-      },
-      "matched": {
-        "nuclear": [
-          "nuclear",
-          "reactor"
-        ],
-        "geography": [
-          "dutch"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
     },
     {
       "title": "DOE Approves Over 15 Percent Increase in Corpus Christi LNG Volumes",
@@ -6424,8 +6605,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-11-23T09:45:00+00:00",
+      "update_count": 1,
+      "thread_started_at": "2026-11-27T08:30:00+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9049df80e49cf0d396873b7ca4fa606f0a983d1d.mp3",
       "spoken": "Update. OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota."
     },
@@ -6656,69 +6837,187 @@
       "also_reported_by": []
     },
     {
-      "title": "IAEA seeks fresh local ceasefire for Zaporizhzhia power line repairs",
-      "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
-      "snippet": "The International Atomic Energy Agency is seeking to arrange a ninth localised ceasefire after Zaporizhzhia Nuclear Power Plant lost external power and is having to rely again on its emergency generators.",
-      "published_at": "2026-11-27T12:24:48+00:00",
+      "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
+      "snippet": "India is moving to position its waters as an alternative to ship-to-ship (STS) transfers of cargoes that have safely exited the Strait of Hormuz, amid rising threats to navigation in the top STS locations in the Gulf of Oman. Last week, the Port Authority of Kochi in southwestern India slashed key p",
+      "published_at": "2026-12-10T10:15:00+00:00",
       "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 30,
+      "score": 18,
       "tags": [
         "geopolitics",
-        "supply_disruption",
-        "nuclear"
+        "lng"
       ],
       "alert": "low",
-      "nature": "unplanned",
+      "nature": "",
       "why": {
-        "authority": 13.9,
-        "themes": 16.5,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
+        "authority": 8.8,
+        "themes": 36.4,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 66.4,
-        "recency_multiplier": 0.33
+        "raw": 61.1,
+        "recency_multiplier": 0.91
       },
       "matched": {
         "geopolitics": [
-          "ceasefire"
+          "strait of hormuz",
+          "gulf of oman"
         ],
-        "supply_disruption": [
-          "repairs"
+        "lng": [
+          "cargoes"
         ],
-        "nuclear": [
-          "nuclear"
-        ],
-        "unplanned": [
-          "emergency"
-        ],
-        "urgency": [
-          "emergency"
+        "geography": [
+          "strait of hormuz",
+          "hormuz",
+          "gulf of oman"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d0ab837acd682126a44128549a8edf8ae9ed4da0.mp3",
-      "spoken": "IAEA seeks fresh local ceasefire for Zaporizhzhia power line repairs."
+      "update_count": 16,
+      "thread_started_at": "2026-11-29T12:55:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/723d7e31b3235d294f8df418e1e7b11b349d3752.mp3",
+      "spoken": "Update. India Seeks to Become a Safe Haven for Gulf Oil Transfers.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
+      },
+      "hidden": true
     },
     {
-      "title": "Bacton terminal site redevelopment re-opener consultation",
-      "url": "https://www.ofgem.gov.uk/consultation/bacton-terminal-site-redevelopment-re-opener-consultation",
-      "snippet": "Seeking views on our minded-to position on National Gas Transmission’s proposed redevelopment of Bacton Gas Terminal.",
-      "published_at": "2026-11-27T12:00:00+00:00",
+      "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+      "snippet": "Despite intensified attacks against oil tankers in and near the Strait of Hormuz, crude oil exports from the Persian Gulf are expected to rise in December compared to November as tanker owners and Gulf exporters continue to adapt to the threats, Goldman Sachs says. “Since the start of the Iran confl",
+      "published_at": "2026-12-11T10:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 15,
+      "tags": [
+        "geopolitics",
+        "lng",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 37.9,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 62.7,
+        "recency_multiplier": 0.68
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz",
+          "persian gulf"
+        ],
+        "lng": [
+          "tanker"
+        ],
+        "oil_macro": [
+          "crude"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "China Faces Its Biggest Oil Demand Slump on Record",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
+      "snippet": "Crude oil demand in the world’s largest importer could drop by 8% this year, according to state energy major Sinopec. This would be the sharpest demand drop in China on record, Bloomberg reported today. Demand for crude oil in the country could drop to 716 million tons this year as a result of the w",
+      "published_at": "2026-12-10T08:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 11,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 34.7,
+        "recency_multiplier": 0.79
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "demand"
+        ],
+        "geography": [
+          "china"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "Rigzone"
+      ],
+      "first_seen_at": "2026-12-10T07:59:56+00:00",
+      "update_count": 8,
+      "thread_started_at": "2026-11-27T15:12:09+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/44950fa3266acd0e2ba07d3f9f10ac55f23abcc5.mp3",
+      "spoken": "Update. China Faces Its Biggest Oil Demand Slump on Record.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "TC Moray West OFTO Limited: notice of confirmation of determination to grant the licence",
+      "url": "https://www.ofgem.gov.uk/decision/tc-moray-west-ofto-limited-notice-confirmation-determination-grant-licence",
+      "snippet": "This notice confirms the determination made by the Authority on 18 November 2026 to grant an offshore transmission licence to TC Moray West OFTO Limited.",
+      "published_at": "2026-12-10T12:00:00+00:00",
       "type": "regulation",
       "source": "ofgem",
       "source_name": "Ofgem",
       "authority": 22,
       "tier": 2,
       "has_magnitude": false,
-      "score": 30,
+      "score": 10,
       "tags": [
         "infrastructure",
         "regulation"
@@ -6727,248 +7026,32 @@
       "nature": "",
       "why": {
         "authority": 16.1,
-        "themes": 17.1,
-        "geo_band": "primary",
-        "geography": 16,
+        "themes": 10.4,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 49.2,
-        "recency_multiplier": 0.44
+        "raw": 26.5,
+        "recency_multiplier": 1
       },
       "matched": {
         "infrastructure": [
-          "terminal",
           "transmission"
         ],
         "regulation": [
-          "consultation"
-        ],
-        "geography": [
-          "bacton"
+          "licence"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/89e4765a0656aeab468c064fbd7c4a07600a56f9.mp3",
-      "spoken": "Bacton terminal site redevelopment re-opener consultation."
-    },
-    {
-      "title": "Atlantic and Pacific LNG rates down for third week in a row",
-      "url": "https://lngprime.com/americas/atlantic-and-pacific-lng-rates-down-for-third-week-in-a-row/200662/",
-      "snippet": "Atlantic and Pacific spot liquefied natural gas (LNG) shipping rates dropped for the third week in a row, according to Spark Commodities.",
-      "published_at": "2026-11-27T11:08:26+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 10,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 23.1,
-        "recency_multiplier": 0.94
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.rigzone.com/news/australias_federal_court_upholds_north_west_shelf_life_extension-11-dec-2026-185293-article/?rss=true",
+        "title": "Australia's Federal Court Upholds North West Shelf Life Extension",
+        "published_at": "2026-12-11T13:26:53+00:00"
       },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "oil_macro": [
-          "rates"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Shell, IRH seal LNG supply deal",
-      "url": "https://lngprime.com/contracts-and-tenders/shell-irh-seal-lng-supply-deal/200686/",
-      "snippet": "IRH Global Trading, part of UAE-based IRH, has signed a term deal to buy liquefied natural gas (LNG) from a unit of UK-based LNG giant Shell.",
-      "published_at": "2026-11-27T11:06:10+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 36.4,
-        "recency_multiplier": 0.6
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "uk"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d871e376a3d6fbe52497cc8a47f5a0b3f66ae87d.mp3",
-      "spoken": "Shell, IRH seal L N G supply deal."
-    },
-    {
-      "title": "India busts cyberfraud and trafficking network rescuing 164 foreigners",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Lured by IT job promises, the victims were allegedly forced into cybercrime, police say.",
-      "published_at": "2026-11-27T10:01:07+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 6.7,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 21.9,
-        "recency_multiplier": 0.99
-      },
-      "matched": {
-        "infrastructure": [
-          "network"
-        ],
-        "geography": [
-          "india"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
-      "url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
-      "snippet": "An attack on Saudi Arabia's oil refinery in the southern province of Jazan temporarily halted some of the facility's operations and killed one worker, the latest assault by Yemen's Iran-backed Houthis on the kingdom's energy assets.",
-      "published_at": "2026-11-27T08:03:11+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "supply_disruption",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.9,
-        "themes": 15.6,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 62.5,
-        "recency_multiplier": 0.35
-      },
-      "matched": {
-        "geopolitics": [
-          "attack"
-        ],
-        "supply_disruption": [
-          "halted"
-        ],
-        "oil_macro": [
-          "refinery"
-        ],
-        "unplanned": [
-          "halted"
-        ],
-        "urgency": [
-          "halted"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 7,
-      "thread_started_at": "2026-11-19T10:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e5b81ba72f0e936cfb6b7ad4670262ea2fdee57a.mp3",
-      "spoken": "Update. Deadly Houthi Strike at Jazan Refinery Halts Some Operations."
-    },
-    {
-      "title": "Vitol’s LNG bunkering newbuild wraps up first operation",
-      "url": "https://lngprime.com/asia/vitols-lng-bunkering-newbuild-wraps-up-first-operation/200643/",
-      "snippet": "Vitol’s liquefied natural gas (LNG) bunkering and supply vessel, Vivit Asia LNG, has completed its first LNG bunkering operation in Malaysia.",
-      "published_at": "2026-11-27T07:45:50+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 25.4,
-        "recency_multiplier": 0.86
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "asia"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
+      "hidden": true
     },
     {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
@@ -7025,6 +7108,54 @@
       "hidden": true
     },
     {
+      "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+      "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
+      "snippet": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor.",
+      "published_at": "2026-12-07T16:18:20+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 14.6,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 38.4,
+        "recency_multiplier": 0.57
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear",
+          "reactor"
+        ],
+        "geography": [
+          "dutch"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+        "title": "Preferred location for new Dutch nuclear power plants named",
+        "published_at": "2026-12-11T16:27:31+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
       "snippet": "Mehdi Shams, the oil broker Iran sent to death row over $1.3 billion in missing crude proceeds, is again moving Iranian petroleum products through companies in Britain and the UAE after walking out of a Tehran prison in 2024, according to a Reuters special report published Wednesday. Five sanctions ",
@@ -7035,7 +7166,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 3,
+      "score": 1,
       "tags": [
         "geopolitics",
         "infrastructure",
@@ -7077,9 +7208,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.rigzone.com/news/wire/china_oil_demand_at_record_low_following_iran_war_sinopec_says-10-dec-2026-185278-article/?rss=true",
-        "title": "China Oil Demand at Record Low following Iran War, Sinopec Says",
-        "published_at": "2026-12-10T07:59:56+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -7137,9 +7268,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -7180,9 +7311,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -7279,9 +7410,9 @@
       "thread_started_at": "2026-11-29T12:55:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true
     },
@@ -7330,9 +7461,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f63dd01294d53dc26fa6b43a7dc3f01d27654fa.mp3",
@@ -7384,9 +7515,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c720250fce4ef36c2407628e3cbd79793f234bd.mp3",
@@ -7489,9 +7620,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a6750c3cb52b22ab3eff5f02620ff0515418c75.mp3",
@@ -7548,9 +7679,9 @@
       "spoken": "Update. India Eases Chinese Tanker Ban as Shipping Costs Soar.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true
     },
@@ -7605,9 +7736,9 @@
       "spoken": "Update. Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -7658,9 +7789,9 @@
       "thread_started_at": "2026-11-26T09:46:32+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -7710,9 +7841,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aeed580aa8b0d72043c697ef6150ca0751fbecbc.mp3",
@@ -7779,9 +7910,9 @@
       "spoken": "Update. Qatari L N G Tanker Ablaze After Strike in Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+        "title": "Italy’s Edison to get Qatari LNG cargo",
+        "published_at": "2026-12-11T10:43:53+00:00"
       },
       "hidden": true
     },
@@ -7830,9 +7961,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cc218501d3ff8d19f64ed8f86d2d2b2a1d271a4e.mp3",
@@ -7938,9 +8069,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+        "title": "Italy’s Edison to get Qatari LNG cargo",
+        "published_at": "2026-12-11T10:43:53+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2ad348b11536e5255d5d23a55ca9873d1c66312.mp3",
@@ -7998,9 +8129,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/acfe2e8565898c05473d9762a3cc9e63f3ea9aee.mp3",
@@ -8046,9 +8177,9 @@
       "thread_started_at": "2026-11-24T12:55:55+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8105,9 +8236,9 @@
       "spoken": "Update. U.S. Strikes Tanker Trying to Breach Blockade Against Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8264,9 +8395,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5e8b1f550cd129e2ab29ff36caa9ca70ce70cb52.mp3",
@@ -8419,9 +8550,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a6b1a9752e2122ac7253750c0f8c48dc9c7f7acc.mp3",
@@ -8579,9 +8710,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d3baf89e24f6bc6d8fafbcf2392439ecd277b316.mp3",
@@ -8634,9 +8765,9 @@
       "spoken": "Update. How the Iran War Is Permanently Reshaping Global Energy Markets.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8679,9 +8810,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8725,9 +8856,9 @@
       "thread_started_at": "2026-11-22T23:59:22+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8851,9 +8982,9 @@
       "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8899,9 +9030,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -8995,9 +9126,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+        "title": "Italy’s Edison to get Qatari LNG cargo",
+        "published_at": "2026-12-11T10:43:53+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
@@ -9101,9 +9232,9 @@
       "spoken": "Highway tunnel fire in China kills 26, state media reports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -9198,9 +9329,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -9412,9 +9543,9 @@
       "thread_started_at": "2026-11-21T21:31:03+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -9477,9 +9608,9 @@
       "thread_started_at": "2026-12-02T16:12:47+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true
     },
@@ -9593,9 +9724,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+        "title": "Italy’s Edison to get Qatari LNG cargo",
+        "published_at": "2026-12-11T10:43:53+00:00"
       },
       "hidden": true
     },
@@ -9799,9 +9930,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2c220ff575e41c0b7c8294287389ecfa2334cc48.mp3",
@@ -9847,9 +9978,9 @@
       "thread_started_at": "2026-11-20T18:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -9950,9 +10081,9 @@
       "spoken": "Update. Iran war live. Tehran threatens to hit regional energy hubs if attacked.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -10008,9 +10139,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -10071,9 +10202,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -10126,9 +10257,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+        "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+        "published_at": "2026-12-11T15:36:00+00:00"
       },
       "hidden": true
     },
@@ -10187,9 +10318,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -10350,9 +10481,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
@@ -10515,9 +10646,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -10716,9 +10847,9 @@
       "spoken": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -10975,9 +11106,9 @@
       "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -11023,9 +11154,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -11075,9 +11206,9 @@
       "spoken": "Update. Flames rise from burning ship near Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-        "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-        "published_at": "2026-12-10T10:15:00+00:00"
+        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+        "title": "Italy’s Edison to get Qatari LNG cargo",
+        "published_at": "2026-12-11T10:43:53+00:00"
       },
       "hidden": true
     },
@@ -11177,9 +11308,9 @@
       "spoken": "Police officer set on fire during Albania protests.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+        "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+        "published_at": "2026-12-11T17:30:00+00:00"
       },
       "hidden": true
     },
@@ -11241,9 +11372,9 @@
       "spoken": "Update. Iran war live. Tanker on fire in Hormuz as fighting in Yemen continues.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -11294,9 +11425,9 @@
       "spoken": "Update. Iran war live. Italy says drone in deadly Kuwait attack was made in Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     },
@@ -11344,300 +11475,6 @@
         "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
         "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
         "published_at": "2026-11-29T22:00:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "‘Playing with fire’: Trump faces GOP backlash over Nvidia CEO’s return",
-      "url": "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
-      "snippet": "Former Trump officials warn his push to reinstate NVIDIA&#039;s CEO could be the final straw for Republicans.",
-      "published_at": "2026-11-27T15:12:09+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.65
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-11-24T10:48:38+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
-        "title": "China Faces Its Biggest Oil Demand Slump on Record",
-        "published_at": "2026-12-10T08:30:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Australia sanctions suspects in Iran-linked anti-Semitic attacks",
-      "url": "https://www.aljazeera.com/news/2026/11/27/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks?traffic_source=rss",
-      "snippet": "Sanctions aim to restrict funds for two men alleged to have planned attacks for IRGC.",
-      "published_at": "2026-11-27T10:31:20+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 9,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 23.5,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "geopolitics": [
-          "sanctions"
-        ],
-        "geography": [
-          "australia"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 34,
-      "thread_started_at": "2026-11-14T20:00:00+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
-        "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-        "published_at": "2026-12-09T17:30:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "China Has More Than Enough Energy to Weather the Winter",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Has-More-Than-Enough-Energy-to-Weather-the-Winter.html",
-      "snippet": "China has enough thermal coal, natural gas, and enough reliable power backup to meet peaks in winter demand, Chinese state-owned news agency Xinhua reports. The State Grid Corporation of China anticipates a peak load of 1.24 billion kilowatts (kW) this winter, up by 72 million kW from a year earlier",
-      "published_at": "2026-11-27T10:20:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "infrastructure",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 9.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 23.2,
-        "recency_multiplier": 0.94
-      },
-      "matched": {
-        "infrastructure": [
-          "grid"
-        ],
-        "oil_macro": [
-          "demand"
-        ],
-        "geography": [
-          "china"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-11-24T23:05:11+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-        "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-        "published_at": "2026-11-29T22:00:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Petronas Greenlights Suriname's 1st Offshore Gas Project",
-      "url": "https://www.rigzone.com/news/petronas_greenlights_surinames_1st_offshore_gas_project-27-nov-2026-185181-article/?rss=true",
-      "snippet": "Petronas and Staatsolie made a positive Final Investment Decision to develop the Sloanea field offshore Suriname for liquefied natural gas production.",
-      "published_at": "2026-11-27T09:21:44+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.9,
-        "themes": 13.5,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 24.5,
-        "recency_multiplier": 0.89
-      },
-      "matched": {
-        "lng": [
-          "final investment decision"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-11-24T10:35:00+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
-        "title": "Japan Expects Little Change in Middle East Crude Share for 2027",
-        "published_at": "2026-11-30T16:30:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "‘Will I get taller?’: Gaza’s children suffer stunting amid war, blockade",
-      "url": "https://www.aljazeera.com/features/2026/11/27/will-i-get-taller-gazas-children-suffer-stunting-amid-war-blockade?traffic_source=rss",
-      "snippet": "One in eight children is stunted. Many have bones that have not matured the way they should. Treatment is elusive.",
-      "published_at": "2026-11-27T08:37:52+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 17.9,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 27.4,
-        "recency_multiplier": 0.79
-      },
-      "matched": {
-        "geopolitics": [
-          "blockade",
-          "war"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "title": "Stopping war in Trump’s age of hard power | Episode 3",
-        "published_at": "2026-12-05T10:39:19+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Iraq Delays Up to 30 Million Barrels of Crude Oil Shipments",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Delays-Up-to-30-Million-Barrels-of-Crude-Oil-Shipments.html",
-      "snippet": "Iraq’s SOMO has delayed loadings of crude oil cargoes to the tune of between 20 and 30 million barrels, according to a Bloomberg report citing unnamed sources. The reason for the delays has not been established yet, but the cargoes were supposed to be loaded this month; now, only some of them will b",
-      "published_at": "2026-11-27T08:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "oil_macro",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 13.3,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.1,
-        "recency_multiplier": 0.69
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "barrels"
-        ],
-        "lng": [
-          "cargoes"
-        ],
-        "unplanned": [
-          "delayed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 3,
-      "thread_started_at": "2026-11-23T09:45:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a100c6ae90a30deccc80a7285937f8474bf80af8.mp3",
-      "spoken": "Update. Iraq Delays Up to 30 Million Barrels of Crude Oil Shipments.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-        "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-        "published_at": "2026-11-30T06:35:00+00:00"
       },
       "hidden": true
     }
