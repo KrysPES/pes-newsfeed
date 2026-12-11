@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T18:16:43.995127+00:00",
+  "generated_at": "2026-12-11T18:20:38.579407+00:00",
   "item_count": 241,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 24
+    "high": 0,
+    "normal": 25
   },
   "superseded_count": 87,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1113
+        "ms": 1072
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 251068
+        "ms": 189797
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 8413
+        "ms": 4757
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 5,
         "error": null,
-        "ms": 75
+        "ms": 60
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 297
+        "ms": 312
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 287
+        "ms": 186
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 966
+        "ms": 1005
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 222
+        "ms": 128
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 473
+        "ms": 371
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 215
+        "ms": 181
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 533
+        "ms": 490
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 206
+        "ms": 162
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 158
+        "ms": 147
       }
     ]
   },
@@ -117,12 +117,12 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption",
         "nuclear"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -133,7 +133,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 70.7,
-        "recency_multiplier": 0.94
+        "recency_multiplier": 0.93
       },
       "matched": {
         "supply_disruption": [
@@ -260,56 +260,6 @@
       "spoken": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide."
     },
     {
-      "title": "EDF takes EPR2 programme final investment decision",
-      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
-      "snippet": "The final investment decision for the construction of three pairs of EPR2 reactors, at the Penly, Gravelines and Bugey sites in France, has been unanimously approved by EDF's board of directors.",
-      "published_at": "2026-12-11T16:08:03+00:00",
-      "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 53,
-      "tags": [
-        "lng",
-        "regulation",
-        "nuclear"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.9,
-        "themes": 22.9,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 46.8,
-        "recency_multiplier": 0.99
-      },
-      "matched": {
-        "lng": [
-          "final investment decision"
-        ],
-        "regulation": [
-          "approved by"
-        ],
-        "nuclear": [
-          "reactors"
-        ],
-        "geography": [
-          "france"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9475acb526a19771db3164596dcf26b039df3230.mp3",
-      "spoken": "E D F takes EPR2 programme final investment decision."
-    },
-    {
       "title": "UK’s South Hook terminal gets first Golden Pass LNG cargo",
       "url": "https://lngprime.com/americas/uks-south-hook-terminal-gets-first-golden-pass-lng-cargo/201310/",
       "snippet": "UK&#8217;s South Hook LNG terminal in Milford Haven recently received its first cargo from the Golden Pass LNG facility in Texas. The Port of Milford Haven announced the arrival of the first Golden Pass LNG cargo to the South Hook LNG terminal in a statement on Wednesday. &#8220;The milestone delive",
@@ -418,6 +368,56 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7d5e4e687199d15ad02855505744a4a08f27984c.mp3",
       "spoken": "Brent Climbs Back Above $90 as Middle East Tensions Rise."
+    },
+    {
+      "title": "EDF takes EPR2 programme final investment decision",
+      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+      "snippet": "The final investment decision for the construction of three pairs of EPR2 reactors, at the Penly, Gravelines and Bugey sites in France, has been unanimously approved by EDF's board of directors.",
+      "published_at": "2026-12-11T16:08:03+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 52,
+      "tags": [
+        "lng",
+        "regulation",
+        "nuclear"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 22.9,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 46.8,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "lng": [
+          "final investment decision"
+        ],
+        "regulation": [
+          "approved by"
+        ],
+        "nuclear": [
+          "reactors"
+        ],
+        "geography": [
+          "france"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9475acb526a19771db3164596dcf26b039df3230.mp3",
+      "spoken": "E D F takes EPR2 programme final investment decision."
     },
     {
       "title": "Energy price cap: updating the single-rate demand profile",
@@ -770,7 +770,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 51.6,
-        "recency_multiplier": 0.75
+        "recency_multiplier": 0.74
       },
       "matched": {
         "lng": [
@@ -954,7 +954,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 38.4,
-        "recency_multiplier": 0.95
+        "recency_multiplier": 0.94
       },
       "matched": {
         "oil_macro": [
@@ -1585,7 +1585,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 32.3,
-        "recency_multiplier": 0.98
+        "recency_multiplier": 0.97
       },
       "matched": {
         "geopolitics": [
@@ -3246,7 +3246,7 @@
         "magnitude": 0,
         "speculative": -12,
         "raw": 39,
-        "recency_multiplier": 0.64
+        "recency_multiplier": 0.63
       },
       "matched": {
         "infrastructure": [
