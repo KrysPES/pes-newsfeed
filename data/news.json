@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T03:56:20.284065+00:00",
+  "generated_at": "2026-12-11T04:00:57.750169+00:00",
   "item_count": 242,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 22
+    "high": 1,
+    "normal": 21
   },
   "superseded_count": 88,
   "sources": {
@@ -17,95 +17,141 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1204
+        "ms": 1575
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 182463
+        "ms": 181622
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 32763
+        "ms": 10901
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 453
+        "ms": 332
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 697
+        "ms": 209
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 210
+        "ms": 446
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1106
+        "ms": 1050
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 135
+        "ms": 98
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 790
+        "ms": 676
       },
       {
         "id": "rigzone",
         "ok": false,
         "count": 0,
         "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
-        "ms": 20219
+        "ms": 20221
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 580
+        "ms": 568
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 36,
         "error": null,
-        "ms": 81
+        "ms": 91
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 159
+        "ms": 139
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LV, CHP-2 Block-2",
+      "url": "https://umm.nordpoolgroup.com/#/messages/7a64cada-2566-47f7-b2f1-485d68cad76a/2",
+      "snippet": "Published: 11.12.2026 04:54:50 Publisher: AS Latvenergo Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: CHP-2 Block-2 Failure. Reason Unknown. Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available ",
+      "published_at": "2026-12-11T03:54:50+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 4,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-10T13:08:15+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/896ed2a3c0f5a80327013314530bb917dee4ff57.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LV, CHP-2 Block-2."
+    },
     {
       "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
@@ -209,52 +255,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a5d6e3b1493439cf43179ce117887524e6161e76.mp3",
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LV, CHP-2 Block-2",
-      "url": "https://umm.nordpoolgroup.com/#/messages/7a64cada-2566-47f7-b2f1-485d68cad76a/1",
-      "snippet": "Published: 11.12.2026 00:00:39 Publisher: AS Latvenergo Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: CHP-2 Block-2 Failure. Reason Unknown. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel",
-      "published_at": "2026-12-10T23:00:39+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 57,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.8
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 3,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-10T13:08:15+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5dfaaf429d6c0ae972186cee466c80fa7140a04b.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LV, CHP-2 Block-2."
     },
     {
       "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
@@ -853,7 +853,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 49.3,
-        "recency_multiplier": 0.74
+        "recency_multiplier": 0.73
       },
       "matched": {
         "nuclear": [
@@ -3519,7 +3519,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 28.8,
-        "recency_multiplier": 0.8
+        "recency_multiplier": 0.79
       },
       "matched": {
         "oil_macro": [
