@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T03:50:57.798931+00:00",
+  "generated_at": "2026-12-11T03:56:20.284065+00:00",
   "item_count": 242,
   "alert_counts": {
     "critical": 0,
     "high": 0,
-    "normal": 23
+    "normal": 22
   },
   "superseded_count": 88,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1578
+        "ms": 1204
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 205871
+        "ms": 182463
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 6684
+        "ms": 32763
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 521
+        "ms": 453
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 423
+        "ms": 697
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 221
+        "ms": 210
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1100
+        "ms": 1106
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 85
+        "ms": 135
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 727
+        "ms": 790
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 267
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20219
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 620
+        "ms": 580
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 36,
         "error": null,
-        "ms": 88
+        "ms": 81
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 143
+        "ms": 159
       }
     ]
   },
@@ -158,52 +158,6 @@
       "spoken": "Update. India Seeks to Become a Safe Haven for Gulf Oil Transfers."
     },
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LV, CHP-2 Block-2",
-      "url": "https://umm.nordpoolgroup.com/#/messages/7a64cada-2566-47f7-b2f1-485d68cad76a/1",
-      "snippet": "Published: 11.12.2026 00:00:39 Publisher: AS Latvenergo Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: CHP-2 Block-2 Failure. Reason Unknown. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel",
-      "published_at": "2026-12-10T23:00:39+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 58,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.8
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 3,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-10T13:08:15+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5dfaaf429d6c0ae972186cee466c80fa7140a04b.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LV, CHP-2 Block-2."
-    },
-    {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
       "snippet": "The UK power grid operator has issued a new warning of tight power margins for Monday, in yet another instance since colder temperatures settled in Europe this autumn. The UK’s National Energy System Operator (NESO) updated early on Monday an electricity margin notice first issued late on Sunday, wh",
@@ -255,6 +209,52 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a5d6e3b1493439cf43179ce117887524e6161e76.mp3",
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
+    },
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LV, CHP-2 Block-2",
+      "url": "https://umm.nordpoolgroup.com/#/messages/7a64cada-2566-47f7-b2f1-485d68cad76a/1",
+      "snippet": "Published: 11.12.2026 00:00:39 Publisher: AS Latvenergo Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: CHP-2 Block-2 Failure. Reason Unknown. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel",
+      "published_at": "2026-12-10T23:00:39+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 57,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 0.8
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 3,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-10T13:08:15+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5dfaaf429d6c0ae972186cee466c80fa7140a04b.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LV, CHP-2 Block-2."
     },
     {
       "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
@@ -690,55 +690,6 @@
       "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
     },
     {
-      "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
-      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
-      "snippet": "This week, the world’s second-largest nuclear power producer announced a large expansion of its sector. French president Emmanuel Macron revealed a plan to build up to 20 new reactors in the coming years, many of which will be next-gen models that he claims will constitute a “real revolution” in the",
-      "published_at": "2026-12-10T22:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "nuclear"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 14.6,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 49.3,
-        "recency_multiplier": 0.74
-      },
-      "matched": {
-        "nuclear": [
-          "nuclear",
-          "reactors"
-        ],
-        "geography": [
-          "france",
-          "french"
-        ],
-        "urgency": [
-          "announced"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-08T21:09:23+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c04da0757824cc1349c6161f35f481791cfafa01.mp3",
-      "spoken": "Update. Can Macron's Nuclear Push Keep France Ahead of China?"
-    },
-    {
       "title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
       "snippet": "European benchmark natural gas prices inched up in early trade in Amsterdam on Thursday, but remained near two-month lows as Europe continues to attract most of the spot LNG supply, slowing the pace of withdrawals from storage. The front-month price at the Dutch Title Transfer Facility (TTF), the be",
@@ -876,6 +827,55 @@
       "spoken": "Approval of the modified Access Rules and Charging Methodology for the I F A and I F A 2 Interconnectors."
     },
     {
+      "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
+      "snippet": "This week, the world’s second-largest nuclear power producer announced a large expansion of its sector. French president Emmanuel Macron revealed a plan to build up to 20 new reactors in the coming years, many of which will be next-gen models that he claims will constitute a “real revolution” in the",
+      "published_at": "2026-12-10T22:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 14.6,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 49.3,
+        "recency_multiplier": 0.74
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear",
+          "reactors"
+        ],
+        "geography": [
+          "france",
+          "french"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-08T21:09:23+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c04da0757824cc1349c6161f35f481791cfafa01.mp3",
+      "spoken": "Update. Can Macron's Nuclear Push Keep France Ahead of China?"
+    },
+    {
       "title": "Taiwan’s LNG imports down in November",
       "url": "https://lngprime.com/asia/taiwans-lng-imports-down-in-november/201333/",
       "snippet": "Taiwan’s monthly liquefied natural gas (LNG) imports fell year-on-year in November, with Australia being the top supplier, according to customs data.",
@@ -999,54 +999,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c9e1d9ed4a24e55b73d90868d662d52cfc447e5.mp3",
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
-    },
-    {
-      "title": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
-      "url": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
-      "snippet": "Booming LNG exports from everywhere but the Middle East have become one of the hallmarks of the year. Nowhere is this trend more pronounced than in the United States, the world’s top exporter, which is currently building some 400 billion cu m in new gas pipeline capacity to feed its LNG exports. Thi",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 42,
-      "tags": [
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 24.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 38.6,
-        "recency_multiplier": 0.87
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "lng exports"
-        ],
-        "infrastructure": [
-          "pipeline"
-        ],
-        "geography": [
-          "united states",
-          "middle east"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/847e6d0b75ece140934b55dbef4dc937c50d8eeb.mp3",
-      "spoken": "U.S. Gas Pipeline Boom Fuels Billions in New Investment."
     },
     {
       "title": "MOL secures charter deal for LNG-powered bulker",
@@ -1179,6 +1131,54 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ffbf778222cee71162d793c72e81128da79adf9a.mp3",
       "spoken": "Several students killed in blast beside Afghan school."
+    },
+    {
+      "title": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
+      "url": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
+      "snippet": "Booming LNG exports from everywhere but the Middle East have become one of the hallmarks of the year. Nowhere is this trend more pronounced than in the United States, the world’s top exporter, which is currently building some 400 billion cu m in new gas pipeline capacity to feed its LNG exports. Thi",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 24.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 38.6,
+        "recency_multiplier": 0.86
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng exports"
+        ],
+        "infrastructure": [
+          "pipeline"
+        ],
+        "geography": [
+          "united states",
+          "middle east"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/847e6d0b75ece140934b55dbef4dc937c50d8eeb.mp3",
+      "spoken": "U.S. Gas Pipeline Boom Fuels Billions in New Investment."
     },
     {
       "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
