@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T11:41:26.642480+00:00",
+  "generated_at": "2026-12-12T11:50:17.215933+00:00",
   "item_count": 241,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 23
+    "high": 1,
+    "normal": 22
   },
   "superseded_count": 85,
   "sources": {
@@ -17,143 +17,142 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 591
+        "ms": 851
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 250371
+        "ms": 196858
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 22383
+        "ms": 5662
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 400
+        "ms": 266
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 355
+        "ms": 279
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 85
+        "ms": 112
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 667
+        "ms": 672
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 46
+        "ms": 255
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 638
+        "ms": 639
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 157
+        "ms": 178
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 292
+        "ms": 449
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 31,
         "error": null,
-        "ms": 184
+        "ms": 329
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 136
+        "ms": 288
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Ringhals block 4",
-      "url": "https://umm.nordpoolgroup.com/#/messages/3948e79d-0ec2-49db-a87d-c55f506bc461/3",
-      "snippet": "Published: 12.12.2026 08:54:20 Publisher: Ringhals AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Start up sequence are taking longer than expected. Remarks: Unit 4 will be back on grid 13/12 06:00&#xa;Normal production expected in 30 hours af",
-      "published_at": "2026-12-12T07:54:20+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Tynagh Energy Limited",
+      "url": "https://umm.nordpoolgroup.com/#/messages/0a0cfcc9-e1ae-495f-bb90-45818ee749da/6",
+      "snippet": "Published: 12.12.2026 12:43:43 Publisher: Tynagh Energy Limited Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: HRSG tube leak Remarks: HRSG tube leak identified and under investigation Production Units Unit Name Unit EIC Area Installed Capacity A",
+      "published_at": "2026-12-12T11:43:43+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 63,
+      "score": 70,
       "tags": [
-        "supply_disruption",
-        "infrastructure"
+        "supply_disruption"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 12.4,
+        "themes": 16.8,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 70.3,
-        "recency_multiplier": 0.87
+        "raw": 74.7,
+        "recency_multiplier": 1
       },
       "matched": {
         "supply_disruption": [
-          "unplanned"
-        ],
-        "infrastructure": [
-          "grid"
+          "unplanned",
+          "leak"
         ],
         "unplanned": [
           "unplanned",
-          "failure"
+          "failure",
+          "leak"
         ],
         "urgency": [
           "unplanned"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d17499988be963cdee5be43c73da9190802ee7c7.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Ringhals block 4."
+      "first_seen_at": "2026-12-12T07:54:20+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/34e72fef4fff5f475c426ca02ea2436eef286f01.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Tynagh Energy Limited."
     },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
