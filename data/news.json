@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T20:07:51.299615+00:00",
-  "item_count": 238,
+  "generated_at": "2026-12-14T05:26:40.600062+00:00",
+  "item_count": 234,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 22
+    "high": 1,
+    "normal": 21
   },
   "superseded_count": 85,
   "sources": {
@@ -17,95 +17,141 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1267
+        "ms": 1099
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 196217
+        "ms": 109283
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 20074
+        "ms": 2430
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 194
+        "ms": 172
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 470
+        "ms": 43
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 181
+        "ms": 58
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1160
+        "ms": 781
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 127
+        "ms": 26
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 778
+        "ms": 552
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 373
+        "ms": 22
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 573
+        "ms": 263
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 27,
+        "count": 32,
         "error": null,
-        "ms": 278
+        "ms": 25
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 197
+        "ms": 40
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, NL, EEMS 5",
+      "url": "https://umm.nordpoolgroup.com/#/messages/581cd3bb-048c-4a33-926e-a9974e1fbdbb/1",
+      "snippet": "Published: 14.12.2026 06:03:56 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or Test",
+      "published_at": "2026-12-14T05:03:56+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-12T18:38:51+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7ea1b9aaf86ddf5d007e220ce9ee600576fd0d89.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, EEMS 5."
+    },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
@@ -499,6 +545,50 @@
       "spoken": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains."
     },
     {
+      "title": "Forty Indian coal miners feared trapped after mine explosion",
+      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+      "snippet": "Officials say rescue operations under way after Sunday evening blast in West Bengal; local media report two deaths",
+      "published_at": "2026-12-14T02:15:28+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 49,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 46.3,
+        "recency_multiplier": 0.91
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion",
+          "blast"
+        ],
+        "unplanned": [
+          "explosion"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 5,
+      "thread_started_at": "2026-12-12T08:35:15+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a19492a54af955a5306332d68f4253c410562c3d.mp3",
+      "spoken": "Update. Forty Indian coal miners feared trapped after mine explosion."
+    },
+    {
       "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
       "snippet": "Crude oil prices are on course for a deep drop this week, with Brent at below $90 per barrel and WTI slipping below $80 per barrel, amid reports about surging oil exports from the Middle East and despite other reports saying some shipowners were reluctant to take jobs on the Persian Gulf routes. At ",
@@ -685,53 +775,6 @@
       "spoken": "Palisades enters cold shutdown on road to restart."
     },
     {
-      "title": "Enagas: Musel LNG terminal enters Spain’s regulated gas framework",
-      "url": "https://lngprime.com/europe/enagas-musel-lng-terminal-enters-spains-regulated-gas-framework/200715/",
-      "snippet": "The Enagas-owned El Musel LNG terminal in Gijon will be fully incorporated into the regulated framework governing the Spanish gas system on January 1, 2027.",
-      "published_at": "2026-11-30T05:19:00+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 47,
-      "tags": [
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 24.8,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 48,
-        "recency_multiplier": 0.81
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "lng terminal"
-        ],
-        "infrastructure": [
-          "terminal"
-        ],
-        "geography": [
-          "spain"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4dfff09857976b871db3cfdf2892826426585967.mp3",
-      "spoken": "Enagas. Musel L N G terminal enters Spain’s regulated gas framework."
-    },
-    {
       "title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
       "snippet": "European benchmark natural gas prices inched up in early trade in Amsterdam on Thursday, but remained near two-month lows as Europe continues to attract most of the spot LNG supply, slowing the pace of withdrawals from storage. The front-month price at the Dutch Title Transfer Facility (TTF), the be",
@@ -911,6 +954,56 @@
       "spoken": "Netherlands was top destination for US L N G in September."
     },
     {
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "snippet": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting &#039;oil smuggling&#039; in Hormuz Strait.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 43,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 32,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 45.5,
+        "recency_multiplier": 0.77
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "offensive",
+          "war",
+          "attack"
+        ],
+        "geography": [
+          "hormuz"
+        ],
+        "speculative": [
+          "may"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 25,
+      "thread_started_at": "2026-11-30T00:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/454c9374804df482746406811704774a1f518f39.mp3",
+      "spoken": "Update. Iran war live. IRGC claims Kuwait attack. Trump says US may go on offensive."
+    },
+    {
       "title": "CMP417 Connection and Use of System Code (CUSC) and CM093 System Operator Transmission Owner Code (STC) changes",
       "url": "https://www.ofgem.gov.uk/code-modification/cmp417-connection-and-use-system-code-cusc-and-cm093-system-operator-transmission-owner-code-stc-changes",
       "snippet": "Outcome of changes to Connection and Use of System Code CMP417 and System Operator Transmission Owner Code (STC) CM093",
@@ -948,99 +1041,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c9e1d9ed4a24e55b73d90868d662d52cfc447e5.mp3",
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
-    },
-    {
-      "title": "Residents remain in shock after Serbia’s Baric explosion",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-      "snippet": "Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.",
-      "published_at": "2026-12-13T13:52:09+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 42,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 46.3,
-        "recency_multiplier": 0.74
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion",
-          "blast"
-        ],
-        "unplanned": [
-          "explosion",
-          "damage"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 3,
-      "thread_started_at": "2026-12-12T08:35:15+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e8b96645dd361bea50bc518c6d5dc05487bf3f53.mp3",
-      "spoken": "Update. Residents remain in shock after Serbia’s Baric explosion."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Grange IL6 (GU_407600)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/2c2c3faa-a236-4b3b-8af6-2c12de5e20ff/4",
-      "snippet": "Published: 12.12.2026 19:38:51 Publisher: Grange Backup Power Limited Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Issue on fire fight system Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fu",
-      "published_at": "2026-12-12T18:38:51+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 42,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 74.7,
-        "recency_multiplier": 0.45
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "fire"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure",
-          "fire"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 7,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-12T14:17:03+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7f68e730086853ac78a48177b1166b6f12305899.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Grange IL6, GU_407600."
     },
     {
       "title": "MOL secures charter deal for LNG-powered bulker",
@@ -1368,50 +1368,6 @@
       "thread_started_at": "2026-12-01T08:33:55+00:00"
     },
     {
-      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-      "snippet": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-      "published_at": "2026-11-30T03:06:39+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 41,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 47,
-        "recency_multiplier": 0.69
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire",
-          "blaze"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-11-26T23:03:16+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6384dc8c475b0539d9b408ab04616ab14c133a6d.mp3",
-      "spoken": "Update. Blaze at Hong Kong warehouse triggers probe and inspections."
-    },
-    {
       "title": "EDF takes EPR2 programme final investment decision",
       "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
       "snippet": "The final investment decision for the construction of three pairs of EPR2 reactors, at the Penly, Gravelines and Bugey sites in France, has been unanimously approved by EDF's board of directors.",
@@ -1588,6 +1544,50 @@
         ],
         "infrastructure": [
           "terminal"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Cameron LNG gets pre-filing waiver for capacity boost",
+      "url": "https://lngprime.com/americas/cameron-lng-gets-pre-filing-waiver-for-capacity-boost/201466/",
+      "snippet": "US LNG exporter Sempra Infrastructure has secured a pre-filling waiver from the US FERC to increase the authorized export capacity of the Cameron LNG export terminal in Louisiana. FERC said in a letter dated December 11 it determined that Cameron LNG&#8217;s forthcoming proposal to increase the expo",
+      "published_at": "2026-12-14T05:18:00+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 38,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 11.3,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 29.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "infrastructure": [
+          "terminal"
+        ],
+        "geography": [
+          "cameron lng"
         ]
       },
       "duplicate_count": 0,
@@ -3630,53 +3630,6 @@
       "also_reported_by": [],
       "update_count": 1,
       "thread_started_at": "2026-12-07T16:18:20+00:00"
-    },
-    {
-      "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-      "snippet": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies lin",
-      "published_at": "2026-12-11T16:00:11+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "infrastructure",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 23.5,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 32.3,
-        "recency_multiplier": 0.68
-      },
-      "matched": {
-        "geopolitics": [
-          "sanctions",
-          "attack"
-        ],
-        "infrastructure": [
-          "network"
-        ],
-        "oil_macro": [
-          "crude"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 24,
-      "thread_started_at": "2026-11-30T00:00:00+00:00"
     },
     {
       "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
@@ -6698,145 +6651,157 @@
       "spoken": "Update. OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota."
     },
     {
-      "title": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
-      "snippet": "Europe-bound loadings of Azeri BTC from Ceyhan are on course to reach a 16-month high of around 480,000 b/d in November, with Italy expected to take roughly 350,000 b/d, or nearly three-quarters of the total. The rise follows a strong October performance of the grade, when its premium to Dated Brent",
-      "published_at": "2026-11-30T00:00:00+00:00",
+      "title": "Residents remain in shock after Serbia’s Baric explosion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+      "snippet": "Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.",
+      "published_at": "2026-12-13T13:52:09+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 13,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 46.3,
+        "recency_multiplier": 0.74
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion",
+          "blast"
+        ],
+        "unplanned": [
+          "explosion",
+          "damage"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 3,
+      "thread_started_at": "2026-12-12T08:35:15+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e8b96645dd361bea50bc518c6d5dc05487bf3f53.mp3",
+      "spoken": "Update. Residents remain in shock after Serbia’s Baric explosion.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "title": "Forty Indian coal miners feared trapped after mine explosion",
+        "published_at": "2026-12-14T02:15:28+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "snippet": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "published_at": "2026-12-13T20:59:41+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 11,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 47,
+        "recency_multiplier": 0.61
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion",
+          "blast"
+        ],
+        "unplanned": [
+          "explosion"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "title": "Forty Indian coal miners feared trapped after mine explosion",
+        "published_at": "2026-12-14T02:15:28+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+      "snippet": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies lin",
+      "published_at": "2026-12-11T16:00:11+00:00",
       "type": "news",
       "source": "oilprice",
       "source_name": "OilPrice.com",
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 30,
+      "score": 9,
       "tags": [
+        "geopolitics",
+        "infrastructure",
         "oil_macro"
       ],
       "alert": "low",
       "nature": "",
       "why": {
         "authority": 8.8,
-        "themes": 9,
-        "geo_band": "secondary",
-        "geography": 10,
+        "themes": 23.5,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 27.7,
-        "recency_multiplier": 0.78
-      },
-      "matched": {
-        "oil_macro": [
-          "brent",
-          "barrel"
-        ],
-        "geography": [
-          "europe",
-          "italy"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
-      "url": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html",
-      "snippet": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections easing fears of wider conflict and helping unwind some geopolitical risk premiums. Brent crude was trading at $95.00 per barrel at 2:50 p.m. ",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "oil_macro",
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 18.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 32.6,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "brent",
-          "barrel"
-        ],
-        "geopolitics": [
-          "conflict"
-        ],
-        "geography": [
-          "middle east"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "snippet": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coal where possible. At the end of October, ",
-      "published_at": "2026-11-29T22:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "oil_macro",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 26.9,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 45.6,
-        "recency_multiplier": 0.48
+        "raw": 32.3,
+        "recency_multiplier": 0.68
       },
       "matched": {
         "geopolitics": [
-          "persian gulf"
+          "sanctions",
+          "attack"
+        ],
+        "infrastructure": [
+          "network"
         ],
         "oil_macro": [
-          "demand",
-          "demand destruction"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "europe"
+          "crude"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f9f7c5f6d031aabc88e3bbdbe8ddc35da772c459.mp3",
-      "spoken": "Qatar’s L N G Recovery Falls Short as Winter Gas Demand Rises.",
-      "update_count": 1,
-      "thread_started_at": "2026-11-27T18:42:50+00:00"
+      "update_count": 24,
+      "thread_started_at": "2026-11-30T00:00:00+00:00",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
+      },
+      "hidden": true
     },
     {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
@@ -6936,9 +6901,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-        "title": "Residents remain in shock after Serbia’s Baric explosion",
-        "published_at": "2026-12-13T13:52:09+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "title": "Forty Indian coal miners feared trapped after mine explosion",
+        "published_at": "2026-12-14T02:15:28+00:00"
       },
       "hidden": true
     },
@@ -6989,9 +6954,9 @@
       "spoken": "Update. Serbia explosion survivors describe waking to screams and blasts rocking homes.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-        "title": "Residents remain in shock after Serbia’s Baric explosion",
-        "published_at": "2026-12-13T13:52:09+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "title": "Forty Indian coal miners feared trapped after mine explosion",
+        "published_at": "2026-12-14T02:15:28+00:00"
       },
       "hidden": true
     },
@@ -7037,9 +7002,9 @@
       "spoken": "Serbia live. Explosion at Serbia defence facility injures 700.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-        "title": "Residents remain in shock after Serbia’s Baric explosion",
-        "published_at": "2026-12-13T13:52:09+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "title": "Forty Indian coal miners feared trapped after mine explosion",
+        "published_at": "2026-12-14T02:15:28+00:00"
       },
       "hidden": true
     },
@@ -7373,9 +7338,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -7416,9 +7381,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -7671,9 +7636,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c720250fce4ef36c2407628e3cbd79793f234bd.mp3",
@@ -7776,9 +7741,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a6750c3cb52b22ab3eff5f02620ff0515418c75.mp3",
@@ -7892,9 +7857,9 @@
       "spoken": "Update. Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -7997,9 +7962,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aeed580aa8b0d72043c697ef6150ca0751fbecbc.mp3",
@@ -8333,9 +8298,9 @@
       "thread_started_at": "2026-11-24T12:55:55+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -8440,9 +8405,9 @@
       "spoken": "Update. U.S. Strikes Tanker Trying to Breach Blockade Against Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -8969,9 +8934,9 @@
       "spoken": "Update. How the Iran War Is Permanently Reshaping Global Energy Markets.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -9014,9 +8979,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -9060,9 +9025,9 @@
       "thread_started_at": "2026-11-22T23:59:22+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -9186,9 +9151,9 @@
       "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -9234,9 +9199,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -9533,9 +9498,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -10134,9 +10099,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2c220ff575e41c0b7c8294287389ecfa2334cc48.mp3",
@@ -10182,9 +10147,9 @@
       "thread_started_at": "2026-11-20T18:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -10285,9 +10250,9 @@
       "spoken": "Update. Iran war live. Tehran threatens to hit regional energy hubs if attacked.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -10343,9 +10308,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -10406,9 +10371,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -10522,9 +10487,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -10685,9 +10650,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
@@ -10850,9 +10815,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+        "published_at": "2026-12-14T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -11214,153 +11179,6 @@
         "url": "https://lngprime.com/asia/chinas-gas-imports-down-in-november/201291/",
         "title": "China’s gas imports down in November",
         "published_at": "2026-12-09T09:00:52+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Osaka Gas invests in Australian biomethane developer",
-      "url": "https://lngprime.com/australia-and-oceania/osaka-gas-invests-in-australian-biomethane-developer/200729/",
-      "snippet": "Japan’s city gas supplier and LNG importer, Osaka Gas, has agreed to invest in Australian biomethane project developer Optimal Renewable Gas.",
-      "published_at": "2026-11-30T05:18:44+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 25.4,
-        "recency_multiplier": 0.86
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "japan"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://lngprime.com/australia-and-oceania/chevron-and-woodside-wrap-up-australian-lng-asset-swap-deal/200718/",
-        "title": "Chevron and Woodside wrap up Australian LNG asset swap deal",
-        "published_at": "2026-11-30T06:43:26+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-      "snippet": "Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.",
-      "published_at": "2026-11-30T03:57:40+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 16.6,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.1,
-        "recency_multiplier": 0.73
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 44,
-      "thread_started_at": "2026-11-16T23:00:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c6cadb6d5776b4efd31d2f4fcdc25edcf0facc88.mp3",
-      "spoken": "Update. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Iran war live: US claims to destroy Iranian mine-laying drone in Hormuz",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-      "snippet": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 17.9,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.4,
-        "recency_multiplier": 0.78
-      },
-      "matched": {
-        "geopolitics": [
-          "drone",
-          "war"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-        "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "published_at": "2026-12-11T16:00:11+00:00"
       },
       "hidden": true
     }
