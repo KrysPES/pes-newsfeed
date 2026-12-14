@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T10:27:17.735397+00:00",
-  "item_count": 243,
+  "generated_at": "2026-12-14T10:33:02.640496+00:00",
+  "item_count": 244,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
+    "high": 2,
     "normal": 23
   },
-  "superseded_count": 88,
+  "superseded_count": 89,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,77 +17,77 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 622
+        "ms": 1115
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 213642
+        "ms": 242260
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2761
+        "ms": 17499
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 1,
         "error": null,
-        "ms": 17
+        "ms": 16
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 38
+        "ms": 79
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 49
+        "ms": 89
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 775
+        "ms": 813
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 20
+        "ms": 28
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 285
+        "ms": 344
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 24
+        "ms": 32
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 280
+        "ms": 271
       },
       {
         "id": "bbc_world",
@@ -101,7 +101,7 @@
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 32
+        "ms": 31
       }
     ]
   },
@@ -156,6 +156,58 @@
       "first_seen_at": "2026-12-14T04:42:58+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9d5560253db52e6767d8ff785a6b384d788c3fce.mp3",
       "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Ringhals block 4."
+    },
+    {
+      "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+      "snippet": "Three oil tankers hit naval mines and caught fire east of the Strait of Hormuz early on Monday, the Iranian navy said, adding that the vessels were travelling in what Iran has designated as a “prohibited area” in the waters in and near the chokepoint. The three tankers were moving at dawn with their",
+      "published_at": "2026-12-14T10:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 21.7,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 24,
+      "thread_started_at": "2026-12-01T06:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e1ce16a4bda456ffdc770f2b5e204353e3d25428.mp3",
+      "spoken": "Update. Iran Claims Three More Oil Tankers Hit Mines Near Hormuz."
     },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
@@ -446,7 +498,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 50.5,
-        "recency_multiplier": 0.9
+        "recency_multiplier": 0.89
       },
       "matched": {
         "lng": [
@@ -1645,54 +1697,6 @@
       "spoken": "South Korea’s LG battery plants hit by cyberattack. What we know."
     },
     {
-      "title": "Europe Gets a Lifeline as Asian LNG Demand Slumps",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Gets-a-Lifeline-as-Asian-LNG-Demand-Slumps.html",
-      "snippet": "Demand for liquefied natural gas in Asia is on the decline as winter turns mild in the largest consuming region and high prices prompt a search for cheaper alternatives. The lower Asian demand is good news for Europe, which desperately needs more gas. LNG shipments to Northeast Asia have dropped by ",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 39,
-      "tags": [
-        "lng",
-        "weather",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 12.5,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 31.3,
-        "recency_multiplier": 0.97
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "weather": [
-          "mild"
-        ],
-        "oil_macro": [
-          "demand"
-        ],
-        "geography": [
-          "europe"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
       "title": "Pertamina working to reactivate two Bontang liquefaction trains",
       "url": "https://lngprime.com/asia/pertamina-working-to-reactivate-two-bontang-liquefaction-trains/201241/",
       "snippet": "Indonesia's state-owned oil and gas firm Pertamina is working to reactivate two liquefaction trains at its Bontang liquefied natural gas (LNG) export terminal in Indonesia.",
@@ -1728,6 +1732,54 @@
         ],
         "infrastructure": [
           "terminal"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Europe Gets a Lifeline as Asian LNG Demand Slumps",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Gets-a-Lifeline-as-Asian-LNG-Demand-Slumps.html",
+      "snippet": "Demand for liquefied natural gas in Asia is on the decline as winter turns mild in the largest consuming region and high prices prompt a search for cheaper alternatives. The lower Asian demand is good news for Europe, which desperately needs more gas. LNG shipments to Northeast Asia have dropped by ",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 38,
+      "tags": [
+        "lng",
+        "weather",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 12.5,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.3,
+        "recency_multiplier": 0.96
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "weather": [
+          "mild"
+        ],
+        "oil_macro": [
+          "demand"
+        ],
+        "geography": [
+          "europe"
         ]
       },
       "duplicate_count": 0,
@@ -3409,48 +3461,6 @@
       "also_reported_by": []
     },
     {
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "snippet": "IndiGo said its systems had been restored and operations were returning to normal.",
-      "published_at": "2026-12-14T07:54:07+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 31,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 23.6,
-        "recency_multiplier": 0.96
-      },
-      "matched": {
-        "supply_disruption": [
-          "outage"
-        ],
-        "geography": [
-          "india"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-14T06:48:23+00:00"
-    },
-    {
       "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
       "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
       "snippet": "The U.K. has approved financial support for several energy storage projects linked to China despite growing fears that foreign interference could pose a risk to Europe’s energy systems. In June, the country’s energy regulator, Ofgem, published a provisional shortlist for new long-duration energy sto",
@@ -3654,7 +3664,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 22.6,
-        "recency_multiplier": 0.98
+        "recency_multiplier": 0.97
       },
       "matched": {
         "geopolitics": [
@@ -3668,43 +3678,46 @@
       "also_reported_by": []
     },
     {
-      "title": "Iran claims drone attack on Kuwaiti airbase",
-      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-      "snippet": "Kuwait&#039;s Foreign Ministry condemns &#039;repeated, criminal Iranian attacks&#039; on the country.",
-      "published_at": "2026-12-14T05:35:32+00:00",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "snippet": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "published_at": "2026-12-14T07:54:07+00:00",
       "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
       "tier": 2,
       "has_magnitude": false,
       "score": 30,
       "tags": [
-        "geopolitics"
+        "supply_disruption"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 9.5,
-        "themes": 17.9,
-        "geography": 0,
+        "authority": 10.2,
+        "themes": 8.4,
+        "geo_band": "tertiary",
+        "geography": 5,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 27.4,
-        "recency_multiplier": 0.8
+        "raw": 23.6,
+        "recency_multiplier": 0.95
       },
       "matched": {
-        "geopolitics": [
-          "drone",
-          "attack"
+        "supply_disruption": [
+          "outage"
+        ],
+        "geography": [
+          "india"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 23,
-      "thread_started_at": "2026-12-01T06:00:00+00:00"
+      "update_count": 1,
+      "thread_started_at": "2026-12-14T06:48:23+00:00"
     },
     {
       "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
@@ -6903,7 +6916,7 @@
       "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 16,
+      "score": 15,
       "tags": [
         "supply_disruption"
       ],
@@ -6919,7 +6932,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 51.3,
-        "recency_multiplier": 0.88
+        "recency_multiplier": 0.87
       },
       "matched": {
         "supply_disruption": [
@@ -6946,6 +6959,50 @@
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e0bbcfea287e3aba77d3f46b1a3259116e7cc4fa.mp3",
       "spoken": "Search underway for dozens trapped by India mine blast."
+    },
+    {
+      "title": "Iran claims drone attack on Kuwaiti airbase",
+      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+      "snippet": "Kuwait&#039;s Foreign Ministry condemns &#039;repeated, criminal Iranian attacks&#039; on the country.",
+      "published_at": "2026-12-14T05:35:32+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 17.9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 27.4,
+        "recency_multiplier": 0.8
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "attack"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
+      },
+      "hidden": true
     },
     {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
@@ -7299,9 +7356,9 @@
       "thread_started_at": "2026-11-30T00:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -7688,9 +7745,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -7775,9 +7832,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -8030,9 +8087,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c720250fce4ef36c2407628e3cbd79793f234bd.mp3",
@@ -8135,9 +8192,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a6750c3cb52b22ab3eff5f02620ff0515418c75.mp3",
@@ -8251,9 +8308,9 @@
       "spoken": "Update. Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -8356,9 +8413,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aeed580aa8b0d72043c697ef6150ca0751fbecbc.mp3",
@@ -8692,9 +8749,9 @@
       "thread_started_at": "2026-11-24T12:55:55+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -8799,9 +8856,9 @@
       "spoken": "Update. U.S. Strikes Tanker Trying to Breach Blockade Against Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9328,9 +9385,9 @@
       "spoken": "Update. How the Iran War Is Permanently Reshaping Global Energy Markets.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9373,9 +9430,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9419,9 +9476,9 @@
       "thread_started_at": "2026-11-22T23:59:22+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9545,9 +9602,9 @@
       "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9593,9 +9650,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -9892,9 +9949,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -10493,9 +10550,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2c220ff575e41c0b7c8294287389ecfa2334cc48.mp3",
@@ -10541,9 +10598,9 @@
       "thread_started_at": "2026-11-20T18:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -10644,9 +10701,9 @@
       "spoken": "Update. Iran war live. Tehran threatens to hit regional energy hubs if attacked.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -10702,9 +10759,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/09560c3ea0aa301e9aec94057df34b9c10067f37.mp3",
@@ -10765,9 +10822,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -10881,9 +10938,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
@@ -11044,9 +11101,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
@@ -11260,9 +11317,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "published_at": "2026-12-14T05:35:32+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+        "published_at": "2026-12-14T10:30:00+00:00"
       },
       "hidden": true
     },
