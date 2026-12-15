@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T04:36:04.874413+00:00",
-  "item_count": 242,
+  "generated_at": "2026-12-15T16:58:58.774259+00:00",
+  "item_count": 244,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 24
+    "high": 2,
+    "normal": 28
   },
-  "superseded_count": 97,
+  "superseded_count": 100,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,95 +17,201 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1062
+        "ms": 1543
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 260970
+        "ms": 254299
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2471
+        "ms": 4052
       },
       {
         "id": "ofgem",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "error": null,
-        "ms": 141
+        "ms": 746
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 203
+        "ms": 341
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 199
+        "ms": 194
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
-        "count": 51,
+        "count": 52,
         "error": null,
-        "ms": 850
+        "ms": 1067
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 45
+        "ms": 114
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 334
+        "ms": 577
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 73
+        "ms": 174
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 316
+        "ms": 437
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 31,
+        "count": 24,
         "error": null,
-        "ms": 155
+        "ms": 134
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 185
+        "ms": 202
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, DK2, Solar Park Lidsø",
+      "url": "https://umm.nordpoolgroup.com/#/messages/62b1ef32-7159-4e1f-93f4-a9cc276906d5/2",
+      "snippet": "Published: 15.12.2026 16:21:48 Publisher: Solar Park Lids&#xf8; ApS Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Grid infrastructure works. Re-energization unsuccessful. Remarks: Grid infrastructure works. Re-energization unsuccessful. Producti",
+      "published_at": "2026-12-15T15:21:48+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 68,
+      "tags": [
+        "supply_disruption",
+        "infrastructure"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 12.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 70.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "infrastructure": [
+          "grid"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-14T18:57:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cc61df130c0f09a524967dfc8488a5493218e1ac.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, DK2, Solar Park Lidsø."
+    },
+    {
+      "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+      "snippet": "A Qatari LNG carrier has been damaged by an attack with an unidentified object while transiting the Strait of Hormuz, the tanker owner said on Tuesday, following the second attack on a Qatari LNG vessel in a week. The Al Kharsaah carrier, jointly owned by Qatar Gas Transport Company, was hit on Mond",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 45.1,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 89.9,
+        "recency_multiplier": 0.74
+      },
+      "matched": {
+        "geopolitics": [
+          "attack",
+          "attacked",
+          "strait of hormuz"
+        ],
+        "lng": [
+          "lng",
+          "tanker",
+          "carrier"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "attacked"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 15,
+      "thread_started_at": "2026-12-02T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ec37b10d918a6bf930488efb7141d10c8279aa72.mp3",
+      "spoken": "Update. Second Qatari L N G Tanker Attacked in a Week as Gulf Shipping Risks Mount."
+    },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
@@ -513,6 +619,62 @@
       "spoken": "Energy price cap. updating the single-rate demand profile."
     },
     {
+      "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+      "snippet": "China is back to building its oil stocks, likely sending more than 2 million barrels per day (bpd) of crude to commercial and strategic storage in November, as its crude oil imports surged to pre-war levels while refinery rates slumped by 3%. China’s refinery throughput averaged 14.35 million bpd la",
+      "published_at": "2026-12-15T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 51,
+      "tags": [
+        "oil_macro",
+        "gas_storage",
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 27.2,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 53,
+        "recency_multiplier": 0.83
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "refinery",
+          "barrels",
+          "rates"
+        ],
+        "gas_storage": [
+          "storage",
+          "stocks"
+        ],
+        "geopolitics": [
+          "war"
+        ],
+        "geography": [
+          "china"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 9,
+      "thread_started_at": "2026-12-04T15:59:23+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2610337ab39ecfb5a782ef9eaca4f1feb3977186.mp3",
+      "spoken": "Update. China Builds Oil Stocks Again as Refining Rates Slide."
+    },
+    {
       "title": "Inpex uses robot for Naoetsu LNG terminal inspections",
       "url": "https://lngprime.com/asia/inpex-uses-robot-for-naoetsu-lng-terminal-inspections/201488/",
       "snippet": "Japan's Inpex has kicked off a demonstration test in October at its Naoetsu LNG import terminal in Joetsu, using a quadruped robot to autonomously conduct routine facility inspections.",
@@ -561,48 +723,94 @@
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
     },
     {
-      "title": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains",
-      "url": "https://lngprime.com/americas/nextdecade-seeks-ok-to-start-pre-filing-process-for-two-rio-grande-liquefaction-trains/200890/",
-      "snippet": "US LNG developer NextDecade is seeking approval from the Federal Energy Regulatory Commission to initiate the pre-filing process for two more liquefaction trains at its Rio Grande LNG terminal in the Port of Brownsville, Texas.",
-      "published_at": "2026-12-01T10:34:10+00:00",
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+      "snippet": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+      "published_at": "2026-12-15T15:53:26+00:00",
       "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
       "tier": 2,
       "has_magnitude": false,
       "score": 50,
       "tags": [
-        "lng",
-        "infrastructure"
+        "geopolitics",
+        "supply_disruption"
       ],
       "alert": "normal",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
-        "authority": 13.1,
-        "themes": 30,
+        "authority": 9.5,
+        "themes": 14,
         "geography": 0,
-        "event_nature": 0,
+        "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 43.2,
+        "raw": 43.5,
         "recency_multiplier": 1
       },
       "matched": {
-        "lng": [
-          "lng",
-          "liquefaction",
-          "lng terminal"
+        "geopolitics": [
+          "attack"
         ],
-        "infrastructure": [
-          "terminal"
+        "supply_disruption": [
+          "explosion"
+        ],
+        "unplanned": [
+          "explosion"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c96a0de39f71345d5c910bf2f70ec230a55db509.mp3",
-      "spoken": "NextDecade seeks OK to start pre-filing process for two Rio Grande liquefaction trains."
+      "update_count": 9,
+      "thread_started_at": "2026-12-12T06:51:55+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3de6c2db2c2be83d93b1138cac6ebc1be382aa23.mp3",
+      "spoken": "Update. More than 50 injured in explosion at concert in Colombia."
+    },
+    {
+      "title": "Europe Headed for Record Monthly LNG Imports",
+      "url": "https://www.rigzone.com/news/wire/europe_headed_for_record_monthly_lng_imports-15-dec-2026-185317-article/?rss=true",
+      "snippet": "Europe's imports of liquefied natural gas are set to hit a record this month.",
+      "published_at": "2026-12-15T14:38:01+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 48,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 20.8,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 41.8,
+        "recency_multiplier": 0.97
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ],
+        "geography": [
+          "europe"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c34dc6fbf1c10eabf117de2a8b59809ab9caf764.mp3",
+      "spoken": "Europe Headed for Record Monthly L N G Imports."
     },
     {
       "title": "AET secures charters for LNG-powered VLCCs",
@@ -794,6 +1002,107 @@
       "spoken": "US confirms FBI’s Patel made unannounced trip to Russia."
     },
     {
+      "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+      "snippet": "Oil prices slide as fears of a 2027 supply glut overshadow Gulf tensions and production cuts. Iraq Wins the Volume Battle and Loses the Price War - Iraq, the world’s sixth-largest producer, has been at the forefront of the past months’ Hormuz transit drive, relying on a network of global trading fir",
+      "published_at": "2026-12-15T16:14:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 47,
+      "tags": [
+        "geopolitics",
+        "infrastructure",
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 14.6,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 39.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "war"
+        ],
+        "infrastructure": [
+          "network"
+        ],
+        "oil_macro": [
+          "brent"
+        ],
+        "geography": [
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/328dae5442ebbf3161abf5a7de797f02a68bdc3e.mp3",
+      "spoken": "Brent Buckles Under the Weight of 2027 Oversupply Fears."
+    },
+    {
+      "title": "Uniper Secures 7-Year Energy Storage Toll with Flower",
+      "url": "https://www.rigzone.com/news/uniper_secures_7year_energy_storage_toll_with_flower-15-dec-2026-185319-article/?rss=true",
+      "snippet": "Uniper signed a seven-year offtake agreement with Swedish renewables company Flower securing 96 megawatts of battery energy storage capacity in Germany.",
+      "published_at": "2026-12-15T15:15:53+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 47,
+      "tags": [
+        "power_system",
+        "lng",
+        "gas_storage"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 17.9,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 38.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "power_system": [
+          "renewables",
+          "battery"
+        ],
+        "lng": [
+          "offtake"
+        ],
+        "gas_storage": [
+          "storage"
+        ],
+        "geography": [
+          "germany"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f7c9c56aedc62f7fdeb7d8c89e49980ff8acc486.mp3",
+      "spoken": "Uniper Secures 7-Year Energy Storage Toll with Flower."
+    },
+    {
       "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
       "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
       "snippet": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
@@ -880,52 +1189,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f7043360780fdcbfd67a87e0d280356dbb48abe.mp3",
       "spoken": "Trinidad Is Feeding Its L N G Plant and Starving Its Chemical Industry."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, BE, HERDERSBRUG 1",
-      "url": "https://umm.nordpoolgroup.com/#/messages/51d45472-9021-457e-a57e-62bab3fc5cad/3",
-      "snippet": "Published: 14.12.2026 19:57:00 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: Unavailability update. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable",
-      "published_at": "2026-12-14T18:57:00+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.55
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 3,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-14T10:15:42+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/94d7686f787a86566c2075e5d38b0ec2ba1a7d75.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, BE, Herdersbrug 1."
     },
     {
       "title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
@@ -1021,6 +1284,47 @@
       "spoken": "Approval of the modified Access Rules and Charging Methodology for the I F A and I F A 2 Interconnectors."
     },
     {
+      "title": "Melania Trump and IAEA unveil nuclear educational initiative",
+      "url": "https://www.world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative",
+      "snippet": "The International Atomic Energy Agency has announced a new educational initiative with the US First Lady, Melania Trump, with the goal of inspiring young people in America and around the world to learn about the peaceful applications of nuclear science and technology .",
+      "published_at": "2026-12-15T14:29:54+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 7.3,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.1,
+        "recency_multiplier": 0.96
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/782bc5203463c9541df2abdaa42e59ffffdfc1ad.mp3",
+      "spoken": "Melania Trump and IAEA unveil nuclear educational initiative."
+    },
+    {
       "title": "Taiwan’s LNG imports down in November",
       "url": "https://lngprime.com/asia/taiwans-lng-imports-down-in-november/201333/",
       "snippet": "Taiwan’s monthly liquefied natural gas (LNG) imports fell year-on-year in November, with Australia being the top supplier, according to customs data.",
@@ -1064,49 +1368,6 @@
       "spoken": "Taiwan’s L N G imports down in November."
     },
     {
-      "title": "Netherlands was top destination for US LNG in September",
-      "url": "https://lngprime.com/americas/netherlands-was-top-destination-for-us-lng-in-september/200839/",
-      "snippet": "LNG import terminals in the Netherlands were the top destinations for US liquefied natural gas cargoes in September this year, according to the Department of Energy’s LNG monthly report.",
-      "published_at": "2026-12-01T09:00:00+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 44,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 14.6,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.7,
-        "recency_multiplier": 0.96
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargoes"
-        ],
-        "geography": [
-          "netherlands"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c0e90edab84a18b96be6b3143cf81bbadf37afc9.mp3",
-      "spoken": "Netherlands was top destination for US L N G in September."
-    },
-    {
       "title": "CMP417 Connection and Use of System Code (CUSC) and CM093 System Operator Transmission Owner Code (STC) changes",
       "url": "https://www.ofgem.gov.uk/code-modification/cmp417-connection-and-use-system-code-cusc-and-cm093-system-operator-transmission-owner-code-stc-changes",
       "snippet": "Outcome of changes to Connection and Use of System Code CMP417 and System Operator Transmission Owner Code (STC) CM093",
@@ -1144,6 +1405,46 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c9e1d9ed4a24e55b73d90868d662d52cfc447e5.mp3",
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
+    },
+    {
+      "title": "TotalEnergies Lifts Casa dos Ventos Stake as Data Center Power Demand Grows",
+      "url": "https://www.rigzone.com/news/totalenergies_lifts_casa_dos_ventos_stake_as_data_center_power_demand_grows-15-dec-2026-185316-article/?rss=true",
+      "snippet": "TotalEnergies exercised an option to acquire an additional 15 percent in the Brazilian renewable energy developer, raising the French company's stake to 49 percent as it positions itself to benefit from growing electricity demand from data centers.",
+      "published_at": "2026-12-15T13:36:44+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 42,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 4.5,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 37.4,
+        "recency_multiplier": 0.9
+      },
+      "matched": {
+        "oil_macro": [
+          "demand"
+        ],
+        "geography": [
+          "french"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
     },
     {
       "title": "Papua LNG FID expected this week",
@@ -1378,49 +1679,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/fa063feed601a2c0e36b5b27bb25f668c56f7198.mp3",
       "spoken": "L N G Glut Is Coming, But Not For A Few Years."
-    },
-    {
-      "title": "Proposal to modify electricity licence of SP Transmission",
-      "url": "https://www.ofgem.gov.uk/consultation/proposal-modify-electricity-licence-sp-transmission",
-      "snippet": "Take part in our Statutory consultation on the proposed changes to the special licence conditions of SP Transmission Plc.",
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "type": "regulation",
-      "source": "ofgem",
-      "source_name": "Ofgem",
-      "authority": 22,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 41,
-      "tags": [
-        "regulation",
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 16.1,
-        "themes": 16.4,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 32.4,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "regulation": [
-          "consultation",
-          "licence"
-        ],
-        "infrastructure": [
-          "transmission"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-01T08:33:55+00:00"
     },
     {
       "title": "Shell completes first containership LNG bunkering in Le Havre",
@@ -1688,59 +1946,6 @@
       "spoken": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey."
     },
     {
-      "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-      "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-      "snippet": "The energy sector's main exchange-traded fund fell 4.8% on Friday, as Brent settled at $84.77 a barrel, its lowest close since August. Traders were betting that Benjamin Netanyahu's ouster as Israel's prime minister and a House vote to limit U.S. military action against Iran would drain the war prem",
-      "published_at": "2026-12-14T22:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 38,
-      "tags": [
-        "geopolitics",
-        "oil_macro",
-        "gas_storage"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 16.7,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 42.4,
-        "recency_multiplier": 0.7
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "oil_macro": [
-          "brent",
-          "barrel"
-        ],
-        "gas_storage": [
-          "stocks"
-        ],
-        "geography": [
-          "gulf"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 9,
-      "thread_started_at": "2026-12-02T13:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b385b88ede53fcbd352a362de92791ef8572d8b8.mp3",
-      "spoken": "Update. 5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger."
-    },
-    {
       "title": "China’s gas imports down in November",
       "url": "https://lngprime.com/asia/chinas-gas-imports-down-in-november/201291/",
       "snippet": "China’s natural gas imports, including pipeline gas and LNG, dropped in November compared with the same month in 2025, according to customs data.",
@@ -1969,6 +2174,85 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ba180fb39f4cd4d89168abf540ae7d8eca15a291.mp3",
       "spoken": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply."
+    },
+    {
+      "title": "USA to Take Bigger Slice of Crude Oil Output Pie in 2026",
+      "url": "https://www.rigzone.com/news/usa_to_take_bigger_slice_of_crude_oil_output_pie_in_2026-15-dec-2026-185320-article/?rss=true",
+      "snippet": "U.S. crude oil production is expected to make up almost 20 percent of global crude oil output in 2026, the U.S. Energy Information Administration outlined in its latest STEO.",
+      "published_at": "2026-12-15T15:29:04+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 36,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 4.5,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 27.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "crude"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+      "snippet": "Tankers that last week idled in the Arabian Sea following attacks near Fujairah have resumed their journeys to the shuttle pick-up spots offshore Oman and the UAE outside the Strait of Hormuz, shipping data monitored by Bloomberg showed on Tuesday. The return of at least four tankers en route to Fuj",
+      "published_at": "2026-12-15T09:45:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 36,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 16.6,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 41.4,
+        "recency_multiplier": 0.67
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 12,
+      "thread_started_at": "2026-12-01T06:00:00+00:00"
     },
     {
       "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
@@ -2454,91 +2738,6 @@
       "spoken": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade."
     },
     {
-      "title": "Pakistan gets no bids for December LNG cargo",
-      "url": "https://lngprime.com/asia/pakistan-gets-no-bids-for-december-lng-cargo/200883/",
-      "snippet": "State-owned Pakistan LNG has received no offers for a December spot LNG shipment, and it reportedly declined an offer for a January 2027 cargo because prices were too high.",
-      "published_at": "2026-12-01T09:48:32+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 35,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 26,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": -12,
-        "raw": 27.1,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "lng cargo",
-          "lng shipment"
-        ],
-        "speculative": [
-          "reportedly"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Former politicians to be investigated over Beirut port explosion",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-      "snippet": "Lebanese Judge Tarek Bitar has summoned 30 people for questioning over the Beirut port explosion.",
-      "published_at": "2026-12-14T20:46:57+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.68
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion"
-        ],
-        "unplanned": [
-          "explosion"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 7,
-      "thread_started_at": "2026-12-12T06:51:55+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/06eabea00d0f56a2c4a8f24b283a7e21ee75df30.mp3",
-      "spoken": "Update. Former politicians to be investigated over Beirut port explosion."
-    },
-    {
       "title": "Cameron LNG gets pre-filing waiver for capacity boost",
       "url": "https://lngprime.com/americas/cameron-lng-gets-pre-filing-waiver-for-capacity-boost/201466/",
       "snippet": "US LNG exporter Sempra Infrastructure has secured a pre-filing waiver from the US FERC to increase the authorized export capacity of the Cameron LNG export terminal in Louisiana.",
@@ -2725,134 +2924,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21a6cb4d8951271054e32f778869f00d7f17ece8.mp3",
       "spoken": "Five killed in explosion at Russian nuclear centre, officials say."
-    },
-    {
-      "title": "QatarEnergy pens 10-year LNG supply deal with India’s Gujarat Energy",
-      "url": "https://lngprime.com/asia/qatarenergy-pens-10-year-lng-supply-deal-with-indias-gujarat-energy/200900/",
-      "snippet": "State-owned LNG giant QatarEnergy has signed a 10-year liquefied natural gas (LNG) supply agreement with India’s Gujarat Energy.",
-      "published_at": "2026-12-01T10:57:32+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 25.4,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "india"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "snippet": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "published_at": "2026-12-01T09:19:50+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "infrastructure",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 15.2,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 25.4,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "infrastructure": [
-          "start-up"
-        ],
-        "oil_macro": [
-          "dollar"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-      "snippet": "China's oil demand peaked in 2025, the biggest Chinese and Asian refiner said last week, confirming that this year's Middle East crisis accelerated the shift toward electric vehicles. The supply disruption and the resulting spike in oil prices pushed consumers in the world's top crude oil importer t",
-      "published_at": "2026-12-15T01:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 33,
-      "tags": [
-        "oil_macro",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 14,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 27.8,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "demand"
-        ],
-        "supply_disruption": [
-          "disruption"
-        ],
-        "geography": [
-          "china",
-          "middle east"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 7,
-      "thread_started_at": "2026-12-04T15:59:23+00:00"
     },
     {
       "title": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
@@ -3053,6 +3124,90 @@
       "spoken": "UK Power Grid Chief Quits amid Supply Scrutiny."
     },
     {
+      "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
+      "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
+      "snippet": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels at or near UK ports.",
+      "published_at": "2026-12-15T14:34:07+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 7.3,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 25.1,
+        "recency_multiplier": 0.97
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear"
+        ],
+        "geography": [
+          "uk"
+        ],
+        "speculative": [
+          "could"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "New generation core developed for RITM-200 SMRs, says Rosatom",
+      "url": "https://www.world-nuclear-news.org/articles/new-generation-core-developed-for-ritm-200-smrs-says-rosatom",
+      "snippet": "A new design of cores for Rosatom's RITM-200 small modular reactors has been developed, which the Russian state nuclear corporation says will minimise human intervention and reduce generated waste .",
+      "published_at": "2026-12-15T10:42:14+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "nuclear"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 14.6,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 33.4,
+        "recency_multiplier": 0.72
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear",
+          "reactors"
+        ],
+        "geography": [
+          "russian"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "snippet": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
@@ -3174,17 +3329,17 @@
       "spoken": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round."
     },
     {
-      "title": "Samsung Heavy bags LNG carrier order",
-      "url": "https://lngprime.com/asia/samsung-heavy-bags-lng-carrier-order/200821/",
-      "snippet": "South Korean shipbuilding giant Samsung Heavy Industries has secured an order to build one liquefied natural gas (LNG) carrier for approximately $248 million.",
-      "published_at": "2026-12-01T07:23:18+00:00",
+      "title": "Kogas reports slightly lower gas sales in November",
+      "url": "https://lngprime.com/asia/kogas-reports-slightly-lower-gas-sales-in-november/201579/",
+      "snippet": "South Korean LNG importer Kogas said its gas sales fell 0.5 percent in November compared with last year.",
+      "published_at": "2026-12-15T10:27:38+00:00",
       "type": "news",
       "source": "lng_prime",
       "source_name": "LNG Prime",
       "authority": 18,
       "tier": 2,
-      "has_magnitude": false,
-      "score": 32,
+      "has_magnitude": true,
+      "score": 31,
       "tags": [
         "lng"
       ],
@@ -3192,19 +3347,18 @@
       "nature": "",
       "why": {
         "authority": 13.1,
-        "themes": 14.6,
+        "themes": 7.3,
         "geography": 0,
         "event_nature": 0,
         "urgency": 0,
-        "magnitude": 0,
+        "magnitude": 12,
         "speculative": 0,
-        "raw": 27.7,
-        "recency_multiplier": 0.85
+        "raw": 32.4,
+        "recency_multiplier": 0.71
       },
       "matched": {
         "lng": [
-          "lng",
-          "carrier"
+          "lng"
         ]
       },
       "duplicate_count": 0,
@@ -3292,53 +3446,6 @@
         "oil_macro": [
           "inflation",
           "dollar"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
-      "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
-      "snippet": "The U.K. has approved financial support for several energy storage projects linked to China despite growing fears that foreign interference could pose a risk to Europe’s energy systems. In June, the country’s energy regulator, Ofgem, published a provisional shortlist for new long-duration energy sto",
-      "published_at": "2026-12-13T20:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 31,
-      "tags": [
-        "gas_storage",
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 10.4,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": -12,
-        "raw": 23.2,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "gas_storage": [
-          "storage"
-        ],
-        "regulation": [
-          "ofgem"
-        ],
-        "geography": [
-          "britain"
-        ],
-        "speculative": [
-          "could"
         ]
       },
       "duplicate_count": 0,
@@ -3560,8 +3667,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 26,
-      "thread_started_at": "2026-12-01T06:00:00+00:00"
+      "update_count": 15,
+      "thread_started_at": "2026-12-02T15:30:00+00:00"
     },
     {
       "title": "Satellite images reveal scale of Serbia blast damage",
@@ -4063,52 +4170,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Italy’s Edison to get Qatari LNG cargo",
-      "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
-      "snippet": "Italian energy firm Edison, a unit of EDF, said it expects to receive a cargo of liquefied natural gas from state-owned LNG giant QatarEnergy later this month, the first shipment since April due to the ongoing Middle East crisis.",
-      "published_at": "2026-12-11T10:43:53+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 26,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 49.1,
-        "recency_multiplier": 0.45
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "lng cargo"
-        ],
-        "geography": [
-          "italy"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-12-04T12:02:10+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/49a00c9e18e76b0b07bbe14b4adb6929acf9543f.mp3",
-      "spoken": "Update. Italy’s Edison to get Qatari L N G cargo."
     },
     {
       "title": "Europa Oil to File New Permit Application for Cloughton Gas Field",
@@ -6410,144 +6471,384 @@
       "also_reported_by": []
     },
     {
-      "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
-      "url": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/?rss=true",
-      "snippet": "'This unplanned utilization of the facility's safety flare system does not pose a safety risk to the community', Chevron told Rigzone.",
-      "published_at": "2026-12-01T11:06:19+00:00",
+      "title": "Nakilat’s LNG carrier damaged in Hormuz attack",
+      "url": "https://lngprime.com/vessels/nakilats-lng-carrier-damaged-in-hormuz-attack/201541/",
+      "snippet": "Qatari LNG shipping giant Nakilat confirmed that its jointly-owned 217,000-cbm Q-Flex LNG carrier, Al Kharsaah, was hit by an unidentified object while transiting the Strait of Hormuz on Monday. &#8220;None of the crew members onboard were injured and assessment of any potential pollution or environ",
+      "published_at": "2026-12-15T06:30:14+00:00",
       "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
       "tier": 2,
       "has_magnitude": false,
-      "score": 30,
+      "score": 15,
       "tags": [
-        "supply_disruption",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.9,
-        "themes": 11.1,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 58,
-        "recency_multiplier": 0.37
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "oil_macro": [
-          "refinery"
-        ],
-        "unplanned": [
-          "unplanned"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e81efa9cfa8bd5ba5c8951945dddda122fd5c662.mp3",
-      "spoken": "LA Earthquakes Trigger Chevron Refinery Safety System."
-    },
-    {
-      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
-      "snippet": "Asia’s seaborne crude oil imports hit a record high of 28.40 million barrels daily last month, as shipments from the Middle East rebounded, data from Kpler cited by Reuters’ Clyde Russell has shown. The November 2026 total is up from 26.84 million barrels daily for October and from a previous high o",
-      "published_at": "2026-12-01T08:45:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "oil_macro"
+        "geopolitics",
+        "lng"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 8.8,
-        "themes": 9,
-        "geo_band": "tertiary",
-        "geography": 5,
+        "authority": 13.1,
+        "themes": 34.3,
+        "geo_band": "chokepoint",
+        "geography": 16,
         "event_nature": 0,
-        "urgency": 0,
+        "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 22.7,
-        "recency_multiplier": 0.96
+        "raw": 79.5,
+        "recency_multiplier": 0.52
       },
       "matched": {
-        "oil_macro": [
-          "crude",
-          "barrels"
+        "geopolitics": [
+          "attack",
+          "strait of hormuz"
+        ],
+        "lng": [
+          "lng",
+          "carrier"
         ],
         "geography": [
-          "middle east",
-          "asia"
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "urgency": [
+          "confirmed"
         ]
       },
-      "duplicate_count": 0,
-      "also_reported_by": []
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "Rigzone"
+      ],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
+      },
+      "hidden": true
     },
     {
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "published_at": "2026-12-14T17:55:28+00:00",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "snippet": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "published_at": "2026-12-15T11:15:07+00:00",
       "type": "news",
       "source": "bbc_world",
       "source_name": "BBC World",
       "authority": 14,
       "tier": 2,
       "has_magnitude": false,
-      "score": 9,
+      "score": 14,
       "tags": [
-        "geopolitics",
         "supply_disruption"
       ],
       "alert": "low",
       "nature": "unplanned",
       "why": {
         "authority": 10.2,
-        "themes": 14,
-        "geography": 0,
+        "themes": 16.8,
+        "geo_band": "tertiary",
+        "geography": 5,
         "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 44.2,
-        "recency_multiplier": 0.51
+        "raw": 52,
+        "recency_multiplier": 0.75
       },
       "matched": {
-        "geopolitics": [
-          "sabotage"
-        ],
         "supply_disruption": [
-          "explosion"
+          "explosion",
+          "blast"
+        ],
+        "geography": [
+          "india"
         ],
         "unplanned": [
-          "failure",
-          "explosion",
-          "sabotage"
+          "explosion"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+      "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
+      "snippet": "The energy sector's main exchange-traded fund fell 4.8% on Friday, as Brent settled at $84.77 a barrel, its lowest close since August. Traders were betting that Benjamin Netanyahu's ouster as Israel's prime minister and a House vote to limit U.S. military action against Iran would drain the war prem",
+      "published_at": "2026-12-14T22:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 11,
+      "tags": [
+        "geopolitics",
+        "oil_macro",
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 16.7,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 42.4,
+        "recency_multiplier": 0.7
+      },
+      "matched": {
+        "geopolitics": [
+          "war"
+        ],
+        "oil_macro": [
+          "brent",
+          "barrel"
+        ],
+        "gas_storage": [
+          "stocks"
+        ],
+        "geography": [
+          "gulf"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 9,
+      "thread_started_at": "2026-12-02T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b385b88ede53fcbd352a362de92791ef8572d8b8.mp3",
+      "spoken": "Update. 5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
+      "snippet": "China's oil demand peaked in 2025, the biggest Chinese and Asian refiner said last week, confirming that this year's Middle East crisis accelerated the shift toward electric vehicles. The supply disruption and the resulting spike in oil prices pushed consumers in the world's top crude oil importer t",
+      "published_at": "2026-12-15T01:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 10,
+      "tags": [
+        "oil_macro",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 14,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 27.8,
+        "recency_multiplier": 0.88
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "demand"
+        ],
+        "supply_disruption": [
+          "disruption"
+        ],
+        "geography": [
+          "china",
+          "middle east"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 7,
+      "thread_started_at": "2026-12-04T15:59:23+00:00",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Former politicians to be investigated over Beirut port explosion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
+      "snippet": "Lebanese Judge Tarek Bitar has summoned 30 people for questioning over the Beirut port explosion.",
+      "published_at": "2026-12-14T20:46:57+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 10,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.68
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion"
+        ],
+        "unplanned": [
+          "explosion"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 7,
+      "thread_started_at": "2026-12-12T06:51:55+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/06eabea00d0f56a2c4a8f24b283a7e21ee75df30.mp3",
+      "spoken": "Update. Former politicians to be investigated over Beirut port explosion.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+      "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+      "snippet": "The U.K. has approved financial support for several energy storage projects linked to China despite growing fears that foreign interference could pose a risk to Europe’s energy systems. In June, the country’s energy regulator, Ofgem, published a provisional shortlist for new long-duration energy sto",
+      "published_at": "2026-12-13T20:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "gas_storage",
+        "regulation"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 10.4,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 23.2,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "gas_storage": [
+          "storage"
+        ],
+        "regulation": [
+          "ofgem"
+        ],
+        "geography": [
+          "britain"
+        ],
+        "speculative": [
+          "could"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Italy’s Edison to get Qatari LNG cargo",
+      "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
+      "snippet": "Italian energy firm Edison, a unit of EDF, said it expects to receive a cargo of liquefied natural gas from state-owned LNG giant QatarEnergy later this month, the first shipment since April due to the ongoing Middle East crisis.",
+      "published_at": "2026-12-11T10:43:53+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 26,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 49.1,
+        "recency_multiplier": 0.45
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "lng cargo"
+        ],
+        "geography": [
+          "italy"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 4,
+      "thread_started_at": "2026-12-04T12:02:10+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/49a00c9e18e76b0b07bbe14b4adb6929acf9543f.mp3",
+      "spoken": "Update. Italy’s Edison to get Qatari L N G cargo.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -6602,6 +6903,58 @@
         "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html",
         "title": "U.S. Oil Inventories Climb Again",
         "published_at": "2026-12-09T15:44:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "published_at": "2026-12-14T17:55:28+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 3,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 14,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 44.2,
+        "recency_multiplier": 0.51
+      },
+      "matched": {
+        "geopolitics": [
+          "sabotage"
+        ],
+        "supply_disruption": [
+          "explosion"
+        ],
+        "unplanned": [
+          "failure",
+          "explosion",
+          "sabotage"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -6706,9 +7059,9 @@
       "spoken": "Update. Iran Claims Three More Oil Tankers Hit Mines Near Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -6960,9 +7313,9 @@
       "spoken": "Update. Forty Indian coal miners feared trapped after mine explosion.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7007,9 +7360,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7059,9 +7412,9 @@
       "spoken": "Update. Residents remain in shock after Serbia’s Baric explosion.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7216,9 +7569,9 @@
       "spoken": "Update. Serbia explosion survivors describe waking to screams and blasts rocking homes.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7264,9 +7617,9 @@
       "spoken": "Serbia live. Explosion at Serbia defence facility injures 700.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7313,9 +7666,9 @@
       "spoken": "Several dead, hundreds injured, in Serbian explosives factory blast.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-        "title": "Former politicians to be investigated over Beirut port explosion",
-        "published_at": "2026-12-14T20:46:57+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+        "title": "More than 50 injured in explosion at concert in Colombia",
+        "published_at": "2026-12-15T15:53:26+00:00"
       },
       "hidden": true
     },
@@ -7366,9 +7719,9 @@
       "thread_started_at": "2026-12-04T15:59:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -7476,9 +7829,9 @@
       "spoken": "Update. Oil Prices Slide 7 percent as Peace Hopes Outrun Gulf Risks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -7533,9 +7886,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -7801,9 +8154,9 @@
       "spoken": "Update. India Seeks to Become a Safe Haven for Gulf Oil Transfers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -7856,9 +8209,9 @@
       "spoken": "Update. China Faces Its Biggest Oil Demand Slump on Record.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -7969,9 +8322,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -8072,9 +8425,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -8309,9 +8662,9 @@
       "thread_started_at": "2026-11-29T12:55:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -8360,9 +8713,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f63dd01294d53dc26fa6b43a7dc3f01d27654fa.mp3",
@@ -8578,9 +8931,9 @@
       "spoken": "Update. India Eases Chinese Tanker Ban as Shipping Costs Soar.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -8688,9 +9041,9 @@
       "thread_started_at": "2026-11-26T09:46:32+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -8809,9 +9162,9 @@
       "spoken": "Update. Qatari L N G Tanker Ablaze After Strike in Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
-        "title": "Italy’s Edison to get Qatari LNG cargo",
-        "published_at": "2026-12-11T10:43:53+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -8860,9 +9213,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cc218501d3ff8d19f64ed8f86d2d2b2a1d271a4e.mp3",
@@ -8968,9 +9321,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
-        "title": "Italy’s Edison to get Qatari LNG cargo",
-        "published_at": "2026-12-11T10:43:53+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2ad348b11536e5255d5d23a55ca9873d1c66312.mp3",
@@ -9342,9 +9695,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5e8b1f550cd129e2ab29ff36caa9ca70ce70cb52.mp3",
@@ -9497,9 +9850,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a6b1a9752e2122ac7253750c0f8c48dc9c7f7acc.mp3",
@@ -9712,9 +10065,9 @@
       "spoken": "Update. How the Iran War Is Permanently Reshaping Global Energy Markets.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -9757,9 +10110,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -9803,9 +10156,9 @@
       "thread_started_at": "2026-11-22T23:59:22+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -9929,9 +10282,9 @@
       "spoken": "Update. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -9977,9 +10330,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -10073,9 +10426,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
-        "title": "Italy’s Edison to get Qatari LNG cargo",
-        "published_at": "2026-12-11T10:43:53+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/00d160a730dcb0e4c807ae4a8008b1ae7e365200.mp3",
@@ -10179,9 +10532,9 @@
       "spoken": "Highway tunnel fire in China kills 26, state media reports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -10276,9 +10629,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bc0b811618faaf13089363097182b27523d6c744.mp3",
@@ -10490,9 +10843,9 @@
       "thread_started_at": "2026-11-21T21:31:03+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "published_at": "2026-12-15T01:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+        "published_at": "2026-12-15T12:30:00+00:00"
       },
       "hidden": true
     },
@@ -10671,9 +11024,9 @@
       "spoken": "Update. Why are attacks intensifying in the Strait of Hormuz and what’s next?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/europe/italys-edison-to-get-qatari-lng-cargo/201424/",
-        "title": "Italy’s Edison to get Qatari LNG cargo",
-        "published_at": "2026-12-11T10:43:53+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -11204,9 +11557,9 @@
       "thread_started_at": "2026-11-24T13:32:24+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
-        "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
-        "published_at": "2026-12-14T22:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+        "title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+        "published_at": "2026-12-15T11:00:00+00:00"
       },
       "hidden": true
     },
@@ -11265,9 +11618,9 @@
       "spoken": "Update. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true
     },
@@ -11428,227 +11781,13 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+        "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+        "published_at": "2026-12-15T09:45:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e7285e1532029cef4d4028a102e69f3374f045ed.mp3",
       "spoken": "Update. Iran Threatens Oil Pipelines and Export Terminals Across the Gulf."
-    },
-    {
-      "title": "Europe Wins the Race for U.S. Spot LNG as China Steps Back",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Wins-the-Race-for-US-Spot-LNG-as-China-Steps-Back.html",
-      "snippet": "Europe is currently beating Asia to get its hands on spot LNG supply from the United States, as the European price premium over Asia hit a four-year high. Traders are sending more LNG cargoes to Europe right now as the arbitrage points firmly to Europe, according to market assessments of the past da",
-      "published_at": "2026-12-01T16:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 26,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 44.8,
-        "recency_multiplier": 0.49
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargoes",
-          "arbitrage"
-        ],
-        "geography": [
-          "europe",
-          "european"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 3,
-      "thread_started_at": "2026-11-23T09:43:15+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://lngprime.com/asia/chinas-gas-imports-down-in-november/201291/",
-        "title": "China’s gas imports down in November",
-        "published_at": "2026-12-09T09:00:52+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Support-for-Oil-Refiners.html",
-      "snippet": "The Reserve Bank of India (RBI) has asked Indian state-owned refiners to resume buying half of their U.S. dollar needs on the foreign exchange market, instead of relying on a special dollar supply window that the central bank of the world’s third-largest crude oil importer has created, Reuters repor",
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 16,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 29.8,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "dollar",
-          "central bank"
-        ],
-        "geography": [
-          "india"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-11-26T16:20:54+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
-        "title": "US Gasoline, Distillate Inventories See Huge Gains",
-        "published_at": "2026-12-09T00:12:26+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "NRC issues licence for world's first commercial laser enrichment plant",
-      "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
-      "snippet": "The US regulator has issued a special nuclear material licence authorising the construction and operation of Global Laser Enrichment's planned Paducah Laser Enrichment Facility in Paducah, Kentucky.",
-      "published_at": "2026-12-01T08:33:55+00:00",
-      "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "nuclear",
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.9,
-        "themes": 11,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 24.8,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "nuclear": [
-          "nuclear"
-        ],
-        "regulation": [
-          "licence"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.ofgem.gov.uk/consultation/proposal-modify-electricity-licence-sp-transmission",
-        "title": "Proposal to modify electricity licence of SP Transmission",
-        "published_at": "2026-12-01T12:00:00+00:00"
-      },
-      "hidden": true,
-      "update_count": 1,
-      "thread_started_at": "2026-11-26T14:33:38+00:00"
-    },
-    {
-      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
-      "snippet": "Crude oil prices moved higher today as Iran stepped up attacks on tankers in the Strait of Hormuz, deepening fears of an extended export disruption. At the time of writing, Brent crude was trading at $91.91 per barrel, and West Texas Intermediate was changing hands for $83.70 per barrel. Both are st",
-      "published_at": "2026-12-01T06:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "oil_macro",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 27.6,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 52.4,
-        "recency_multiplier": 0.77
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "oil_macro": [
-          "crude",
-          "brent",
-          "barrel"
-        ],
-        "supply_disruption": [
-          "disruption"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 51,
-      "thread_started_at": "2026-11-17T12:33:51+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/63f0510f108c3614177dd3926e7703063695b004.mp3",
-      "spoken": "Update. Oil Prices Climb as Iran Intensifies Attacks on Tankers.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "published_at": "2026-12-14T18:51:56+00:00"
-      },
-      "hidden": true
     }
   ]
 }
