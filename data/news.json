@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T09:05:57.173274+00:00",
+  "generated_at": "2026-12-16T09:11:23.126073+00:00",
   "item_count": 252,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "normal": 31
   },
   "superseded_count": 101,
@@ -17,95 +17,145 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1659
+        "ms": 1549
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 240272
+        "ms": 264614
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 9845
+        "ms": 11530
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 75
+        "ms": 257
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 598
+        "ms": 322
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 171
+        "ms": 195
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1104
+        "ms": 1121
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 101
+        "ms": 176
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 617
+        "ms": 677
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 221
+        "ms": 207
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 482
+        "ms": 537
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 31,
         "error": null,
-        "ms": 223
+        "ms": 386
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 203
+        "ms": 202
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Ringhals block 4 - G41",
+      "url": "https://umm.nordpoolgroup.com/#/messages/ce37c264-44b7-4b7a-b3a6-0eb58ce6c527/3",
+      "snippet": "Published: 16.12.2026 10:05:02 Publisher: Ringhals AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure due to steam leakage on TG41. Remarks: TG41 expected back on grid 16/12 at 13:00, with full power expected 25 hours later. Production Uni",
+      "published_at": "2026-12-16T09:05:02+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 68,
+      "tags": [
+        "supply_disruption",
+        "infrastructure"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 12.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 70.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "infrastructure": [
+          "grid"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-15T15:21:48+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/64a36f9034071321e7205114f246efe6c2980d88.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Ringhals block 4, G41."
+    },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
@@ -283,7 +333,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 51.3,
-        "recency_multiplier": 0.91
+        "recency_multiplier": 0.9
       },
       "matched": {
         "supply_disruption": [
@@ -3182,49 +3232,6 @@
       "spoken": "Five killed in explosion at Russian nuclear centre, officials say."
     },
     {
-      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
-      "snippet": "The U.S. Energy Information Administration (EIA) has confirmed to Oilprice that its December natural gas demand forecast incorporated historical consumption data now under investigation for a possible reporting error involving roughly 1 billion cubic feet per day of natural gas in Louisiana. The pot",
-      "published_at": "2026-12-15T23:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 33,
-      "tags": [
-        "weather",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 8.8,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 45.6,
-        "recency_multiplier": 0.54
-      },
-      "matched": {
-        "weather": [
-          "forecast"
-        ],
-        "oil_macro": [
-          "demand"
-        ],
-        "urgency": [
-          "confirmed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
       "title": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html",
       "snippet": "The U.S. Consumer Price Index (CPI) likely fell by 0.1% in November from October, amid lower gasoline and diesel prices, a Reuters survey showed ahead of the official release of data from Bureau of Labor Statistics. Estimates in the CPI survey ranged from a decline of 0.3% to an increase of 0.1% for",
@@ -3421,6 +3428,49 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9330155e7e44ec170c319ce535f4619c41b0bef0.mp3",
       "spoken": "UK Power Grid Chief Quits amid Supply Scrutiny."
+    },
+    {
+      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
+      "snippet": "The U.S. Energy Information Administration (EIA) has confirmed to Oilprice that its December natural gas demand forecast incorporated historical consumption data now under investigation for a possible reporting error involving roughly 1 billion cubic feet per day of natural gas in Louisiana. The pot",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 32,
+      "tags": [
+        "weather",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 8.8,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 45.6,
+        "recency_multiplier": 0.53
+      },
+      "matched": {
+        "weather": [
+          "forecast"
+        ],
+        "oil_macro": [
+          "demand"
+        ],
+        "urgency": [
+          "confirmed"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
     },
     {
       "title": "Melania Trump and IAEA unveil nuclear educational initiative",
@@ -3887,55 +3937,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, DK2, Solar Park Lidsø",
-      "url": "https://umm.nordpoolgroup.com/#/messages/62b1ef32-7159-4e1f-93f4-a9cc276906d5/2",
-      "snippet": "Published: 15.12.2026 16:21:48 Publisher: Solar Park Lids&#xf8; ApS Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Grid infrastructure works. Re-energization unsuccessful. Remarks: Grid infrastructure works. Re-energization unsuccessful. Producti",
-      "published_at": "2026-12-15T15:21:48+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "supply_disruption",
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 12.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 70.3,
-        "recency_multiplier": 0.31
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "infrastructure": [
-          "grid"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cc61df130c0f09a524967dfc8488a5493218e1ac.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, DK2, Solar Park Lidsø."
     },
     {
       "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
