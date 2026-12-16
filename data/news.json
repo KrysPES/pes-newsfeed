@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:37:33.168505+00:00",
+  "generated_at": "2026-12-16T10:42:33.552719+00:00",
   "item_count": 254,
   "alert_counts": {
     "critical": 0,
@@ -8,7 +8,7 @@
   },
   "superseded_count": 104,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,56 +17,56 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1672
+        "ms": 1699
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 263112
+        "ms": 236908
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2977
+        "ms": 9153
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 92
+        "ms": 233
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 257
+        "ms": 434
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 194
+        "ms": 317
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 53,
         "error": null,
-        "ms": 1066
+        "ms": 1028
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 174
+        "ms": 121
       },
       {
         "id": "lng_prime",
@@ -77,31 +77,31 @@
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 216
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20145
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 507
+        "ms": 332
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 274
+        "ms": 244
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 255
+        "ms": 162
       }
     ]
   },
@@ -831,7 +831,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 51.3,
-        "recency_multiplier": 0.81
+        "recency_multiplier": 0.8
       },
       "matched": {
         "supply_disruption": [
@@ -1705,7 +1705,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 34.7,
-        "recency_multiplier": 0.92
+        "recency_multiplier": 0.91
       },
       "matched": {
         "oil_macro": [
@@ -2081,48 +2081,6 @@
       "also_reported_by": []
     },
     {
-      "title": "TotalEnergies, Sembcorp to form Singapore LNG bunkering JV",
-      "url": "https://lngprime.com/asia/totalenergies-sembcorp-to-form-singapore-lng-bunkering-jv/201634/",
-      "snippet": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions in Singapore.",
-      "published_at": "2026-12-16T08:08:31+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 38,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 30.4,
-        "recency_multiplier": 0.96
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "french"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-14T07:16:46+00:00"
-    },
-    {
       "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
       "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
       "snippet": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
@@ -2261,6 +2219,48 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1750af841c77c12669dc960202f1ef8f910833dc.mp3",
       "spoken": "E U Moves to Scrap Its 90 percent Gas Storage Mandate."
+    },
+    {
+      "title": "TotalEnergies, Sembcorp to form Singapore LNG bunkering JV",
+      "url": "https://lngprime.com/asia/totalenergies-sembcorp-to-form-singapore-lng-bunkering-jv/201634/",
+      "snippet": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions in Singapore.",
+      "published_at": "2026-12-16T08:08:31+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 37,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 7.3,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 30.4,
+        "recency_multiplier": 0.96
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "french"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-14T07:16:46+00:00"
     },
     {
       "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
