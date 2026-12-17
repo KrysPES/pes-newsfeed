@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T08:13:49.808872+00:00",
-  "item_count": 277,
+  "generated_at": "2026-12-17T08:18:19.836972+00:00",
+  "item_count": 278,
   "alert_counts": {
     "critical": 0,
     "high": 1,
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1364
+        "ms": 1748
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 168695
+        "ms": 167473
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 38799
+        "ms": 10886
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 571
+        "ms": 21
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 599
+        "ms": 225
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 18,
         "error": null,
-        "ms": 161
+        "ms": 152
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 1101
+        "ms": 1106
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 135
+        "ms": 86
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 480
+        "ms": 665
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 266
+        "ms": 267
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 567
+        "ms": 448
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 84
+        "ms": 70
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 96
+        "ms": 120
       }
     ]
   },
@@ -951,7 +951,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 41,
-        "recency_multiplier": 0.96
+        "recency_multiplier": 0.95
       },
       "matched": {
         "geopolitics": [
@@ -2073,6 +2073,43 @@
       "spoken": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply."
     },
     {
+      "title": "Centalion triples Texas LNG offtake",
+      "url": "https://lngprime.com/americas/centalion-triples-texas-lng-offtake/201754/",
+      "snippet": "Energy trader Centalion, formerly known as Gunvor, has agreed to buy an additional 1 million tonnes per annum of LNG from Glenfarne's Texas LNG over 20 years.",
+      "published_at": "2026-12-17T08:14:03+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 36,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 14.6,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 27.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "offtake"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "BBC to be funded by all UK households under reduced TV licence fee",
       "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
       "snippet": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
@@ -2111,50 +2148,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
-      "snippet": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadia",
-      "published_at": "2026-12-17T01:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 36,
-      "tags": [
-        "oil_macro",
-        "infrastructure"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 20,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 40.8,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "barrels",
-          "gdp"
-        ],
-        "infrastructure": [
-          "pipeline"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aee9f0be4f706e46315340f19031a35a3e150082.mp3",
-      "spoken": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3 percent."
     },
     {
       "title": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
@@ -2461,6 +2454,50 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/0bd7f0ec3a540696fb42b63f84b4fcb6174b0da9.mp3",
       "spoken": "Construction advances on Sempra Infrastructure’s Port Arthur L N G terminal."
+    },
+    {
+      "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+      "snippet": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadia",
+      "published_at": "2026-12-17T01:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 35,
+      "tags": [
+        "oil_macro",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 20,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 40.8,
+        "recency_multiplier": 0.66
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrels",
+          "gdp"
+        ],
+        "infrastructure": [
+          "pipeline"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/aee9f0be4f706e46315340f19031a35a3e150082.mp3",
+      "spoken": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3 percent."
     },
     {
       "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
@@ -7139,7 +7176,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": true,
-      "score": 13,
+      "score": 12,
       "tags": [
         "geopolitics",
         "infrastructure"
