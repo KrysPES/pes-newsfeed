@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T15:38:56.384805+00:00",
-  "item_count": 302,
+  "generated_at": "2026-12-18T15:43:31.109161+00:00",
+  "item_count": 304,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 28
+    "high": 1,
+    "normal": 27
   },
   "superseded_count": 137,
   "sources": {
@@ -17,143 +17,142 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1264
+        "ms": 1623
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 261258
+        "ms": 245832
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 26630
+        "ms": 16967
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 2,
         "error": null,
-        "ms": 485
+        "ms": 404
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 358
+        "ms": 310
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 283
+        "ms": 244
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 1063
+        "ms": 1217
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 340
+        "ms": 133
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 714
+        "ms": 399
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 255
+        "ms": 269
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 485
+        "ms": 596
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 187
+        "ms": 179
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 170
+        "ms": 213
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, DK2, Solar Park Lidsø",
-      "url": "https://umm.nordpoolgroup.com/#/messages/62b1ef32-7159-4e1f-93f4-a9cc276906d5/15",
-      "snippet": "Published: 18.12.2026 11:59:56 Publisher: Solar Park Lids&#xf8; ApS Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Grid infrastructure works. Re-energization unsuccessful. Remarks: Grid infrastructure works. Re-energization unsuccessful. Producti",
-      "published_at": "2026-12-18T10:59:56+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Aghada - GU_400850 (AD2)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/9f2fd8ee-7e16-442a-9a94-1eea6f0891f5/2",
+      "snippet": "Published: 18.12.2026 16:37:34 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: GCB fault Remarks: GCB fault Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel Type Power ",
+      "published_at": "2026-12-18T15:37:34+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 60,
+      "score": 70,
       "tags": [
-        "supply_disruption",
-        "infrastructure"
+        "supply_disruption"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 12.4,
+        "themes": 16.8,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 70.3,
-        "recency_multiplier": 0.82
+        "raw": 74.7,
+        "recency_multiplier": 1
       },
       "matched": {
         "supply_disruption": [
-          "unplanned"
-        ],
-        "infrastructure": [
-          "grid"
+          "unplanned",
+          "fault"
         ],
         "unplanned": [
           "unplanned",
+          "fault",
           "failure"
         ],
         "urgency": [
           "unplanned"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f8ee33ff715421495e01c3e2d931391f51ac7ea6.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, DK2, Solar Park Lidsø."
+      "first_seen_at": "2026-12-18T10:59:56+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/77dcc94ef803f3d0266dcb39d6c7d437825d4a77.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Aghada, GU_400850, AD2."
     },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
@@ -557,6 +556,59 @@
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
     },
     {
+      "title": "The Red Sea Could Become the Next Strait of Hormuz",
+      "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
+      "snippet": "The next major conflict over the Red Sea may be much closer than it appeared even a few weeks ago. Ethiopia is pushing for access to Eritrea's coast, and Eritrea is preparing its defense. Fighting has intensified in northern Ethiopia, Eritrea is reportedly mobilizing troops, and the dispute is pulli",
+      "published_at": "2026-12-18T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 48,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 32,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 44.8,
+        "recency_multiplier": 0.91
+      },
+      "matched": {
+        "geopolitics": [
+          "conflict",
+          "strait of hormuz",
+          "red sea"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz",
+          "red sea"
+        ],
+        "speculative": [
+          "could",
+          "may",
+          "reportedly"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 16,
+      "thread_started_at": "2026-12-05T00:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bff0cd8388e5b3216c0d2267df1a5b114a3c6124.mp3",
+      "spoken": "Update. The Red Sea Could Become the Next Strait of Hormuz."
+    },
+    {
       "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html",
       "snippet": "Freight costs for maritime transport will remain elevated until the war in the Middle East ends, Goldman Sachs has forecast, citing soaring tanker rates amid ship-to-ship transfers and attacks on vessels in the Persian Gulf. “Freight rates remain high because the Mideast conflict has effectively cur",
@@ -567,7 +619,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 49,
+      "score": 48,
       "tags": [
         "geopolitics",
         "lng",
@@ -613,59 +665,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a9cfbdc9fb402e538b82d22a6fe7b71ae795473.mp3",
       "spoken": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers."
-    },
-    {
-      "title": "The Red Sea Could Become the Next Strait of Hormuz",
-      "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
-      "snippet": "The next major conflict over the Red Sea may be much closer than it appeared even a few weeks ago. Ethiopia is pushing for access to Eritrea's coast, and Eritrea is preparing its defense. Fighting has intensified in northern Ethiopia, Eritrea is reportedly mobilizing troops, and the dispute is pulli",
-      "published_at": "2026-12-18T12:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 48,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 32,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": -12,
-        "raw": 44.8,
-        "recency_multiplier": 0.92
-      },
-      "matched": {
-        "geopolitics": [
-          "conflict",
-          "strait of hormuz",
-          "red sea"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz",
-          "red sea"
-        ],
-        "speculative": [
-          "could",
-          "may",
-          "reportedly"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 16,
-      "thread_started_at": "2026-12-05T00:00:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bff0cd8388e5b3216c0d2267df1a5b114a3c6124.mp3",
-      "spoken": "Update. The Red Sea Could Become the Next Strait of Hormuz."
     },
     {
       "title": "AET secures charters for LNG-powered VLCCs",
@@ -882,7 +881,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 37.9,
-        "recency_multiplier": 0.99
+        "recency_multiplier": 0.98
       },
       "matched": {
         "supply_disruption": [
@@ -1202,7 +1201,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 51.1,
-        "recency_multiplier": 0.68
+        "recency_multiplier": 0.67
       },
       "matched": {
         "lng": [
@@ -1245,7 +1244,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 64,
-        "recency_multiplier": 0.55
+        "recency_multiplier": 0.54
       },
       "matched": {
         "geopolitics": [
@@ -1377,7 +1376,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 43.7,
-        "recency_multiplier": 0.77
+        "recency_multiplier": 0.76
       },
       "matched": {
         "lng": [
@@ -1566,7 +1565,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 32.2,
-        "recency_multiplier": 0.99
+        "recency_multiplier": 0.98
       },
       "matched": {
         "geopolitics": [
@@ -1893,7 +1892,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 41.7,
-        "recency_multiplier": 0.73
+        "recency_multiplier": 0.72
       },
       "matched": {
         "lng": [
@@ -1981,7 +1980,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 48,
-        "recency_multiplier": 0.62
+        "recency_multiplier": 0.61
       },
       "matched": {
         "lng": [
@@ -2995,7 +2994,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 27.4,
-        "recency_multiplier": 0.9
+        "recency_multiplier": 0.89
       },
       "matched": {
         "lng": [
@@ -3212,6 +3211,47 @@
         "recency_multiplier": 0.89
       },
       "matched": {
+        "gas_storage": [
+          "stocks"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
+      "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_drop_over_2mm_barrels_week_on_week-18-dec-2026-185355-article/?rss=true",
+      "snippet": "Commercial crude oil stocks, not including the SPR, came in at 422.481 million barrels on December 11, the EIA's latest weekly petroleum status report revealed.",
+      "published_at": "2026-12-18T15:17:48+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "oil_macro",
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 13,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 23.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrels"
+        ],
         "gas_storage": [
           "stocks"
         ]
@@ -3461,6 +3501,46 @@
         ],
         "supply_disruption": [
           "offline"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Oil Pipeline Cos Push to Overhaul Contracting Rules",
+      "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/?rss=true",
+      "snippet": "Six of the largest U.S. oil and fuel pipeline operators wrote to lawmakers saying they want federal regulators to change rules preventing the use of long-term shipping contracts on existing infrastructure.",
+      "published_at": "2026-12-18T14:45:55+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 31,
+      "tags": [
+        "supply_disruption",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 12.4,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 23.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "overhaul"
+        ],
+        "infrastructure": [
+          "pipeline"
         ]
       },
       "duplicate_count": 0,
