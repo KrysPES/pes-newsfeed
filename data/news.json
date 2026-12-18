@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T08:31:51.160398+00:00",
-  "item_count": 302,
+  "generated_at": "2026-12-18T08:36:20.196795+00:00",
+  "item_count": 304,
   "alert_counts": {
     "critical": 0,
     "high": 0,
-    "normal": 24
+    "normal": 25
   },
   "superseded_count": 134,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 655
+        "ms": 627
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 179536
+        "ms": 187966
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 41861
+        "ms": 2264
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 95
+        "ms": 381
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 209
+        "ms": 286
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 19,
         "error": null,
-        "ms": 101
+        "ms": 87
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 837
+        "ms": 743
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 66
+        "ms": 364
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 568
+        "ms": 316
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 93
+        "ms": 138
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 377
+        "ms": 481
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 88
+        "ms": 99
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 129
+        "ms": 207
       }
     ]
   },
@@ -193,7 +193,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 64,
-        "recency_multiplier": 0.95
+        "recency_multiplier": 0.94
       },
       "matched": {
         "geopolitics": [
@@ -271,6 +271,46 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a5d6e3b1493439cf43179ce117887524e6161e76.mp3",
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
+    },
+    {
+      "title": "US LNG exports reach 38 shipments",
+      "url": "https://lngprime.com/americas/us-lng-exports-reach-38-shipments/201821/",
+      "snippet": "US liquefied natural gas (LNG) plants sent 38 cargoes during the week ending December 16, down two shipments from the previous week, according to the Energy Information Administration.",
+      "published_at": "2026-12-18T08:32:51+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 56,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 26,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 51.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargoes",
+          "lng exports"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/fc6247ec9e2e9676f98573cb8fd39012b0ac1eb5.mp3",
+      "spoken": "US L N G exports reach 38 shipments."
     },
     {
       "title": "NextDecade, TotalEnergies join forces on three Rio Grande LNG trains",
@@ -1931,6 +1971,49 @@
       "spoken": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply."
     },
     {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "snippet": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "published_at": "2026-12-18T08:12:12+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 36,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 12.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 28,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "inflation",
+          "interest rate"
+        ],
+        "geography": [
+          "japan"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-16T07:30:00+00:00"
+    },
+    {
       "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
       "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
       "snippet": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
@@ -2869,7 +2952,7 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 4,
+      "update_count": 3,
       "thread_started_at": "2026-12-14T08:10:06+00:00"
     },
     {
@@ -8641,9 +8724,9 @@
       "spoken": "Japan’s Crude Oil Import Prices Soar 82 percent to Record High.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
-        "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
-        "published_at": "2026-12-18T07:30:00+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "published_at": "2026-12-18T08:12:12+00:00"
       },
       "hidden": true
     },
