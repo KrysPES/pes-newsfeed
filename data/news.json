@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T23:44:49.942280+00:00",
+  "generated_at": "2026-12-19T23:50:07.161200+00:00",
   "item_count": 299,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "normal": 22
   },
   "superseded_count": 132,
@@ -17,95 +17,146 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1309
+        "ms": 1313
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 257124
+        "ms": 274049
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 2796
+        "ms": 3161
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 331
+        "ms": 320
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 362
+        "ms": 376
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 251
+        "ms": 291
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 1605
+        "ms": 1613
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 88
+        "ms": 75
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 413
+        "ms": 705
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 244
+        "ms": 240
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 527
+        "ms": 351
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 125
+        "ms": 134
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 156
+        "ms": 208
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Poolbeg - GU_400324 (PBA)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/a42ba22f-51fa-4821-9ed9-4997132d0a22/1",
+      "snippet": "Published: 20.12.2026 00:41:25 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Unit tripped - investigating issue. Remarks: Unit tripped - investigating issue. Production Units Unit Name Unit EIC Area Installed Capacity Avai",
+      "published_at": "2026-12-19T23:41:25+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 68,
+      "tags": [
+        "supply_disruption",
+        "nuclear"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 12.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 70.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "nuclear": [
+          "tripped"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure",
+          "tripped"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-18T16:17:59+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9d189c586dafa9c854085adbf5fbd285ff4954d2.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Poolbeg, GU_400324, PBA."
+    },
     {
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
@@ -744,55 +795,6 @@
       "spoken": "US confirms FBI’s Patel made unannounced trip to Russia."
     },
     {
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "snippet": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "published_at": "2026-12-19T17:22:24+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 16.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 51.3,
-        "recency_multiplier": 0.71
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion",
-          "fire"
-        ],
-        "geography": [
-          "nigeria"
-        ],
-        "unplanned": [
-          "explosion",
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 9,
-      "thread_started_at": "2026-12-12T06:51:55+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b117f0a8e69f5e3f38616df94ab1cc24d84e7064.mp3",
-      "spoken": "Update. Gas station explosion injures several and destroys cars in Nigeria."
-    },
-    {
       "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
       "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/?rss=true",
       "snippet": "Oil fell to a four-month low as resilient Hormuz crude flows and oversupply concerns weighed on prices.",
@@ -1025,6 +1027,55 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ed9b7234d4312e789b68bcf59e8bc3304180c487.mp3",
       "spoken": "Approval of the modified Access Rules and Charging Methodology for the I F A and I F A 2 Interconnectors."
+    },
+    {
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "snippet": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+      "published_at": "2026-12-19T17:22:24+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 16.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 51.3,
+        "recency_multiplier": 0.71
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion",
+          "fire"
+        ],
+        "geography": [
+          "nigeria"
+        ],
+        "unplanned": [
+          "explosion",
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 9,
+      "thread_started_at": "2026-12-12T06:51:55+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b117f0a8e69f5e3f38616df94ab1cc24d84e7064.mp3",
+      "spoken": "Update. Gas station explosion injures several and destroys cars in Nigeria."
     },
     {
       "title": "Taiwan’s LNG imports down in November",
@@ -3396,55 +3447,6 @@
       "also_reported_by": [],
       "update_count": 6,
       "thread_started_at": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, SE3, Ringhals Block4",
-      "url": "https://umm.nordpoolgroup.com/#/messages/13b0e327-963a-4311-bd11-044d08ba14d0/2",
-      "snippet": "Published: 18.12.2026 17:17:59 Publisher: Ringhals AB Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Power limitation. Remarks: Power increase will resume on 18/12 at 21:00. The ramp-up to 1134 MW is expected to take 5 hours. Production Units Uni",
-      "published_at": "2026-12-18T16:17:59+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": true,
-      "score": 30,
-      "tags": [
-        "infrastructure",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 17.5,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 87.4,
-        "recency_multiplier": 0.25
-      },
-      "matched": {
-        "infrastructure": [
-          "ramp-up"
-        ],
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9b611f5e45cce90ca71ce339b60ba73ca2a178b5.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, SE3, Ringhals Block4."
     },
     {
       "title": "German states back commission to assess possible ban on far-right AfD",
@@ -7399,64 +7401,6 @@
       "spoken": "UK Government Endorses Hartlepool Advanced Nuclear Project."
     },
     {
-      "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz after hitting mines",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "snippet": "IRGC says the two tankers are still burning, one north of Oman’s Umm al-Ghanam island, and the other east of Hormuz.",
-      "published_at": "2026-12-19T00:00:00+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 15,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 14,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 71.5,
-        "recency_multiplier": 0.6
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "hormuz"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 41,
-      "thread_started_at": "2026-12-06T10:23:58+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/58c32d1bb870c03d3f69ec4bdc2fb2263ff0c184.mp3",
-      "spoken": "Update. Iran war live. IRGC says 2 tankers on fire in Hormuz after hitting mines.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-        "title": "Police fire tear gas as anti-government protests sweep France",
-        "published_at": "2026-12-19T21:53:46+00:00"
-      },
-      "hidden": true
-    },
-    {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
       "snippet": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories excluding the SPR have lost more than 48",
@@ -7521,7 +7465,7 @@
       "authority": 13,
       "tier": 2,
       "has_magnitude": true,
-      "score": 0,
+      "score": 4,
       "tags": [
         "geopolitics",
         "supply_disruption"
@@ -7554,7 +7498,7 @@
           "fire"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "also_reported_by": [],
       "update_count": 41,
       "thread_started_at": "2026-12-06T10:23:58+00:00",
