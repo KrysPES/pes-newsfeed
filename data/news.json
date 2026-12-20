@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T09:30:07.066699+00:00",
-  "item_count": 301,
+  "generated_at": "2026-12-20T09:35:23.988285+00:00",
+  "item_count": 302,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
+    "high": 2,
     "normal": 20
   },
-  "superseded_count": 133,
+  "superseded_count": 134,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,100 +17,149 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 754
+        "ms": 1034
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 292555
+        "ms": 291822
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 22767
+        "ms": 18821
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 66
+        "ms": 198
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 1920
+        "ms": 304
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 86
+        "ms": 82
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 763
+        "ms": 777
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 194
+        "ms": 66
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 323
+        "ms": 348
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 89
+        "ms": 87
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 407
+        "ms": 199
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 78
+        "ms": 152
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 101
+        "ms": 84
       }
     ]
   },
   "items": [
     {
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "snippet": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+      "published_at": "2026-12-20T09:24:33+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 71,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 32,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 77.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "attacked",
+          "red sea"
+        ],
+        "geography": [
+          "red sea"
+        ],
+        "unplanned": [
+          "attacked"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-18T21:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b6ac6204695273e944581473c7ae03710965d06a.mp3",
+      "spoken": "Update. Saudi-led coalition says Houthi drone hits Jeddah gas facility."
+    },
+    {
       "title": "Unplanned, Unavailability of electricity facilities: Production, BE, FLEMALLE TH1",
-      "url": "https://umm.nordpoolgroup.com/#/messages/9c03e31f-fb99-46c9-a6c1-5160ebfffcb4/1",
-      "snippet": "Published: 20.12.2026 10:17:42 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Test Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or TestProfile; please ",
-      "published_at": "2026-12-20T09:17:42+00:00",
+      "url": "https://umm.nordpoolgroup.com/#/messages/9c03e31f-fb99-46c9-a6c1-5160ebfffcb4/2",
+      "snippet": "Published: 20.12.2026 10:25:30 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Test Remarks: Unavailability update. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or TestProfile; plea",
+      "published_at": "2026-12-20T09:25:30+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
@@ -146,10 +195,10 @@
           "unplanned"
         ]
       },
-      "duplicate_count": 2,
+      "duplicate_count": 3,
       "also_reported_by": [],
       "first_seen_at": "2026-12-19T23:41:25+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ea660d1832123660cba64537fa3ffdd40eec5f31.mp3",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a38037f8b9493131301a7f4c3c155ecf8e9f71d6.mp3",
       "spoken": "Unplanned, Unavailability of electricity facilities. Production, BE, Flemalle TH1."
     },
     {
@@ -1473,7 +1522,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 47.3,
-        "recency_multiplier": 0.66
+        "recency_multiplier": 0.65
       },
       "matched": {
         "supply_disruption": [
@@ -3400,54 +3449,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b0f3521e0df62e128dad73031643b89c4510d694.mp3",
       "spoken": "E U Forces Board Another Russian Shadow Fleet Tanker."
-    },
-    {
-      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-      "snippet": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and",
-      "published_at": "2026-12-18T21:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 11.6,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 56.4,
-        "recency_multiplier": 0.39
-      },
-      "matched": {
-        "geopolitics": [
-          "attack"
-        ],
-        "oil_macro": [
-          "refinery"
-        ],
-        "unplanned": [
-          "damage"
-        ],
-        "urgency": [
-          "confirmed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3bbb897016388e9841b683cf1aac7bf8a604ce17.mp3",
-      "spoken": "Houthis Claim Attacks on Two Saudi Oil Refineries."
     },
     {
       "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
@@ -7445,6 +7446,61 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/284d2dbe565b9bb039a1b66d20d0e88537dcf5f5.mp3",
       "spoken": "UK Government Endorses Hartlepool Advanced Nuclear Project."
+    },
+    {
+      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "snippet": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and",
+      "published_at": "2026-12-18T21:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "geopolitics",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 11.6,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 56.4,
+        "recency_multiplier": 0.39
+      },
+      "matched": {
+        "geopolitics": [
+          "attack"
+        ],
+        "oil_macro": [
+          "refinery"
+        ],
+        "unplanned": [
+          "damage"
+        ],
+        "urgency": [
+          "confirmed"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3bbb897016388e9841b683cf1aac7bf8a604ce17.mp3",
+      "spoken": "Houthis Claim Attacks on Two Saudi Oil Refineries.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+        "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+        "published_at": "2026-12-20T09:24:33+00:00"
+      },
+      "hidden": true
     },
     {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
