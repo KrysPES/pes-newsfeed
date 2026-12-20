@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T19:21:18.130235+00:00",
+  "generated_at": "2026-12-20T19:26:27.444714+00:00",
   "item_count": 302,
   "alert_counts": {
     "critical": 0,
     "high": 1,
-    "normal": 24
+    "normal": 23
   },
   "superseded_count": 135,
   "sources": {
@@ -17,63 +17,63 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1035
+        "ms": 958
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 231251
+        "ms": 260884
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 25148
+        "ms": 4489
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 166
+        "ms": 72
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 170
+        "ms": 85
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 330
+        "ms": 198
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 1546
+        "ms": 1434
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 51
+        "ms": 57
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 337
+        "ms": 417
       },
       {
         "id": "rigzone",
@@ -87,21 +87,21 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 357
+        "ms": 530
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 173
+        "ms": 163
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 166
+        "ms": 130
       }
     ]
   },
@@ -186,7 +186,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 68,
-        "recency_multiplier": 0.89
+        "recency_multiplier": 0.88
       },
       "matched": {
         "supply_disruption": [
@@ -1209,53 +1209,6 @@
       "spoken": "CMP417 Connection and Use of System Code, CUSC, and CM093 System Operator Transmission Owner Code, STC, changes."
     },
     {
-      "title": "Fire kills furniture factory workers in India",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-      "snippet": "Fire kills furniture factory workers in India",
-      "published_at": "2026-12-20T14:04:24+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 42,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.9,
-        "recency_multiplier": 0.78
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "india"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 42,
-      "thread_started_at": "2026-12-07T06:14:58+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/875887ba451bce201d7884137aa18e272d67c42f.mp3",
-      "spoken": "Update. Fire kills furniture factory workers in India."
-    },
-    {
       "title": "MOL secures charter deal for LNG-powered bulker",
       "url": "https://lngprime.com/asia/mol-secures-charter-deal-for-lng-powered-bulker/201141/",
       "snippet": "Japan’s MOL has signed a charter agreement with a unit China Baowu Steel Group, one of the world's largest steel producers, for a newbuilding LNG dual-fuel bulk carrier.",
@@ -1299,6 +1252,53 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/71b1484c80fe03608ce9c28ecac841f22b10adf4.mp3",
       "spoken": "MOL secures charter deal for L N G-powered bulker."
+    },
+    {
+      "title": "Fire kills furniture factory workers in India",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+      "snippet": "Fire kills furniture factory workers in India",
+      "published_at": "2026-12-20T14:04:24+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 41,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 42.9,
+        "recency_multiplier": 0.77
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "india"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 42,
+      "thread_started_at": "2026-12-07T06:14:58+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/875887ba451bce201d7884137aa18e272d67c42f.mp3",
+      "spoken": "Update. Fire kills furniture factory workers in India."
     },
     {
       "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
@@ -1669,7 +1669,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 33.7,
-        "recency_multiplier": 0.9
+        "recency_multiplier": 0.89
       },
       "matched": {
         "geopolitics": [
