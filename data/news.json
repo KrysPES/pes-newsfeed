@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T12:01:08.014032+00:00",
+  "generated_at": "2026-12-21T12:06:53.177525+00:00",
   "item_count": 298,
   "alert_counts": {
     "critical": 0,
-    "high": 3,
-    "normal": 23
+    "high": 2,
+    "normal": 24
   },
   "superseded_count": 133,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 648
+        "ms": 928
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 296640
+        "ms": 298707
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 47654
+        "ms": 40221
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 62
+        "ms": 381
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 280
+        "ms": 226
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 106
+        "ms": 103
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 877
+        "ms": 783
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 131
+        "ms": 182
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 347
+        "ms": 401
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 72
+        "ms": 75
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 244
+        "ms": 345
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 214
+        "ms": 95
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 102
+        "ms": 108
       }
     ]
   },
@@ -151,58 +151,6 @@
       "first_seen_at": "2026-12-21T06:51:39+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dfa9bf9ea0b0bc0301acbc0a005aef365bcf89ec.mp3",
       "spoken": "Unplanned, Unavailability of electricity facilities. Production, FR, Combigolfe."
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published_at": "2026-12-21T09:41:29+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 66,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "high",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 16.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 68,
-        "recency_multiplier": 0.98
-      },
-      "matched": {
-        "supply_disruption": [
-          "halted",
-          "suspended"
-        ],
-        "geography": [
-          "ukraine"
-        ],
-        "unplanned": [
-          "halted",
-          "suspended",
-          "damage"
-        ],
-        "urgency": [
-          "halted",
-          "suspended"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/daffa6237b6b9bc5d7b7853527957c18f015a00c.mp3",
-      "spoken": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
     },
     {
       "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
@@ -257,6 +205,58 @@
       "thread_started_at": "2026-12-14T08:10:06+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f3d9a813f14539972715757fec6c81176588e682.mp3",
       "spoken": "Update. Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify."
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published_at": "2026-12-21T09:41:29+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 65,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 16.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 68,
+        "recency_multiplier": 0.97
+      },
+      "matched": {
+        "supply_disruption": [
+          "halted",
+          "suspended"
+        ],
+        "geography": [
+          "ukraine"
+        ],
+        "unplanned": [
+          "halted",
+          "suspended",
+          "damage"
+        ],
+        "urgency": [
+          "halted",
+          "suspended"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/daffa6237b6b9bc5d7b7853527957c18f015a00c.mp3",
+      "spoken": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
     },
     {
       "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -341,7 +341,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 75.7,
-        "recency_multiplier": 0.83
+        "recency_multiplier": 0.82
       },
       "matched": {
         "lng": [
@@ -648,7 +648,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 51.7,
-        "recency_multiplier": 0.89
+        "recency_multiplier": 0.88
       },
       "matched": {
         "supply_disruption": [
@@ -1076,7 +1076,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 53.2,
-        "recency_multiplier": 0.7
+        "recency_multiplier": 0.69
       },
       "matched": {
         "lng": [
@@ -1865,48 +1865,6 @@
       "thread_started_at": "2026-12-06T00:00:00+00:00"
     },
     {
-      "title": "Langh Ship orders more LNG-powered vessels backed by Outokumpu charters",
-      "url": "https://lngprime.com/asia/langh-ship-orders-more-lng-powered-vessels-backed-by-outokumpu-charters/201942/",
-      "snippet": "Finnish shipping firm Langh Ship has ordered more LNG dual-fuel multipurpose dry cargo vessels in China after it secured charter deals with stainless steel producer Outokumpu.",
-      "published_at": "2026-12-21T05:28:25+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 37,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 21.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 40,
-        "recency_multiplier": 0.7
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "charter"
-        ],
-        "geography": [
-          "china"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
       "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
       "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
       "snippet": "Oil prices slide as fears of a 2027 supply glut overshadow Gulf tensions and production cuts. Iraq Wins the Volume Battle and Loses the Price War - Iraq, the world’s sixth-largest producer, has been at the forefront of the past months’ Hormuz transit drive, relying on a network of global trading fir",
@@ -2050,6 +2008,48 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ba180fb39f4cd4d89168abf540ae7d8eca15a291.mp3",
       "spoken": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply."
+    },
+    {
+      "title": "Langh Ship orders more LNG-powered vessels backed by Outokumpu charters",
+      "url": "https://lngprime.com/asia/langh-ship-orders-more-lng-powered-vessels-backed-by-outokumpu-charters/201942/",
+      "snippet": "Finnish shipping firm Langh Ship has ordered more LNG dual-fuel multipurpose dry cargo vessels in China after it secured charter deals with stainless steel producer Outokumpu.",
+      "published_at": "2026-12-21T05:28:25+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 36,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 21.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 40,
+        "recency_multiplier": 0.7
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "charter"
+        ],
+        "geography": [
+          "china"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
     },
     {
       "title": "Nord Gas Solutions to supply regas module for Energos FSRU",
