@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T06:23:50.223448+00:00",
+  "generated_at": "2026-12-21T06:29:04.635165+00:00",
   "item_count": 303,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 26
+    "high": 1,
+    "normal": 25
   },
   "superseded_count": 134,
   "sources": {
@@ -17,28 +17,28 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 877
+        "ms": 1069
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 274219
+        "ms": 291629
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3019
+        "ms": 9480
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 10124
+        "ms": 94
       },
       {
         "id": "ec_energy",
@@ -52,60 +52,106 @@
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 49
+        "ms": 64
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 745
+        "ms": 862
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 18
+        "ms": 21
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 262
+        "ms": 324
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 22
+        "ms": 20
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 341
+        "ms": 335
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 20
+        "ms": 22
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 35
+        "ms": 30
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, FR, CYCOFOS",
+      "url": "https://umm.nordpoolgroup.com/#/messages/d98b7718-6172-4b0e-80c8-4ded26f19adb/1",
+      "snippet": "Published: 21.12.2026 07:20:29 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or Test",
+      "published_at": "2026-12-21T06:20:29+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-20T17:51:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2bf4ef4317f745deab1c82523f3f83c9dfe7f62c.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, FR, Cycofos."
+    },
     {
       "title": "Equinor to supply two LNG cargoes to Bulgargaz",
       "url": "https://lngprime.com/contracts-and-tenders/equinor-to-supply-two-lng-cargoes-to-bulgargaz/201890/",
@@ -731,7 +777,7 @@
       "authority": 14,
       "tier": 2,
       "has_magnitude": false,
-      "score": 50,
+      "score": 49,
       "tags": [
         "supply_disruption"
       ],
@@ -747,7 +793,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 68,
-        "recency_multiplier": 0.63
+        "recency_multiplier": 0.62
       },
       "matched": {
         "supply_disruption": [
@@ -958,59 +1004,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/951062907f01ca8397ea3ed07ef075699955fd2d.mp3",
       "spoken": "US confirms FBI’s Patel made unannounced trip to Russia."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Tawnaghmore - TAWN1",
-      "url": "https://umm.nordpoolgroup.com/#/messages/c815859c-a96f-45b9-a938-52481ebbea25/2",
-      "snippet": "Published: 20.12.2026 19:43:45 Publisher: SSE Generation Limited Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Protection relay tripped Remarks: Plant Fault - Gas Turbine Production Units Unit Name Unit EIC Area Installed Capacity Available Capa",
-      "published_at": "2026-12-20T18:43:45+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "supply_disruption",
-        "nuclear"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 21.2,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 79.1,
-        "recency_multiplier": 0.47
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "fault"
-        ],
-        "nuclear": [
-          "tripped"
-        ],
-        "unplanned": [
-          "unplanned",
-          "fault",
-          "failure",
-          "tripped"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-20T17:51:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c60d724043afb6dd5b4e9db33dc4634b6c5f8608.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Tawnaghmore, TAWN1."
     },
     {
       "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
