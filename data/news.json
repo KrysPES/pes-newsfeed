@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T08:54:07.086796+00:00",
+  "generated_at": "2026-12-21T09:28:47.309941+00:00",
   "item_count": 303,
   "alert_counts": {
     "critical": 0,
-    "high": 4,
-    "normal": 26
+    "high": 3,
+    "normal": 28
   },
-  "superseded_count": 134,
+  "superseded_count": 135,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1165
+        "ms": 1261
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 303142
+        "ms": 303708
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3208
+        "ms": 8462
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 104
+        "ms": 187
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 40
+        "ms": 298
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 52
+        "ms": 113
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 737
+        "ms": 818
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 26
+        "ms": 503
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 352
+        "ms": 342
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 23
+        "ms": 130
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 347
+        "ms": 237
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 21
+        "ms": 174
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 32
+        "ms": 97
       }
     ]
   },
@@ -280,11 +280,11 @@
       "authority": 14,
       "tier": 2,
       "has_magnitude": false,
-      "score": 66,
+      "score": 64,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 10.2,
@@ -296,7 +296,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 68,
-        "recency_multiplier": 0.97
+        "recency_multiplier": 0.93
       },
       "matched": {
         "supply_disruption": [
@@ -330,7 +330,7 @@
       "authority": 14,
       "tier": 2,
       "has_magnitude": false,
-      "score": 59,
+      "score": 58,
       "tags": [
         "geopolitics",
         "supply_disruption"
@@ -347,7 +347,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 63.2,
-        "recency_multiplier": 0.88
+        "recency_multiplier": 0.84
       },
       "matched": {
         "geopolitics": [
@@ -476,6 +476,51 @@
       "spoken": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps."
     },
     {
+      "title": "China’s LNG imports down 4.2 percent in November",
+      "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+      "snippet": "China, the world’s largest importer of liquefied natural gas, reported a 4.2 percent year-on-year decrease in LNG imports in November.",
+      "published_at": "2026-12-21T09:15:22+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 56,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 20.8,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 50.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ],
+        "geography": [
+          "china"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 5,
+      "thread_started_at": "2026-12-08T21:09:23+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/74f2f014af576b408d1b8e2cfa06f08d4b59b6d8.mp3",
+      "spoken": "Update. China’s L N G imports down 4.2 percent in November."
+    },
+    {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
       "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
       "snippet": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
@@ -567,59 +612,6 @@
       "thread_started_at": "2026-12-16T18:22:32+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/12b18e407758ff84e93f4c5125b778675855fcf9.mp3",
       "spoken": "Update. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast."
-    },
-    {
-      "title": "Equinor to supply two LNG cargoes to Bulgargaz",
-      "url": "https://lngprime.com/contracts-and-tenders/equinor-to-supply-two-lng-cargoes-to-bulgargaz/201890/",
-      "snippet": "Norwegian energy firm Equinor will supply two liquefied natural gas (LNG) cargoes to Bulgaria’s Bulgargaz via the FSRU-based Alexandroupolis LNG terminal in Greece following the completion of a spot cargo tender.",
-      "published_at": "2026-12-21T05:18:00+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 53,
-      "tags": [
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 30,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 53.2,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "cargoes",
-          "fsru",
-          "lng terminal",
-          "spot cargo"
-        ],
-        "infrastructure": [
-          "terminal"
-        ],
-        "geography": [
-          "norwegian"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-18T09:34:27+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/52431f6ad8a5e064abdf42d012f55337fc771254.mp3",
-      "spoken": "Update. Equinor to supply two L N G cargoes to Bulgargaz."
     },
     {
       "title": "UK’s South Hook terminal gets first Golden Pass LNG cargo",
@@ -732,6 +724,59 @@
       "spoken": "Brent Climbs Back Above $90 as Middle East Tensions Rise."
     },
     {
+      "title": "Equinor to supply two LNG cargoes to Bulgargaz",
+      "url": "https://lngprime.com/contracts-and-tenders/equinor-to-supply-two-lng-cargoes-to-bulgargaz/201890/",
+      "snippet": "Norwegian energy firm Equinor will supply two liquefied natural gas (LNG) cargoes to Bulgaria’s Bulgargaz via the FSRU-based Alexandroupolis LNG terminal in Greece following the completion of a spot cargo tender.",
+      "published_at": "2026-12-21T05:18:00+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 52,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 30,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 53.2,
+        "recency_multiplier": 0.85
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "cargoes",
+          "fsru",
+          "lng terminal",
+          "spot cargo"
+        ],
+        "infrastructure": [
+          "terminal"
+        ],
+        "geography": [
+          "norwegian"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-18T09:34:27+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/52431f6ad8a5e064abdf42d012f55337fc771254.mp3",
+      "spoken": "Update. Equinor to supply two L N G cargoes to Bulgargaz."
+    },
+    {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
       "snippet": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
@@ -824,51 +869,6 @@
       "spoken": "Energy price cap. updating the single-rate demand profile."
     },
     {
-      "title": "PV Gas seeks fresh spot LNG cargo",
-      "url": "https://lngprime.com/asia/pv-gas-seeks-fresh-spot-lng-cargo/201911/",
-      "snippet": "Petrovietnam Gas, a unit of state-owned Petrovietnam, is seeking another spot LNG cargo for delivery to the Thi Vai LNG import terminal.",
-      "published_at": "2026-12-21T05:16:56+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 51,
-      "tags": [
-        "lng",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 37.5,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 50.7,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "lng cargo"
-        ],
-        "infrastructure": [
-          "terminal",
-          "import terminal"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3795db81cc106fdae53d4a6380a0dade5d9bca97.mp3",
-      "spoken": "PV Gas seeks fresh spot L N G cargo."
-    },
-    {
       "title": "Inpex uses robot for Naoetsu LNG terminal inspections",
       "url": "https://lngprime.com/asia/inpex-uses-robot-for-naoetsu-lng-terminal-inspections/201488/",
       "snippet": "Japan's Inpex has kicked off a demonstration test in October at its Naoetsu LNG import terminal in Joetsu, using a quadruped robot to autonomously conduct routine facility inspections.",
@@ -915,6 +915,51 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/25cbf35a8fc53c62fff636bae340ed2664abe325.mp3",
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
+    },
+    {
+      "title": "PV Gas seeks fresh spot LNG cargo",
+      "url": "https://lngprime.com/asia/pv-gas-seeks-fresh-spot-lng-cargo/201911/",
+      "snippet": "Petrovietnam Gas, a unit of state-owned Petrovietnam, is seeking another spot LNG cargo for delivery to the Thi Vai LNG import terminal.",
+      "published_at": "2026-12-21T05:16:56+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 50,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 37.5,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 50.7,
+        "recency_multiplier": 0.84
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "lng cargo"
+        ],
+        "infrastructure": [
+          "terminal",
+          "import terminal"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3795db81cc106fdae53d4a6380a0dade5d9bca97.mp3",
+      "spoken": "PV Gas seeks fresh spot L N G cargo."
     },
     {
       "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
@@ -1158,65 +1203,6 @@
       "spoken": "US confirms FBI’s Patel made unannounced trip to Russia."
     },
     {
-      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-      "snippet": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shipping and ship-to-ship (STS) transfers in the Gulf of Oman, crude oil exports out of",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "geopolitics",
-        "lng",
-        "power_system",
-        "oil_macro"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 39.2,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 64,
-        "recency_multiplier": 0.59
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz",
-          "gulf of oman"
-        ],
-        "lng": [
-          "cargoes"
-        ],
-        "power_system": [
-          "flexibility"
-        ],
-        "oil_macro": [
-          "crude"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz",
-          "gulf of oman"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 5,
-      "thread_started_at": "2026-12-15T21:36:53+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/029341b3531eb270da3720b01b98e32c1bbfd175.mp3",
-      "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost."
-    },
-    {
       "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
       "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/?rss=true",
       "snippet": "Oil fell to a four-month low as resilient Hormuz crude flows and oversupply concerns weighed on prices.",
@@ -1449,6 +1435,65 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ed9b7234d4312e789b68bcf59e8bc3304180c487.mp3",
       "spoken": "Approval of the modified Access Rules and Charging Methodology for the I F A and I F A 2 Interconnectors."
+    },
+    {
+      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+      "snippet": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shipping and ship-to-ship (STS) transfers in the Gulf of Oman, crude oil exports out of",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "geopolitics",
+        "lng",
+        "power_system",
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 39.2,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 64,
+        "recency_multiplier": 0.56
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz",
+          "gulf of oman"
+        ],
+        "lng": [
+          "cargoes"
+        ],
+        "power_system": [
+          "flexibility"
+        ],
+        "oil_macro": [
+          "crude"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz",
+          "gulf of oman"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 5,
+      "thread_started_at": "2026-12-15T21:36:53+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/029341b3531eb270da3720b01b98e32c1bbfd175.mp3",
+      "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost."
     },
     {
       "title": "Taiwan’s LNG imports down in November",
@@ -1873,51 +1918,6 @@
       "also_reported_by": [
         "BBC World"
       ]
-    },
-    {
-      "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-      "snippet": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.",
-      "published_at": "2026-12-07T09:27:39+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 40,
-      "tags": [
-        "power_system"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 5.6,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 40.1,
-        "recency_multiplier": 0.8
-      },
-      "matched": {
-        "power_system": [
-          "battery"
-        ],
-        "geography": [
-          "korea"
-        ],
-        "unplanned": [
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3652201425b9ae6d0ff79eb7c9070c0434afa292.mp3",
-      "spoken": "South Korea’s LG battery plants hit by cyberattack. What we know."
     },
     {
       "title": "Pertamina working to reactivate two Bontang liquefaction trains",
@@ -4311,51 +4311,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Avenir orders LNG bunkering duo in China",
-      "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
-      "snippet": "UK-based Avenir LNG, a joint venture of Norway’s Stolt-Nielsen and Japan’s NYK, has ordered two 12,500-cbm liquefied natural gas (LNG) bunkering and supply vessels from China’s Nantong CIMC Sinopacific Offshore &#038; Engineering. Avenir also secured a charter deal with Axpo for the first vessel.",
-      "published_at": "2026-12-18T10:14:02+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 14.6,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 43.7,
-        "recency_multiplier": 0.5
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "charter"
-        ],
-        "geography": [
-          "uk"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-12-08T21:09:23+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f784b53af3f268951b28f7ba14aeaf5723fa719.mp3",
-      "spoken": "Update. Avenir orders L N G bunkering duo in China."
     },
     {
       "title": "US LNG exports reach 38 shipments",
@@ -7537,6 +7492,58 @@
       "also_reported_by": []
     },
     {
+      "title": "Avenir orders LNG bunkering duo in China",
+      "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
+      "snippet": "UK-based Avenir LNG, a joint venture of Norway’s Stolt-Nielsen and Japan’s NYK, has ordered two 12,500-cbm liquefied natural gas (LNG) bunkering and supply vessels from China’s Nantong CIMC Sinopacific Offshore &#038; Engineering. Avenir also secured a charter deal with Axpo for the first vessel.",
+      "published_at": "2026-12-18T10:14:02+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 14.6,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 43.7,
+        "recency_multiplier": 0.5
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "charter"
+        ],
+        "geography": [
+          "uk"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 4,
+      "thread_started_at": "2026-12-08T21:09:23+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f784b53af3f268951b28f7ba14aeaf5723fa719.mp3",
+      "spoken": "Update. Avenir orders L N G bunkering duo in China.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+        "title": "China’s LNG imports down 4.2 percent in November",
+        "published_at": "2026-12-21T09:15:22+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
       "snippet": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories excluding the SPR have lost more than 48",
@@ -9578,9 +9585,9 @@
       "thread_started_at": "2026-12-08T21:09:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
-        "title": "Avenir orders LNG bunkering duo in China",
-        "published_at": "2026-12-18T10:14:02+00:00"
+        "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+        "title": "China’s LNG imports down 4.2 percent in November",
+        "published_at": "2026-12-21T09:15:22+00:00"
       },
       "hidden": true
     },
@@ -11524,9 +11531,9 @@
       "thread_started_at": "2026-12-08T21:09:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
-        "title": "Avenir orders LNG bunkering duo in China",
-        "published_at": "2026-12-18T10:14:02+00:00"
+        "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+        "title": "China’s LNG imports down 4.2 percent in November",
+        "published_at": "2026-12-21T09:15:22+00:00"
       },
       "hidden": true
     },
@@ -12966,9 +12973,9 @@
       "spoken": "Update. Can Macron's Nuclear Push Keep France Ahead of China?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
-        "title": "Avenir orders LNG bunkering duo in China",
-        "published_at": "2026-12-18T10:14:02+00:00"
+        "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+        "title": "China’s LNG imports down 4.2 percent in November",
+        "published_at": "2026-12-21T09:15:22+00:00"
       },
       "hidden": true
     },
@@ -13737,9 +13744,9 @@
       "spoken": "Why France is betting billions on nuclear power amid Europe’s energy crisis.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://lngprime.com/asia/avenir-orders-lng-bunkering-duo-in-china/201864/",
-        "title": "Avenir orders LNG bunkering duo in China",
-        "published_at": "2026-12-18T10:14:02+00:00"
+        "url": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+        "title": "China’s LNG imports down 4.2 percent in November",
+        "published_at": "2026-12-21T09:15:22+00:00"
       },
       "hidden": true
     },
