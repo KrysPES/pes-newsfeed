@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T00:02:24.678802+00:00",
-  "item_count": 303,
+  "generated_at": "2026-12-21T00:07:09.734009+00:00",
+  "item_count": 304,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
+    "high": 2,
     "normal": 25
   },
   "superseded_count": 136,
   "sources": {
-    "healthy": 11,
+    "healthy": 12,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,95 +17,147 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 813
+        "ms": 801
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 274460
+        "ms": 273300
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 7419
+        "ms": 3573
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 429
+        "ms": 205
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 286
+        "ms": 203
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 175
+        "ms": 96
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 841
+        "ms": 877
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 96
+        "ms": 120
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 497
+        "ms": 441
       },
       {
         "id": "rigzone",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
-        "ms": 20165
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "ms": 125
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 373
+        "ms": 232
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 158
+        "ms": 59
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 73
+        "ms": 135
       }
     ]
   },
   "items": [
+    {
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "snippet": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 67,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 23,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 68.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "sanctions",
+          "war"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "hormuz"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 26,
+      "thread_started_at": "2026-12-07T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/31721115eaa4a3583a8ec21d817624d9c56d16df.mp3",
+      "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions."
+    },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -210,8 +262,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 31,
-      "thread_started_at": "2026-12-07T13:30:00+00:00",
+      "update_count": 5,
+      "thread_started_at": "2026-12-15T21:36:53+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/029341b3531eb270da3720b01b98e32c1bbfd175.mp3",
       "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost."
     },
@@ -7402,57 +7454,6 @@
       "also_reported_by": []
     },
     {
-      "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-      "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
-      "snippet": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on t",
-      "published_at": "2026-12-20T16:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 9,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 9,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 33.7,
-        "recency_multiplier": 0.65
-      },
-      "matched": {
-        "geopolitics": [
-          "attack"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 23,
-      "thread_started_at": "2026-12-07T13:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ab3b756c10ec6fbe7b378771a399ff975f484855.mp3",
-      "spoken": "Update. Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
-        "published_at": "2026-12-21T00:00:00+00:00"
-      },
-      "hidden": true
-    },
-    {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
       "snippet": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories excluding the SPR have lost more than 48",
@@ -7503,6 +7504,57 @@
         "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html",
         "title": "U.S. Oil Inventories Climb Again",
         "published_at": "2026-12-09T15:44:00+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+      "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+      "snippet": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on t",
+      "published_at": "2026-12-20T16:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 3,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 33.7,
+        "recency_multiplier": 0.65
+      },
+      "matched": {
+        "geopolitics": [
+          "attack"
+        ],
+        "geography": [
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 23,
+      "thread_started_at": "2026-12-07T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ab3b756c10ec6fbe7b378771a399ff975f484855.mp3",
+      "spoken": "Update. Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
     },
@@ -7610,8 +7662,8 @@
       "spoken": "Update. Iran war live. Rubio says no closer to ending conflict, Hormuz flows at 80 percent.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -7778,8 +7830,8 @@
       "spoken": "Update. Iran war live. IRGC says 2 tankers on fire in Hormuz after hitting mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -7937,8 +7989,8 @@
       "spoken": "Update. Iran’s Escalation Threatens to Send Oil Prices Even Higher.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -8343,8 +8395,8 @@
       "spoken": "Update. Oil Prices Set for 5 percent Weekly Gain as Iran Escalates Tanker Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -8390,8 +8442,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true,
@@ -8718,8 +8770,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -8769,8 +8821,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -9350,8 +9402,8 @@
       "spoken": "Update. Iran war live. Oil prices extend gains on Hormuz tanker attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -9776,8 +9828,8 @@
       "spoken": "Update. Why have sanctions failed to make Iran and Russia back down?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -10475,8 +10527,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -10534,8 +10586,8 @@
       ],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -10870,8 +10922,8 @@
       "thread_started_at": "2026-12-02T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -10918,8 +10970,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -11076,8 +11128,8 @@
       "spoken": "Update. UK Fuel Retailers Under Fire Over Wartime Pump Prices.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -11291,8 +11343,8 @@
       "spoken": "Update. Iran Claims Three More Oil Tankers Hit Mines Near Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -11585,8 +11637,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -11891,8 +11943,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -12202,8 +12254,8 @@
       "thread_started_at": "2026-11-30T00:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -13004,8 +13056,8 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -13091,8 +13143,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -13346,8 +13398,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true,
@@ -13451,8 +13503,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true,
@@ -13567,8 +13619,8 @@
       "spoken": "Update. Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -13672,8 +13724,8 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true,
@@ -14008,8 +14060,8 @@
       "thread_started_at": "2026-11-24T12:55:55+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
@@ -14115,8 +14167,8 @@
       "spoken": "Update. U.S. Strikes Tanker Trying to Breach Blockade Against Iran.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
         "published_at": "2026-12-21T00:00:00+00:00"
       },
       "hidden": true
