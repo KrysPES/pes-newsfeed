@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T07:26:12.381311+00:00",
-  "item_count": 303,
+  "generated_at": "2026-12-21T07:31:34.111009+00:00",
+  "item_count": 304,
   "alert_counts": {
     "critical": 0,
-    "high": 2,
+    "high": 3,
     "normal": 24
   },
-  "superseded_count": 134,
+  "superseded_count": 135,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,95 +17,149 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 615
+        "ms": 875
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 288263
+        "ms": 288276
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 83128
+        "ms": 27168
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 95
+        "ms": 97
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 37
+        "ms": 38
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 36
+        "ms": 94
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 51,
         "error": null,
-        "ms": 809
+        "ms": 1895
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 34
+        "ms": 23
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 312
+        "ms": 518
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 23
+        "ms": 21
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 168
+        "ms": 259
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 26
+        "ms": 32
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 32
+        "ms": 46
       }
     ]
   },
   "items": [
+    {
+      "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+      "snippet": "Drones attacked two tankers off the Iraqi coast on Sunday, damaging both, Bloomberg reported today, citing updates from the UK Maritime Trade Operations outlet, which also reported an attack on a bulk carrier in the Strait of Hormuz. The two attacks in Iraqi waters on Sunday follow an earlier attack",
+      "published_at": "2026-12-21T07:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 73,
+      "tags": [
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 36.4,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 81.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "attack",
+          "attacked",
+          "strait of hormuz"
+        ],
+        "lng": [
+          "carrier"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "attacked"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 33,
+      "thread_started_at": "2026-12-07T08:07:35+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f3d9a813f14539972715757fec6c81176588e682.mp3",
+      "spoken": "Update. Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify."
+    },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -332,7 +386,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 53.2,
-        "recency_multiplier": 0.99
+        "recency_multiplier": 0.98
       },
       "matched": {
         "lng": [
@@ -566,58 +620,6 @@
       "spoken": "Brent Climbs Back Above $90 as Middle East Tensions Rise."
     },
     {
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "snippet": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 52,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 23,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 68.5,
-        "recency_multiplier": 0.66
-      },
-      "matched": {
-        "geopolitics": [
-          "sanctions",
-          "war"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "hormuz"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 26,
-      "thread_started_at": "2026-12-07T13:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/31721115eaa4a3583a8ec21d817624d9c56d16df.mp3",
-      "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions."
-    },
-    {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
       "snippet": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
@@ -710,6 +712,58 @@
       "spoken": "Energy price cap. updating the single-rate demand profile."
     },
     {
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "snippet": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 51,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 23,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 68.5,
+        "recency_multiplier": 0.65
+      },
+      "matched": {
+        "geopolitics": [
+          "sanctions",
+          "war"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "hormuz"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 26,
+      "thread_started_at": "2026-12-07T13:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/31721115eaa4a3583a8ec21d817624d9c56d16df.mp3",
+      "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions."
+    },
+    {
       "title": "Inpex uses robot for Naoetsu LNG terminal inspections",
       "url": "https://lngprime.com/asia/inpex-uses-robot-for-naoetsu-lng-terminal-inspections/201488/",
       "snippet": "Japan's Inpex has kicked off a demonstration test in October at its Naoetsu LNG import terminal in Joetsu, using a quadruped robot to autonomously conduct routine facility inspections.",
@@ -787,7 +841,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 64,
-        "recency_multiplier": 0.66
+        "recency_multiplier": 0.65
       },
       "matched": {
         "geopolitics": [
@@ -2301,7 +2355,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 46.3,
-        "recency_multiplier": 0.59
+        "recency_multiplier": 0.58
       },
       "matched": {
         "supply_disruption": [
@@ -2767,49 +2821,6 @@
       "spoken": "U.S. Gas Pipeline Boom Fuels Billions in New Investment."
     },
     {
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "snippet": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "published_at": "2026-12-20T23:46:22+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 33,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.65
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 10,
-      "thread_started_at": "2026-12-08T06:38:08+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/fb1d7aad9a8eb9e761796f0506b5974595bdabf6.mp3",
-      "spoken": "Update. Students narrowly escape university fire in Hama, Syria."
-    },
-    {
       "title": "PV Gas to boost LNG imports to meet higher demand for power generation",
       "url": "https://lngprime.com/asia/pv-gas-to-boost-lng-imports-to-meet-higher-demand-for-power-generation/201710/",
       "snippet": "Petrovietnam Gas, a unit of state-owned Petrovietnam, plans to boost liquefied natural gas (LNG) imports next year to meet increasing demand for gas-powered electricity generation.",
@@ -2960,6 +2971,49 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "snippet": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "published_at": "2026-12-20T23:46:22+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.64
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 10,
+      "thread_started_at": "2026-12-08T06:38:08+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/fb1d7aad9a8eb9e761796f0506b5974595bdabf6.mp3",
+      "spoken": "Update. Students narrowly escape university fire in Hama, Syria."
     },
     {
       "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
@@ -4026,48 +4080,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
-      "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
-      "snippet": "Politics, Geopolitics & Conflict Iran's attacks on tankers off Basra have put Baghdad in a particularly uncomfortable position. Iraq has spent much of this year trying to stay out of a direct confrontation with Tehran, even as Iranian-backed militias operate on its territory and Washington demands t",
-      "published_at": "2026-12-18T12:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 13.3,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 22.1,
-        "recency_multiplier": 0.98
-      },
-      "matched": {
-        "geopolitics": [
-          "conflict"
-        ],
-        "lng": [
-          "tanker"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-14T08:10:06+00:00"
     },
     {
       "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
@@ -7497,6 +7509,55 @@
       "also_reported_by": []
     },
     {
+      "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
+      "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
+      "snippet": "Politics, Geopolitics & Conflict Iran's attacks on tankers off Basra have put Baghdad in a particularly uncomfortable position. Iraq has spent much of this year trying to stay out of a direct confrontation with Tehran, even as Iranian-backed militias operate on its territory and Washington demands t",
+      "published_at": "2026-12-18T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 13.3,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 22.1,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "geopolitics": [
+          "conflict"
+        ],
+        "lng": [
+          "tanker"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-14T08:10:06+00:00",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
       "snippet": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories excluding the SPR have lost more than 48",
@@ -8096,9 +8157,9 @@
       "thread_started_at": "2026-12-07T08:07:35+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-        "title": "Fire kills furniture factory workers in India",
-        "published_at": "2026-12-20T14:04:24+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -8257,9 +8318,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1ce89ae9fbcbb2342de91796f2a6a87b08099806.mp3",
@@ -8757,9 +8818,9 @@
       "thread_started_at": "2026-12-16T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9134,9 +9195,9 @@
       "thread_started_at": "2026-12-04T15:59:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9230,9 +9291,9 @@
       "thread_started_at": "2026-12-16T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9699,9 +9760,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9755,9 +9816,9 @@
       "spoken": "Update. Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10073,9 +10134,9 @@
       "spoken": "Update. Death toll from India’s mine blast rises to at least 18.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10458,9 +10519,9 @@
       "spoken": "Update. China Builds Oil Stocks Again as Refining Rates Slide.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10572,9 +10633,9 @@
       "spoken": "Update. Second Qatari L N G Tanker Attacked in a Week as Gulf Shipping Risks Mount.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10734,9 +10795,9 @@
       "thread_started_at": "2026-12-04T15:59:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10846,9 +10907,9 @@
       "spoken": "Update. 5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -11539,9 +11600,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
-        "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
-        "published_at": "2026-12-18T12:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -11588,9 +11649,9 @@
       "thread_started_at": "2026-12-14T06:48:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -11684,9 +11745,9 @@
       ],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e0bbcfea287e3aba77d3f46b1a3259116e7cc4fa.mp3",
@@ -11883,9 +11944,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12293,9 +12354,9 @@
       "thread_started_at": "2026-12-04T15:59:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12403,9 +12464,9 @@
       "spoken": "Update. Oil Prices Slide 7 percent as Peace Hopes Outrun Gulf Risks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12553,9 +12614,9 @@
       "spoken": "Update. Italy’s Edison to get Qatari L N G cargo.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12610,9 +12671,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12878,9 +12939,9 @@
       "spoken": "Update. India Seeks to Become a Safe Haven for Gulf Oil Transfers.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12933,9 +12994,9 @@
       "spoken": "Update. China Faces Its Biggest Oil Demand Slump on Record.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13046,9 +13107,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13386,9 +13447,9 @@
       "thread_started_at": "2026-11-29T12:55:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13437,9 +13498,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f63dd01294d53dc26fa6b43a7dc3f01d27654fa.mp3",
@@ -13655,9 +13716,9 @@
       "spoken": "Update. India Eases Chinese Tanker Ban as Shipping Costs Soar.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13765,9 +13826,9 @@
       "thread_started_at": "2026-11-26T09:46:32+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13886,9 +13947,9 @@
       "spoken": "Update. Qatari L N G Tanker Ablaze After Strike in Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13937,9 +13998,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/cc218501d3ff8d19f64ed8f86d2d2b2a1d271a4e.mp3",
@@ -14045,9 +14106,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2ad348b11536e5255d5d23a55ca9873d1c66312.mp3",
@@ -14419,9 +14480,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5e8b1f550cd129e2ab29ff36caa9ca70ce70cb52.mp3",
@@ -14574,9 +14635,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-        "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-        "published_at": "2026-12-18T13:30:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+        "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+        "published_at": "2026-12-21T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a6b1a9752e2122ac7253750c0f8c48dc9c7f7acc.mp3",
