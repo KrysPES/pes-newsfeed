@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T13:54:26.278510+00:00",
-  "item_count": 309,
+  "generated_at": "2026-12-22T16:06:07.762153+00:00",
+  "item_count": 314,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 24
+    "high": 0,
+    "normal": 25
   },
-  "superseded_count": 150,
+  "superseded_count": 152,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1454
+        "ms": 1505
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 275611
+        "ms": 273171
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 20489
+        "ms": 5116
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 165
+        "ms": 320
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 667
+        "ms": 222
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 271
+        "ms": 323
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
-        "count": 49,
+        "count": 48,
         "error": null,
-        "ms": 1540
+        "ms": 925
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 90
+        "ms": 297
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 391
+        "ms": 656
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 6153
+        "ms": 174
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 496
+        "ms": 531
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 31,
+        "count": 28,
         "error": null,
-        "ms": 114
+        "ms": 192
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 124
+        "ms": 190
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 64,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.95
       },
       "matched": {
         "supply_disruption": [
@@ -153,56 +153,103 @@
       "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, EEMS 3."
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "published_at": "2026-12-22T12:57:35+00:00",
+      "title": "Czech measures meet EU state aid rules, European Commission concludes",
+      "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+      "snippet": "Following a year-long investigation, the European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new reactors at the Dukovany nuclear power plant site.",
+      "published_at": "2026-12-22T14:38:53+00:00",
       "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
       "tier": 2,
       "has_magnitude": false,
-      "score": 55,
+      "score": 59,
       "tags": [
-        "geopolitics",
+        "regulation",
+        "nuclear"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 30.7,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 54.6,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "regulation": [
+          "european commission",
+          "state aid"
+        ],
+        "nuclear": [
+          "nuclear",
+          "reactors"
+        ],
+        "geography": [
+          "european",
+          "eu"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-18T15:51:58+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/99cdbbb3cc7244a2c9092b1e629b5359c3303688.mp3",
+      "spoken": "Update. Czech measures meet E U state aid rules, European Commission concludes."
+    },
+    {
+      "title": "Grieving families receive bodies of miners killed in India blast",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+      "snippet": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+      "published_at": "2026-12-22T14:58:17+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 56,
+      "tags": [
         "supply_disruption"
       ],
       "alert": "normal",
       "nature": "unplanned",
       "why": {
-        "authority": 10.2,
-        "themes": 14,
+        "authority": 9.5,
+        "themes": 16.8,
         "geo_band": "tertiary",
         "geography": 5,
         "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 49.2,
+        "raw": 51.3,
         "recency_multiplier": 1
       },
       "matched": {
-        "geopolitics": [
-          "sabotage"
-        ],
         "supply_disruption": [
+          "explosion",
           "blast"
         ],
         "geography": [
-          "russia",
-          "russian"
+          "india"
         ],
         "unplanned": [
-          "sabotage"
+          "explosion"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 30,
-      "thread_started_at": "2026-12-12T06:51:55+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/27cd38fd17435a89a12273c837c2ca01b7382725.mp3",
-      "spoken": "Update. Serbia blast death toll rises to 20 as Russia denies involvement."
+      "update_count": 10,
+      "thread_started_at": "2026-12-11T17:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/8fb7f1b5d0ab7ecaaec2c89d62d9bec2e6dd046b.mp3",
+      "spoken": "Update. Grieving families receive bodies of miners killed in India blast."
     },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
@@ -415,6 +462,58 @@
       "spoken": "Brent Climbs Back Above $90 as Middle East Tensions Rise."
     },
     {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "published_at": "2026-12-22T12:57:35+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 52,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 14,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 49.2,
+        "recency_multiplier": 0.92
+      },
+      "matched": {
+        "geopolitics": [
+          "sabotage"
+        ],
+        "supply_disruption": [
+          "blast"
+        ],
+        "geography": [
+          "russia",
+          "russian"
+        ],
+        "unplanned": [
+          "sabotage"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 30,
+      "thread_started_at": "2026-12-12T06:51:55+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/27cd38fd17435a89a12273c837c2ca01b7382725.mp3",
+      "spoken": "Update. Serbia blast death toll rises to 20 as Russia denies involvement."
+    },
+    {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
       "snippet": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
@@ -610,143 +709,6 @@
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
     },
     {
-      "title": "India’s LNG imports climb in November",
-      "url": "https://lngprime.com/asia/indias-lng-imports-climb-in-november/202008/",
-      "snippet": "India’s liquefied natural gas (LNG) imports rose 13.43 percent in November from the same month last year, according to preliminary data from the oil ministry’s Petroleum Planning and Analysis Cell.",
-      "published_at": "2026-12-22T09:52:28+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 50,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 20.8,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 50.9,
-        "recency_multiplier": 0.86
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "lng imports"
-        ],
-        "geography": [
-          "india"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1324186e14726b3e4c3370b54b8c9ef6a9856350.mp3",
-      "spoken": "India’s L N G imports climb in November."
-    },
-    {
-      "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
-      "snippet": "Europe’s benchmark natural gas prices hovered around a four-month low early on Tuesday, as lower Asian LNG demand and record LNG shipments into Europe ease concerns about immediate supply. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, inche",
-      "published_at": "2026-12-22T11:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 49,
-      "tags": [
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 10,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 44.7,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "oil_macro": [
-          "demand"
-        ],
-        "geography": [
-          "europe",
-          "european",
-          "ttf",
-          "dutch"
-        ],
-        "urgency": [
-          "immediate"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a9410fb807c1dfadda1bfa380471d02ab042ffe7.mp3",
-      "spoken": "European Gas Prices Near Four-Month Low as U.S. L N G Floods In."
-    },
-    {
-      "title": "UKMTO reports LNG carrier incident off UAE",
-      "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-off-uae/202018/",
-      "snippet": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Tuesday offshore UAE's Khor Fakkan, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
-      "published_at": "2026-12-22T10:07:26+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 49,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 13.1,
-        "themes": 14.6,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 47.7,
-        "recency_multiplier": 0.87
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "carrier"
-        ],
-        "unplanned": [
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2b496c853a27b4e98ba140d0b38e809884202fa8.mp3",
-      "spoken": "Ukmto reports L N G carrier incident off UAE."
-    },
-    {
       "title": "AET secures charters for LNG-powered VLCCs",
       "url": "https://lngprime.com/asia/aet-secures-charters-for-lng-powered-vlccs/201519/",
       "snippet": "AET, a unit of Malaysia’s MISC, has secured long-term charter agreements with a \"reputable European oil and gas corporation\" for two newbuild LNG dual-fuel very large crude carriers.",
@@ -936,10 +898,56 @@
       "spoken": "US confirms FBI’s Patel made unannounced trip to Russia."
     },
     {
-      "title": "Greece’s DESFA says 98 percent of Revithoussa LNG slots booked until 2041",
-      "url": "https://lngprime.com/europe/greeces-desfa-says-98-percent-of-revithoussa-lng-slots-booked-until-2041/201987/",
-      "snippet": "Greece’s DESFA said firms have reserved 98 percent of the offered regasification slots at its LNG import terminal on the island of Revithoussa for the period 2027-2041.",
-      "published_at": "2026-12-22T07:05:41+00:00",
+      "title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+      "snippet": "Norway’s crude oil output plunged nearly 9% year-on-year in November, while natural gas supplies also weakened ahead of peak European winter demand, with both commodities falling short of the Norwegian Offshore Directorate’s forecasts.Preliminary production figures released by the Norwegian Offshore",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 47,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 39.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "demand"
+        ],
+        "geography": [
+          "europe",
+          "european",
+          "norway",
+          "norwegian"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/8ad8e61fcb763efa891884299d37c657ef0084fa.mp3",
+      "spoken": "Norway’s Oil Production Plunges Nearly 9 percent as Europe Heads Into Peak Winter."
+    },
+    {
+      "title": "India’s LNG imports climb in November",
+      "url": "https://lngprime.com/asia/indias-lng-imports-climb-in-november/202008/",
+      "snippet": "India’s liquefied natural gas (LNG) imports rose 13.43 percent in November from the same month last year, according to preliminary data from the oil ministry’s Petroleum Planning and Analysis Cell.",
+      "published_at": "2026-12-22T09:52:28+00:00",
       "type": "news",
       "source": "lng_prime",
       "source_name": "LNG Prime",
@@ -948,36 +956,35 @@
       "has_magnitude": true,
       "score": 45,
       "tags": [
-        "infrastructure",
         "lng"
       ],
       "alert": "normal",
       "nature": "",
       "why": {
         "authority": 13.1,
-        "themes": 27.9,
-        "geography": 0,
+        "themes": 20.8,
+        "geo_band": "tertiary",
+        "geography": 5,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 12,
         "speculative": 0,
-        "raw": 53.1,
-        "recency_multiplier": 0.69
+        "raw": 50.9,
+        "recency_multiplier": 0.72
       },
       "matched": {
-        "infrastructure": [
-          "terminal",
-          "import terminal"
-        ],
         "lng": [
           "lng",
-          "regasification"
+          "lng imports"
+        ],
+        "geography": [
+          "india"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/917f6228aeefeebfbd47ed38e61f38aba007442c.mp3",
-      "spoken": "Greece’s Desfa says 98 percent of Revithoussa L N G slots booked until 2041."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1324186e14726b3e4c3370b54b8c9ef6a9856350.mp3",
+      "spoken": "India’s L N G imports climb in November."
     },
     {
       "title": "Probe into Beirut blast arrests former military officials",
@@ -1214,10 +1221,10 @@
       "spoken": "Taiwan’s L N G imports down in November."
     },
     {
-      "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-      "snippet": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz on routes unauthorized by Iran, the Islamic Revolutionary Guards Corps (IRGC) Navy said on Tuesday. The latest incidents reported by Iran concern two oil tankers, which the IRGC says exploded in the eastern and wes",
-      "published_at": "2026-12-22T09:45:00+00:00",
+      "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
+      "snippet": "Europe’s benchmark natural gas prices hovered around a four-month low early on Tuesday, as lower Asian LNG demand and record LNG shipments into Europe ease concerns about immediate supply. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, inche",
+      "published_at": "2026-12-22T11:00:00+00:00",
       "type": "news",
       "source": "oilprice",
       "source_name": "OilPrice.com",
@@ -1226,88 +1233,92 @@
       "has_magnitude": false,
       "score": 43,
       "tags": [
-        "geopolitics"
+        "lng",
+        "oil_macro"
       ],
       "alert": "normal",
       "nature": "",
       "why": {
         "authority": 8.8,
-        "themes": 16.6,
-        "geo_band": "chokepoint",
-        "geography": 16,
+        "themes": 10,
+        "geo_band": "secondary",
+        "geography": 10,
         "event_nature": 0,
-        "urgency": 0,
+        "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 41.4,
-        "recency_multiplier": 0.85
+        "raw": 44.7,
+        "recency_multiplier": 0.79
       },
       "matched": {
-        "geopolitics": [
-          "strait of hormuz"
+        "lng": [
+          "lng"
+        ],
+        "oil_macro": [
+          "demand"
         ],
         "geography": [
-          "strait of hormuz",
-          "hormuz"
+          "europe",
+          "european",
+          "ttf",
+          "dutch"
+        ],
+        "urgency": [
+          "immediate"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 26,
-      "thread_started_at": "2026-12-08T20:32:03+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bfe132d6736a08a749ce865257931f7a1b45f10a.mp3",
-      "spoken": "Update. Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a9410fb807c1dfadda1bfa380471d02ab042ffe7.mp3",
+      "spoken": "European Gas Prices Near Four-Month Low as U.S. L N G Floods In."
     },
     {
-      "title": "EIG’s MidOcean boosts Gorgon LNG stake",
-      "url": "https://lngprime.com/americas/eigs-midocean-boosts-gorgon-lng-stake/201996/",
-      "snippet": "MidOcean, the LNG unit of US-based energy investor EIG, has completed its previously announced acquisition of Jera's stake in the Chevron-led Gorgon LNG project in Australia.",
-      "published_at": "2026-12-22T09:17:20+00:00",
+      "title": "UKMTO reports LNG carrier incident off UAE",
+      "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-off-uae/202018/",
+      "snippet": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Tuesday offshore UAE's Khor Fakkan, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
+      "published_at": "2026-12-22T10:07:26+00:00",
       "type": "news",
       "source": "lng_prime",
       "source_name": "LNG Prime",
       "authority": 18,
       "tier": 2,
       "has_magnitude": false,
-      "score": 42,
+      "score": 43,
       "tags": [
         "lng"
       ],
       "alert": "normal",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
         "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 16,
+        "themes": 14.6,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 41.4,
-        "recency_multiplier": 0.82
+        "raw": 47.7,
+        "recency_multiplier": 0.74
       },
       "matched": {
         "lng": [
-          "lng"
+          "lng",
+          "carrier"
         ],
-        "geography": [
-          "australia"
-        ],
-        "urgency": [
-          "announced"
+        "unplanned": [
+          "incident"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/293d7bdf33cd190ea487f4e6b282831cb597069d.mp3",
-      "spoken": "EIG’s MidOcean boosts Gorgon L N G stake."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2b496c853a27b4e98ba140d0b38e809884202fa8.mp3",
+      "spoken": "Ukmto reports L N G carrier incident off UAE."
     },
     {
-      "title": "Russia Launches Production at Giant Arctic Gas Field",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
-      "snippet": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic Russian consumption amid still unresolved disagreements with Beijing over the Power of Siberia 2 pipeline. Russian gas gia",
-      "published_at": "2026-12-22T13:30:00+00:00",
+      "title": "Big Tech Emissions Soar on Growing AI Demand",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+      "snippet": "Emissions from energy use at the world’s biggest hyperscalers jumped by one-fifth in 2025 from 2024 as utilities serving their power needs boosted gas-fired power generation and delayed coal plant retirements, an analysis by the Financial Times of this year’s corporate disclosures has shown. Total u",
+      "published_at": "2026-12-22T15:30:00+00:00",
       "type": "news",
       "source": "oilprice",
       "source_name": "OilPrice.com",
@@ -1316,37 +1327,31 @@
       "has_magnitude": false,
       "score": 41,
       "tags": [
-        "infrastructure"
+        "oil_macro"
       ],
       "alert": "low",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
         "authority": 8.8,
-        "themes": 19.2,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
+        "themes": 4.5,
+        "geography": 0,
+        "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 33,
+        "raw": 33.2,
         "recency_multiplier": 1
       },
       "matched": {
-        "infrastructure": [
-          "pipeline",
-          "gas field"
+        "oil_macro": [
+          "demand"
         ],
-        "geography": [
-          "russia",
-          "russian",
-          "china"
+        "unplanned": [
+          "delayed"
         ]
       },
       "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-12-15T00:57:29+00:00"
+      "also_reported_by": []
     },
     {
       "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
@@ -1404,10 +1409,10 @@
       "spoken": "Battery Storage Is Repurposing a Third of UK Coal Power Plants."
     },
     {
-      "title": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
-      "snippet": "QatarEnergy will supply South Korea’s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar’s state energy giant said on Tuesday as it looks to boost future sales despite the Hormuz crisis. The LNG volumes to be delivered to KOGAS will be sourced from Qatar",
-      "published_at": "2026-12-22T12:30:00+00:00",
+      "title": "Russia Launches Production at Giant Arctic Gas Field",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
+      "snippet": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic Russian consumption amid still unresolved disagreements with Beijing over the Power of Siberia 2 pipeline. Russian gas gia",
+      "published_at": "2026-12-22T13:30:00+00:00",
       "type": "news",
       "source": "oilprice",
       "source_name": "OilPrice.com",
@@ -1416,80 +1421,37 @@
       "has_magnitude": false,
       "score": 40,
       "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 7.3,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 32,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 4,
-      "thread_started_at": "2026-12-11T10:43:53+00:00"
-    },
-    {
-      "title": "NextDecade’s Rio Grande LNG gets first gas",
-      "url": "https://lngprime.com/americas/nextdecades-rio-grande-lng-gets-first-gas/201974/",
-      "snippet": "US LNG developer NextDecade has introduced natural gas for the first time into its Rio Grande LNG terminal in Texas.",
-      "published_at": "2026-12-22T07:12:08+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 40,
-      "tags": [
-        "lng",
         "infrastructure"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 13.1,
-        "themes": 32.3,
-        "geography": 0,
+        "authority": 8.8,
+        "themes": 19.2,
+        "geo_band": "tertiary",
+        "geography": 5,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 45.5,
-        "recency_multiplier": 0.7
+        "raw": 33,
+        "recency_multiplier": 0.95
       },
       "matched": {
-        "lng": [
-          "lng",
-          "lng terminal"
-        ],
         "infrastructure": [
-          "terminal",
-          "first gas"
+          "pipeline",
+          "gas field"
+        ],
+        "geography": [
+          "russia",
+          "russian",
+          "china"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 7,
-      "thread_started_at": "2026-12-11T15:21:21+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/adfc3f6e8fc5a6e38a1dea4fbb2efc1a53d8285b.mp3",
-      "spoken": "Update. NextDecade’s Rio Grande L N G gets first gas."
+      "update_count": 4,
+      "thread_started_at": "2026-12-15T00:57:29+00:00"
     },
     {
       "title": "Four people killed in drone attack on Iraq highway",
@@ -1690,6 +1652,50 @@
       "spoken": "E D F takes EPR2 programme final investment decision."
     },
     {
+      "title": "Greece’s DESFA says 98 percent of Revithoussa LNG slots booked until 2041",
+      "url": "https://lngprime.com/europe/greeces-desfa-says-98-percent-of-revithoussa-lng-slots-booked-until-2041/201987/",
+      "snippet": "Greece’s DESFA said firms have reserved 98 percent of the offered regasification slots at its LNG import terminal on the island of Revithoussa for the period 2027-2041.",
+      "published_at": "2026-12-22T07:05:41+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 39,
+      "tags": [
+        "infrastructure",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 27.9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 53.1,
+        "recency_multiplier": 0.58
+      },
+      "matched": {
+        "infrastructure": [
+          "terminal",
+          "import terminal"
+        ],
+        "lng": [
+          "lng",
+          "regasification"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/917f6228aeefeebfbd47ed38e61f38aba007442c.mp3",
+      "spoken": "Greece’s Desfa says 98 percent of Revithoussa L N G slots booked until 2041."
+    },
+    {
       "title": "Eni Awards 10-Year Gas Supply Contract to Equinor for France",
       "url": "https://www.rigzone.com/news/eni_awards_10year_gas_supply_contract_to_equinor_for_france-21-dec-2026-185360-article/?rss=true",
       "snippet": "Equinor this year has racked up multi-year contracts to supply European markets, as the EU's full ban on Russian gas looms in 2027.",
@@ -1872,6 +1878,93 @@
       "also_reported_by": [],
       "update_count": 1,
       "thread_started_at": "2026-12-06T00:00:00+00:00"
+    },
+    {
+      "title": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
+      "snippet": "QatarEnergy will supply South Korea’s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar’s state energy giant said on Tuesday as it looks to boost future sales despite the Hormuz crisis. The LNG volumes to be delivered to KOGAS will be sourced from Qatar",
+      "published_at": "2026-12-22T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 37,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 7.3,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 32,
+        "recency_multiplier": 0.88
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 4,
+      "thread_started_at": "2026-12-11T10:43:53+00:00"
+    },
+    {
+      "title": "EIG’s MidOcean boosts Gorgon LNG stake",
+      "url": "https://lngprime.com/americas/eigs-midocean-boosts-gorgon-lng-stake/201996/",
+      "snippet": "MidOcean, the LNG unit of US-based energy investor EIG, has completed its previously announced acquisition of Jera's stake in the Chevron-led Gorgon LNG project in Australia.",
+      "published_at": "2026-12-22T09:17:20+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 37,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 7.3,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 41.4,
+        "recency_multiplier": 0.69
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "australia"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/293d7bdf33cd190ea487f4e6b282831cb597069d.mp3",
+      "spoken": "EIG’s MidOcean boosts Gorgon L N G stake."
     },
     {
       "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
@@ -2224,6 +2317,52 @@
       ]
     },
     {
+      "title": "NextDecade’s Rio Grande LNG gets first gas",
+      "url": "https://lngprime.com/americas/nextdecades-rio-grande-lng-gets-first-gas/201974/",
+      "snippet": "US LNG developer NextDecade has introduced natural gas for the first time into its Rio Grande LNG terminal in Texas.",
+      "published_at": "2026-12-22T07:12:08+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 35,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 32.3,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 45.5,
+        "recency_multiplier": 0.59
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng terminal"
+        ],
+        "infrastructure": [
+          "terminal",
+          "first gas"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 7,
+      "thread_started_at": "2026-12-11T15:21:21+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/adfc3f6e8fc5a6e38a1dea4fbb2efc1a53d8285b.mp3",
+      "spoken": "Update. NextDecade’s Rio Grande L N G gets first gas."
+    },
+    {
       "title": "North Korea’s growing nuclear and missile arsenal, visualised",
       "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
       "snippet": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
@@ -2436,46 +2575,6 @@
       "also_reported_by": [],
       "update_count": 1,
       "thread_started_at": "2026-12-07T07:52:20+00:00"
-    },
-    {
-      "title": "MSC Cruises orders four LNG-powered ships at Meyer Werft",
-      "url": "https://lngprime.com/europe/msc-cruises-orders-four-lng-powered-ships-at-meyer-werft/202027/",
-      "snippet": "MSC’s cruise division has ordered four LNG-powered vessels from Germany’s Meyer Werft, with options for two additional vessels.",
-      "published_at": "2026-12-22T09:50:51+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 34,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 30.4,
-        "recency_multiplier": 0.85
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "germany"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
     },
     {
       "title": "Uniper Secures 7-Year Energy Storage Toll with Flower",
@@ -3108,44 +3207,46 @@
       "also_reported_by": []
     },
     {
-      "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
-      "url": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
-      "snippet": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show declining fuel buffers.",
-      "published_at": "2026-12-22T13:50:45+00:00",
+      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+      "snippet": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+      "published_at": "2026-12-22T13:45:41+00:00",
       "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
       "tier": 2,
       "has_magnitude": false,
       "score": 31,
       "tags": [
-        "gas_storage"
+        "geopolitics",
+        "supply_disruption"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 10.9,
-        "themes": 6.7,
-        "geo_band": "tertiary",
-        "geography": 5,
+        "authority": 9.5,
+        "themes": 14,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 22.7,
-        "recency_multiplier": 1
+        "raw": 23.5,
+        "recency_multiplier": 0.97
       },
       "matched": {
-        "gas_storage": [
-          "stocks"
+        "geopolitics": [
+          "sanctions"
         ],
-        "geography": [
-          "nigeria"
+        "supply_disruption": [
+          "shutdown"
         ]
       },
       "duplicate_count": 0,
-      "also_reported_by": []
+      "also_reported_by": [],
+      "update_count": 27,
+      "thread_started_at": "2026-12-08T20:32:03+00:00"
     },
     {
       "title": "China decries US disruption of its Latin America ties after visas revoked",
@@ -3186,8 +3287,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 11,
-      "thread_started_at": "2026-12-11T17:30:00+00:00"
+      "update_count": 1,
+      "thread_started_at": "2026-12-22T10:24:45+00:00"
     },
     {
       "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
@@ -3524,6 +3625,86 @@
         ],
         "urgency": [
           "shut"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
+      "url": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
+      "snippet": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show declining fuel buffers.",
+      "published_at": "2026-12-22T13:50:45+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 6.7,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 22.7,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "gas_storage": [
+          "stocks"
+        ],
+        "geography": [
+          "nigeria"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "MSC Cruises orders four LNG-powered ships at Meyer Werft",
+      "url": "https://lngprime.com/europe/msc-cruises-orders-four-lng-powered-ships-at-meyer-werft/202027/",
+      "snippet": "MSC’s cruise division has ordered four LNG-powered vessels from Germany’s Meyer Werft, with options for two additional vessels.",
+      "published_at": "2026-12-22T09:50:51+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 7.3,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 30.4,
+        "recency_multiplier": 0.72
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "germany"
         ]
       },
       "duplicate_count": 0,
@@ -4251,47 +4432,6 @@
       "also_reported_by": [],
       "update_count": 1,
       "thread_started_at": "2026-12-18T19:57:35+00:00"
-    },
-    {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "published_at": "2026-12-18T15:51:58+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 11.4,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 31.7,
-        "recency_multiplier": 0.69
-      },
-      "matched": {
-        "regulation": [
-          "ban on"
-        ],
-        "geography": [
-          "germany",
-          "german"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
     },
     {
       "title": "Angola’s Oil Production Dips Below Government Target",
@@ -7061,6 +7201,104 @@
       "thread_started_at": "2026-12-08T06:00:01+00:00"
     },
     {
+      "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+      "snippet": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz on routes unauthorized by Iran, the Islamic Revolutionary Guards Corps (IRGC) Navy said on Tuesday. The latest incidents reported by Iran concern two oil tankers, which the IRGC says exploded in the eastern and wes",
+      "published_at": "2026-12-22T09:45:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 11,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 16.6,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 41.4,
+        "recency_multiplier": 0.72
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
+      },
+      "hidden": true,
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bfe132d6736a08a749ce865257931f7a1b45f10a.mp3",
+      "spoken": "Update. Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz."
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "published_at": "2026-12-18T15:51:58+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "regulation"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 11.4,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.7,
+        "recency_multiplier": 0.69
+      },
+      "matched": {
+        "regulation": [
+          "ban on"
+        ],
+        "geography": [
+          "germany",
+          "german"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+        "title": "Czech measures meet EU state aid rules, European Commission concludes",
+        "published_at": "2026-12-22T14:38:53+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "US Gasoline, Distillate Inventories See Huge Gains",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
       "snippet": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial crude oil inventories excluding the SPR have lost more than 48",
@@ -7869,9 +8107,9 @@
       "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -7935,9 +8173,9 @@
       "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -8203,9 +8441,9 @@
       "spoken": "Update. Iran war live. Rubio says no closer to ending conflict, Hormuz flows at 80 percent.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -8420,9 +8658,9 @@
       "spoken": "Update. Iran war live. IRGC says 2 tankers on fire in Hormuz after hitting mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -8632,9 +8870,9 @@
       "spoken": "Update. Iran’s Escalation Threatens to Send Oil Prices Even Higher.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -8744,9 +8982,9 @@
       "thread_started_at": "2026-12-08T08:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -8903,9 +9141,9 @@
       "spoken": "Update. The Red Sea Could Become the Next Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -9061,9 +9299,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/1ce89ae9fbcbb2342de91796f2a6a87b08099806.mp3",
@@ -9348,9 +9586,9 @@
       "spoken": "Update. Oil Prices Set for 5 percent Weekly Gain as Iran Escalates Tanker Attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -9395,9 +9633,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3b7adc77c943949f33ff23a5eaf95e5a347f8fd7.mp3",
@@ -9617,9 +9855,9 @@
       "thread_started_at": "2026-12-16T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -9670,9 +9908,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/97348cf90b9fe2614409ad789654ce38db803b9c.mp3",
@@ -9723,9 +9961,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -9774,9 +10012,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -10141,9 +10379,9 @@
       "thread_started_at": "2026-12-16T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -10406,9 +10644,9 @@
       "spoken": "Update. Iran war live. Oil prices extend gains on Hormuz tanker attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -10461,9 +10699,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fd2d37de4e0cdff1aff55e29454e9fcf22f26fe.mp3",
@@ -10883,9 +11121,9 @@
       "spoken": "Update. Why have sanctions failed to make Iran and Russia back down?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -10985,9 +11223,9 @@
       "spoken": "Update. Death toll from India’s mine blast rises to at least 18.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -11621,9 +11859,9 @@
       "spoken": "Update. China Builds Oil Stocks Again as Refining Rates Slide.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -11783,9 +12021,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -11842,9 +12080,9 @@
       ],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -12178,9 +12416,9 @@
       "thread_started_at": "2026-12-02T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -12226,9 +12464,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -12601,9 +12839,9 @@
       "spoken": "Update. Iran Claims Three More Oil Tankers Hit Mines Near Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -12753,9 +12991,9 @@
       "thread_started_at": "2026-12-14T06:48:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -12849,9 +13087,9 @@
       ],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e0bbcfea287e3aba77d3f46b1a3259116e7cc4fa.mp3",
@@ -12895,9 +13133,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -13048,9 +13286,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -13201,9 +13439,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -13458,9 +13696,9 @@
       "thread_started_at": "2026-12-04T15:59:23+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-        "title": "China decries US disruption of its Latin America ties after visas revoked",
-        "published_at": "2026-12-22T11:45:55+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+        "title": "Grieving families receive bodies of miners killed in India blast",
+        "published_at": "2026-12-22T14:58:17+00:00"
       },
       "hidden": true
     },
@@ -13512,9 +13750,9 @@
       "thread_started_at": "2026-11-30T00:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -14529,9 +14767,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -14616,9 +14854,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true
     },
@@ -14871,9 +15109,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3c720250fce4ef36c2407628e3cbd79793f234bd.mp3",
@@ -14976,9 +15214,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "published_at": "2026-12-22T09:45:00+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published_at": "2026-12-22T13:45:41+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a6750c3cb52b22ab3eff5f02620ff0515418c75.mp3",
