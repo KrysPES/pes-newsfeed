@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T12:53:03.358483+00:00",
+  "generated_at": "2026-12-22T12:58:00.993348+00:00",
   "item_count": 307,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 24
+    "high": 0,
+    "normal": 25
   },
   "superseded_count": 150,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1233
+        "ms": 1251
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 280207
+        "ms": 279727
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 6339
+        "ms": 2798
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 31
+        "ms": 168
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 86
+        "ms": 256
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 136
+        "ms": 158
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 50,
         "error": null,
-        "ms": 1543
+        "ms": 1392
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 55
+        "ms": 87
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 574
+        "ms": 1395
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 293
+        "ms": 242
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 365
+        "ms": 492
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 50
+        "ms": 40
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 71
+        "ms": 63
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
@@ -279,7 +279,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 50.9,
-        "recency_multiplier": 0.93
+        "recency_multiplier": 0.92
       },
       "matched": {
         "lng": [
@@ -404,48 +404,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7d5e4e687199d15ad02855505744a4a08f27984c.mp3",
       "spoken": "Brent Climbs Back Above $90 as Middle East Tensions Rise."
-    },
-    {
-      "title": "UKMTO reports LNG carrier incident off UAE",
-      "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-off-uae/202018/",
-      "snippet": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Tuesday offshore UAE's Khor Fakkan, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
-      "published_at": "2026-12-22T10:07:26+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 52,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 13.1,
-        "themes": 14.6,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 47.7,
-        "recency_multiplier": 0.94
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "carrier"
-        ],
-        "unplanned": [
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2b496c853a27b4e98ba140d0b38e809884202fa8.mp3",
-      "spoken": "Ukmto reports L N G carrier incident off UAE."
     },
     {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
@@ -590,6 +548,48 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a9410fb807c1dfadda1bfa380471d02ab042ffe7.mp3",
       "spoken": "European Gas Prices Near Four-Month Low as U.S. L N G Floods In."
+    },
+    {
+      "title": "UKMTO reports LNG carrier incident off UAE",
+      "url": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-off-uae/202018/",
+      "snippet": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Tuesday offshore UAE's Khor Fakkan, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
+      "published_at": "2026-12-22T10:07:26+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 51,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 13.1,
+        "themes": 14.6,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 47.7,
+        "recency_multiplier": 0.94
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "carrier"
+        ],
+        "unplanned": [
+          "incident"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2b496c853a27b4e98ba140d0b38e809884202fa8.mp3",
+      "spoken": "Ukmto reports L N G carrier incident off UAE."
     },
     {
       "title": "European Gas Prices Crash 5% On Record LNG Influx",
@@ -910,7 +910,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 53.1,
-        "recency_multiplier": 0.75
+        "recency_multiplier": 0.74
       },
       "matched": {
         "infrastructure": [
@@ -954,7 +954,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 41.4,
-        "recency_multiplier": 0.92
+        "recency_multiplier": 0.91
       },
       "matched": {
         "geopolitics": [
@@ -971,51 +971,6 @@
       "thread_started_at": "2026-12-08T20:32:03+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bfe132d6736a08a749ce865257931f7a1b45f10a.mp3",
       "spoken": "Update. Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz."
-    },
-    {
-      "title": "EIG’s MidOcean boosts Gorgon LNG stake",
-      "url": "https://lngprime.com/americas/eigs-midocean-boosts-gorgon-lng-stake/201996/",
-      "snippet": "MidOcean, the LNG unit of US-based energy investor EIG, has completed its previously announced acquisition of Jera's stake in the Chevron-led Gorgon LNG project in Australia.",
-      "published_at": "2026-12-22T09:17:20+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 41.4,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "australia"
-        ],
-        "urgency": [
-          "announced"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/293d7bdf33cd190ea487f4e6b282831cb597069d.mp3",
-      "spoken": "EIG’s MidOcean boosts Gorgon L N G stake."
     },
     {
       "title": "Probe into Beirut blast arrests former military officials",
@@ -1207,6 +1162,51 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/39a9c8133618514fc350613c15fb742635d68e66.mp3",
       "spoken": "European Gas Prices Hover Near Two-Month Lows as L N G Floods In."
+    },
+    {
+      "title": "EIG’s MidOcean boosts Gorgon LNG stake",
+      "url": "https://lngprime.com/americas/eigs-midocean-boosts-gorgon-lng-stake/201996/",
+      "snippet": "MidOcean, the LNG unit of US-based energy investor EIG, has completed its previously announced acquisition of Jera's stake in the Chevron-led Gorgon LNG project in Australia.",
+      "published_at": "2026-12-22T09:17:20+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 7.3,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 41.4,
+        "recency_multiplier": 0.88
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "australia"
+        ],
+        "urgency": [
+          "announced"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/293d7bdf33cd190ea487f4e6b282831cb597069d.mp3",
+      "spoken": "EIG’s MidOcean boosts Gorgon L N G stake."
     },
     {
       "title": "Taiwan’s LNG imports down in November",
