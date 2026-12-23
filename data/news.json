@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T09:23:17.023109+00:00",
-  "item_count": 311,
+  "generated_at": "2026-12-23T09:30:28.580657+00:00",
+  "item_count": 312,
   "alert_counts": {
     "critical": 0,
     "high": 1,
-    "normal": 19
+    "normal": 20
   },
   "superseded_count": 151,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1006
+        "ms": 1303
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 145046
+        "ms": 275626
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3810
+        "ms": 3628
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 164
+        "ms": 523
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 127
+        "ms": 154
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 184
+        "ms": 161
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
-        "count": 53,
+        "count": 54,
         "error": null,
-        "ms": 1172
+        "ms": 1151
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 31
+        "ms": 49
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 692
+        "ms": 768
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 343
+        "ms": 326
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 684
+        "ms": 600
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 36,
         "error": null,
-        "ms": 31
+        "ms": 46
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 93
+        "ms": 51
       }
     ]
   },
@@ -839,6 +839,48 @@
       "first_seen_at": "2026-12-23T07:35:00+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ea8bb986c57d02950dbd20a5e788bd1da250faaf.mp3",
       "spoken": "Woodside ships first Scarborough L N G cargo."
+    },
+    {
+      "title": "Plant uprates expected to add 1,049 MW to US grid",
+      "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+      "snippet": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
+      "published_at": "2026-12-23T10:30:39+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 45,
+      "tags": [
+        "nuclear",
+        "infrastructure"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 11.3,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 37.2,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear"
+        ],
+        "infrastructure": [
+          "grid"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d86f1858a13198b84a8c6e6917c4dba3a736f26c.mp3",
+      "spoken": "Plant uprates expected to add 1,049 megawatts to US grid."
     },
     {
       "title": "Probe into Beirut blast arrests former military officials",
@@ -1856,55 +1898,6 @@
       ]
     },
     {
-      "title": "Oil Surges as Tanker Attacks Intensify",
-      "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/?rss=true",
-      "snippet": "Oil rose more than 3% as tanker attacks intensified near the Strait of Hormuz.",
-      "published_at": "2026-12-22T20:45:50+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 35,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.9,
-        "themes": 21,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 60,
-        "recency_multiplier": 0.44
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "lng": [
-          "tanker"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-22T16:39:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2ec255dd482180ea5c15b1108c1775e79a9d3b65.mp3",
-      "spoken": "Update. Oil Surges as Tanker Attacks Intensify."
-    },
-    {
       "title": "North Korea’s growing nuclear and missile arsenal, visualised",
       "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
       "snippet": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
@@ -2078,6 +2071,55 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/a2a8edc5554c7a464dad03916573c81589cf5964.mp3",
       "spoken": "Europe’s Gas Prices Slide as L N G Imports Near Record Highs."
+    },
+    {
+      "title": "Oil Surges as Tanker Attacks Intensify",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/?rss=true",
+      "snippet": "Oil rose more than 3% as tanker attacks intensified near the Strait of Hormuz.",
+      "published_at": "2026-12-22T20:45:50+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 34,
+      "tags": [
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 21,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 60,
+        "recency_multiplier": 0.44
+      },
+      "matched": {
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "lng": [
+          "tanker"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-22T16:39:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2ec255dd482180ea5c15b1108c1775e79a9d3b65.mp3",
+      "spoken": "Update. Oil Surges as Tanker Attacks Intensify."
     },
     {
       "title": "Uniper Secures 7-Year Energy Storage Toll with Flower",
@@ -7133,7 +7175,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 75.4,
-        "recency_multiplier": 0.36
+        "recency_multiplier": 0.35
       },
       "matched": {
         "geopolitics": [
