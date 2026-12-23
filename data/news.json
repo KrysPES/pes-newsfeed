@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T09:59:12.948242+00:00",
-  "item_count": 310,
+  "generated_at": "2026-12-23T10:05:29.728626+00:00",
+  "item_count": 312,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
+    "high": 2,
     "normal": 20
   },
-  "superseded_count": 150,
+  "superseded_count": 151,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,95 +17,153 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1053
+        "ms": 1061
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 201146
+        "ms": 247632
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3187
+        "ms": 34185
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 132
+        "ms": 293
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 92
+        "ms": 128
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 155
+        "ms": 184
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 54,
         "error": null,
-        "ms": 1152
+        "ms": 1157
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 31
+        "ms": 56
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 785
+        "ms": 727
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 319
+        "ms": 337
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 472
+        "ms": 506
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 36,
+        "count": 37,
         "error": null,
-        "ms": 186
+        "ms": 36
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 48
+        "ms": 62
       }
     ]
   },
   "items": [
+    {
+      "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+      "snippet": "An oil tanker caught fire early on Wednesday after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, the Iranian Navy said in the third such incident it has reported over the past 24 hours. The tanker caught fire after hitting a naval mine in the restricted w",
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 70,
+      "tags": [
+        "supply_disruption",
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 29.3,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 74.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire",
+          "restricted"
+        ],
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "lng": [
+          "tanker"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "fire",
+          "incident"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 29,
+      "thread_started_at": "2026-12-09T15:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f2a2541752bed123831906f8efa7b2b86c1107dd.mp3",
+      "spoken": "Update. Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz."
+    },
     {
       "title": "Unplanned, Unavailability of electricity facilities: Production, NL, EEMS 5",
       "url": "https://umm.nordpoolgroup.com/#/messages/8e5c92a2-447f-4904-8971-4bd432344032/1",
@@ -362,6 +420,45 @@
       "spoken": "Update. UK’s South Hook terminal gets first Golden Pass L N G cargo."
     },
     {
+      "title": "GECF: LNG imports down in November",
+      "url": "https://lngprime.com/asia/gecf-lng-imports-down-in-november/202072/",
+      "snippet": "Global LNG imports fell 5.5 percent year-on-year to 35.82 Mt in November, marking an acceleration in the pace of decline compared with October, the Gas Exporting Countries Forum (GECF) said in its latest report.",
+      "published_at": "2026-12-23T10:00:31+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 52,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 20.8,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 45.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9c6fec4e6089b52c03a691340dcdf86a7b7afec0.mp3",
+      "spoken": "GECF. L N G imports down in November."
+    },
+    {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
       "snippet": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
@@ -555,58 +652,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/25cbf35a8fc53c62fff636bae340ed2664abe325.mp3",
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
-    },
-    {
-      "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-      "snippet": "The IRGC Navy said passage through the strait failed despite the tankers being escorted by US combat aircraft.",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 49,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 14,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 71.5,
-        "recency_multiplier": 0.58
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "hormuz"
-        ],
-        "unplanned": [
-          "failed",
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 27,
-      "thread_started_at": "2026-12-09T15:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/0a0abff074cea4d6c6930dafd24a3ec28786e1fa.mp3",
-      "spoken": "Update. Iran war live. IRGC says 2 tankers on fire after hitting mines in Hormuz."
     },
     {
       "title": "AET secures charters for LNG-powered VLCCs",
@@ -3130,7 +3175,7 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 2,
+      "update_count": 1,
       "thread_started_at": "2026-12-18T05:50:00+00:00"
     },
     {
@@ -7102,6 +7147,65 @@
       "thread_started_at": "2026-12-04T16:30:00+00:00"
     },
     {
+      "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "snippet": "The IRGC Navy said passage through the strait failed despite the tankers being escorted by US combat aircraft.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 15,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 14,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 71.5,
+        "recency_multiplier": 0.58
+      },
+      "matched": {
+        "geopolitics": [
+          "war"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "geography": [
+          "hormuz"
+        ],
+        "unplanned": [
+          "failed",
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 27,
+      "thread_started_at": "2026-12-09T15:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/0a0abff074cea4d6c6930dafd24a3ec28786e1fa.mp3",
+      "spoken": "Update. Iran war live. IRGC says 2 tankers on fire after hitting mines in Hormuz.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
       "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
       "snippet": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. Asked by Lara Trump whether the US was \"any",
@@ -7151,9 +7255,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7ca4b50ae35610b70822229f2e3a6fab65dc6871.mp3",
@@ -7306,9 +7410,9 @@
       "thread_started_at": "2026-12-08T20:32:03+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -7403,9 +7507,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bfe132d6736a08a749ce865257931f7a1b45f10a.mp3",
@@ -8216,9 +8320,9 @@
       "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -8282,9 +8386,9 @@
       "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -8333,9 +8437,9 @@
       "spoken": "Update. Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -8550,9 +8654,9 @@
       "spoken": "Update. Iran war live. Rubio says no closer to ending conflict, Hormuz flows at 80 percent.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -8767,9 +8871,9 @@
       "spoken": "Update. Iran war live. IRGC says 2 tankers on fire in Hormuz after hitting mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -8979,9 +9083,9 @@
       "spoken": "Update. Iran’s Escalation Threatens to Send Oil Prices Even Higher.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
-        "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
-        "published_at": "2026-12-23T05:38:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -9298,9 +9402,9 @@
       "spoken": "Update. The Red Sea Could Become the Next Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -9790,9 +9894,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3b7adc77c943949f33ff23a5eaf95e5a347f8fd7.mp3",
@@ -10065,9 +10169,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/97348cf90b9fe2614409ad789654ce38db803b9c.mp3",
@@ -10118,9 +10222,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -10169,9 +10273,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -10801,9 +10905,9 @@
       "spoken": "Update. Iran war live. Oil prices extend gains on Hormuz tanker attacks.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -10856,9 +10960,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fd2d37de4e0cdff1aff55e29454e9fcf22f26fe.mp3",
@@ -11278,9 +11382,9 @@
       "spoken": "Update. Why have sanctions failed to make Iran and Russia back down?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -11649,9 +11753,9 @@
       "spoken": "Update. Who’s in control of the Strait of Hormuz?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -12178,9 +12282,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -12237,9 +12341,9 @@
       ],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -12573,9 +12677,9 @@
       "thread_started_at": "2026-12-02T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -12621,9 +12725,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -12996,9 +13100,9 @@
       "spoken": "Update. Iran Claims Three More Oil Tankers Hit Mines Near Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -13290,9 +13394,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -13596,9 +13700,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -13907,9 +14011,9 @@
       "thread_started_at": "2026-11-30T00:00:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -14924,9 +15028,9 @@
       "spoken": "Update. The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
@@ -15011,9 +15115,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-        "published_at": "2026-12-23T00:00:00+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+        "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+        "published_at": "2026-12-23T10:00:00+00:00"
       },
       "hidden": true
     },
