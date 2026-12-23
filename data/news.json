@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:40:14.211710+00:00",
+  "generated_at": "2026-12-23T12:46:15.846762+00:00",
   "item_count": 313,
   "alert_counts": {
     "critical": 0,
@@ -8,7 +8,7 @@
   },
   "superseded_count": 154,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1112
+        "ms": 1376
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 218393
+        "ms": 260692
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3582
+        "ms": 2930
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 169
+        "ms": 181
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 79
+        "ms": 541
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 324
+        "ms": 147
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 53,
         "error": null,
-        "ms": 1278
+        "ms": 1146
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 55
+        "ms": 40
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 754
+        "ms": 419
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 338
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20302
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 483
+        "ms": 582
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 26,
         "error": null,
-        "ms": 30
+        "ms": 32
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 76
+        "ms": 85
       }
     ]
   },
@@ -213,7 +213,7 @@
       "authority": 18,
       "tier": 2,
       "has_magnitude": false,
-      "score": 56,
+      "score": 55,
       "tags": [
         "geopolitics",
         "lng"
@@ -503,45 +503,6 @@
       "spoken": "Energy price cap. updating the single-rate demand profile."
     },
     {
-      "title": "GECF: LNG imports down in November",
-      "url": "https://lngprime.com/asia/gecf-lng-imports-down-in-november/202072/",
-      "snippet": "Global LNG imports fell 5.5 percent year-on-year to 35.82 Mt in November, marking an acceleration in the pace of decline compared with October, the Gas Exporting Countries Forum (GECF) said in its latest report.",
-      "published_at": "2026-12-23T10:00:31+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 51,
-      "tags": [
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 20.8,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 45.9,
-        "recency_multiplier": 0.95
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "lng imports"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9c6fec4e6089b52c03a691340dcdf86a7b7afec0.mp3",
-      "spoken": "GECF. L N G imports down in November."
-    },
-    {
       "title": "European Gas Prices Crash 5% On Record LNG Influx",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
       "snippet": "Europe’s benchmark natural gas plummeted by 5% early on Monday as record LNG cargo arrivals are easing immediate concerns about low inventories in storage sites. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, crumbled by 5.2% to $72.50 (67.9",
@@ -643,6 +604,45 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/25cbf35a8fc53c62fff636bae340ed2664abe325.mp3",
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
+    },
+    {
+      "title": "GECF: LNG imports down in November",
+      "url": "https://lngprime.com/asia/gecf-lng-imports-down-in-november/202072/",
+      "snippet": "Global LNG imports fell 5.5 percent year-on-year to 35.82 Mt in November, marking an acceleration in the pace of decline compared with October, the Gas Exporting Countries Forum (GECF) said in its latest report.",
+      "published_at": "2026-12-23T10:00:31+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 50,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 20.8,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 45.9,
+        "recency_multiplier": 0.94
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9c6fec4e6089b52c03a691340dcdf86a7b7afec0.mp3",
+      "spoken": "GECF. L N G imports down in November."
     },
     {
       "title": "AET secures charters for LNG-powered VLCCs",
@@ -881,48 +881,6 @@
       "spoken": "BW L N G’s FSU on way to Jordan."
     },
     {
-      "title": "Plant uprates expected to add 1,049 MW to US grid",
-      "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
-      "snippet": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
-      "published_at": "2026-12-23T10:30:39+00:00",
-      "type": "news",
-      "source": "world_nuclear_news",
-      "source_name": "World Nuclear News",
-      "authority": 19,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 45,
-      "tags": [
-        "nuclear",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 13.9,
-        "themes": 11.3,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 37.2,
-        "recency_multiplier": 0.99
-      },
-      "matched": {
-        "nuclear": [
-          "nuclear"
-        ],
-        "infrastructure": [
-          "grid"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d86f1858a13198b84a8c6e6917c4dba3a736f26c.mp3",
-      "spoken": "Plant uprates expected to add 1,049 megawatts to US grid."
-    },
-    {
       "title": "Probe into Beirut blast arrests former military officials",
       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
       "snippet": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
@@ -1114,6 +1072,48 @@
       "spoken": "European Gas Prices Hover Near Two-Month Lows as L N G Floods In."
     },
     {
+      "title": "Plant uprates expected to add 1,049 MW to US grid",
+      "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+      "snippet": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
+      "published_at": "2026-12-23T10:30:39+00:00",
+      "type": "news",
+      "source": "world_nuclear_news",
+      "source_name": "World Nuclear News",
+      "authority": 19,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 44,
+      "tags": [
+        "nuclear",
+        "infrastructure"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.9,
+        "themes": 11.3,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 37.2,
+        "recency_multiplier": 0.98
+      },
+      "matched": {
+        "nuclear": [
+          "nuclear"
+        ],
+        "infrastructure": [
+          "grid"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d86f1858a13198b84a8c6e6917c4dba3a736f26c.mp3",
+      "spoken": "Plant uprates expected to add 1,049 megawatts to US grid."
+    },
+    {
       "title": "Taiwan’s LNG imports down in November",
       "url": "https://lngprime.com/asia/taiwans-lng-imports-down-in-november/201333/",
       "snippet": "Taiwan’s monthly liquefied natural gas (LNG) imports fell year-on-year in November, with Australia being the top supplier, according to customs data.",
@@ -1257,49 +1257,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2ae67937db65b611d00e739eb7647f7c392fd643.mp3",
       "spoken": "Battery Storage Is Repurposing a Third of UK Coal Power Plants."
-    },
-    {
-      "title": "Woodside ships first Scarborough LNG cargo",
-      "url": "https://lngprime.com/australia-and-oceania/woodside-ships-first-scarborough-lng-cargo/202052/",
-      "snippet": "Australian LNG player Woodside has loaded and shipped the first liquefied natural gas (LNG) cargo from the Scarborough energy project.",
-      "published_at": "2026-12-23T07:46:00+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 40,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 26,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 39.1,
-        "recency_multiplier": 0.8
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "cargo",
-          "lng cargo"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [
-        "OilPrice.com"
-      ],
-      "first_seen_at": "2026-12-23T07:35:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ea8bb986c57d02950dbd20a5e788bd1da250faaf.mp3",
-      "spoken": "Woodside ships first Scarborough L N G cargo."
     },
     {
       "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
@@ -1450,6 +1407,49 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9475acb526a19771db3164596dcf26b039df3230.mp3",
       "spoken": "E D F takes EPR2 programme final investment decision."
+    },
+    {
+      "title": "Woodside ships first Scarborough LNG cargo",
+      "url": "https://lngprime.com/australia-and-oceania/woodside-ships-first-scarborough-lng-cargo/202052/",
+      "snippet": "Australian LNG player Woodside has loaded and shipped the first liquefied natural gas (LNG) cargo from the Scarborough energy project.",
+      "published_at": "2026-12-23T07:46:00+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 26,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 39.1,
+        "recency_multiplier": 0.79
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "lng cargo"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "OilPrice.com"
+      ],
+      "first_seen_at": "2026-12-23T07:35:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ea8bb986c57d02950dbd20a5e788bd1da250faaf.mp3",
+      "spoken": "Woodside ships first Scarborough L N G cargo."
     },
     {
       "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
@@ -7081,7 +7081,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 74.1,
-        "recency_multiplier": 0.95
+        "recency_multiplier": 0.94
       },
       "matched": {
         "supply_disruption": [
@@ -7126,7 +7126,7 @@
       "authority": 18,
       "tier": 2,
       "has_magnitude": false,
-      "score": 10,
+      "score": 9,
       "tags": [
         "lng"
       ],
@@ -7142,7 +7142,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 30.4,
-        "recency_multiplier": 0.78
+        "recency_multiplier": 0.77
       },
       "matched": {
         "lng": [
