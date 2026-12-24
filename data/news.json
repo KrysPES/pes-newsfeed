@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:41:59.177245+00:00",
+  "generated_at": "2026-12-24T23:46:54.809368+00:00",
   "item_count": 310,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 13
+    "high": 1,
+    "normal": 12
   },
   "superseded_count": 150,
   "sources": {
@@ -17,111 +17,111 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 717
+        "ms": 1059
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 299841
+        "ms": 279245
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 6183
+        "ms": 10082
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 354
+        "ms": 46
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 231
+        "ms": 285
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 187
+        "ms": 111
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 46,
         "error": null,
-        "ms": 821
+        "ms": 925
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 106
+        "ms": 60
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 312
+        "ms": 514
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 107
+        "ms": 94
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 262
+        "ms": 252
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 131
+        "ms": 101
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 136
+        "ms": 130
       }
     ]
   },
   "items": [
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, NL, FLEVO 4",
-      "url": "https://umm.nordpoolgroup.com/#/messages/db8b7448-cac1-4135-be74-91ad988ae587/1",
-      "snippet": "Published: 24.12.2026 21:35:24 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or Test",
-      "published_at": "2026-12-24T20:35:24+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Dublin Bay - GU_400500 (DB1)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/90a1c854-421a-4144-ae01-d546e48dce1d/1",
+      "snippet": "Published: 25.12.2026 00:37:08 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Reduce availability Remarks: Reduce availability Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capac",
+      "published_at": "2026-12-24T23:37:08+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 63,
+      "score": 66,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 0.92
+        "recency_multiplier": 1
       },
       "matched": {
         "supply_disruption": [
@@ -146,10 +146,11 @@
           "unplanned"
         ]
       },
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b25e1aa7d9ae8720e7f4b1448fddaf4fe7a0621b.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, Flevo 4."
+      "first_seen_at": "2026-12-24T20:35:24+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d9dab2e43882157572e1f57b75a0f3b1b07b34d1.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Dublin Bay, GU_400500, DB1."
     },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
@@ -1148,51 +1149,6 @@
       "spoken": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey."
     },
     {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "published_at": "2026-12-24T19:16:27+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 37,
-      "tags": [
-        "supply_disruption",
-        "geopolitics",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 23.7,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 34,
-        "recency_multiplier": 0.83
-      },
-      "matched": {
-        "supply_disruption": [
-          "outage",
-          "disrupted"
-        ],
-        "geopolitics": [
-          "attack"
-        ],
-        "oil_macro": [
-          "demand"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
       "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
       "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
       "snippet": "Oil prices slide as fears of a 2027 supply glut overshadow Gulf tensions and production cuts. Iraq Wins the Volume Battle and Loses the Price War - Iraq, the world’s sixth-largest producer, has been at the forefront of the past months’ Hormuz transit drive, relying on a network of global trading fir",
@@ -1285,6 +1241,51 @@
         ],
         "geography": [
           "europe"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 36,
+      "tags": [
+        "supply_disruption",
+        "geopolitics",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 23.7,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 34,
+        "recency_multiplier": 0.82
+      },
+      "matched": {
+        "supply_disruption": [
+          "outage",
+          "disrupted"
+        ],
+        "geopolitics": [
+          "attack"
+        ],
+        "oil_macro": [
+          "demand"
         ]
       },
       "duplicate_count": 0,
@@ -1808,7 +1809,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 39.2,
-        "recency_multiplier": 0.66
+        "recency_multiplier": 0.65
       },
       "matched": {
         "lng": [
@@ -1968,52 +1969,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/847e6d0b75ece140934b55dbef4dc937c50d8eeb.mp3",
       "spoken": "U.S. Gas Pipeline Boom Fuels Billions in New Investment."
-    },
-    {
-      "title": "US Expects $45B LNG Sales to Europe Long Term",
-      "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/?rss=true",
-      "snippet": "The U.S. expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
-      "published_at": "2026-12-24T16:24:44+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 33,
-      "tags": [
-        "regulation",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.9,
-        "themes": 15.8,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 36.8,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "regulation": [
-          "ban on"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "europe"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c01509300ab2f4af75a8becbc61caa1026bf191c.mp3",
-      "spoken": "US Expects $45B L N G Sales to Europe Long Term."
     },
     {
       "title": "Huge fire rips through hundreds of homes in Cape Town",
@@ -2182,6 +2137,52 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "US Expects $45B LNG Sales to Europe Long Term",
+      "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/?rss=true",
+      "snippet": "The U.S. expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+      "published_at": "2026-12-24T16:24:44+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "regulation",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 15.8,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 36.8,
+        "recency_multiplier": 0.66
+      },
+      "matched": {
+        "regulation": [
+          "ban on"
+        ],
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "europe"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c01509300ab2f4af75a8becbc61caa1026bf191c.mp3",
+      "spoken": "US Expects $45B L N G Sales to Europe Long Term."
     },
     {
       "title": "China’s Cosco Shipping to order nine LNG-powered car carriers",
