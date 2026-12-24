@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:27:10.695945+00:00",
+  "generated_at": "2026-12-24T10:33:00.621997+00:00",
   "item_count": 305,
   "alert_counts": {
     "critical": 0,
@@ -8,7 +8,7 @@
   },
   "superseded_count": 148,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,77 +17,77 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 898
+        "ms": 599
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 267288
+        "ms": 265834
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 10810
+        "ms": 42279
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 96
+        "ms": 95
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 40
+        "ms": 37
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 90
+        "ms": 66
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 52,
         "error": null,
-        "ms": 819
+        "ms": 814
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 44
+        "ms": 28
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 321
+        "ms": 536
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 21
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20016
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 340
+        "ms": 152
       },
       {
         "id": "bbc_world",
@@ -101,7 +101,7 @@
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 38
+        "ms": 34
       }
     ]
   },
@@ -856,7 +856,7 @@
         "magnitude": 12,
         "speculative": 0,
         "raw": 37.4,
-        "recency_multiplier": 0.97
+        "recency_multiplier": 0.96
       },
       "matched": {
         "lng": [
@@ -866,10 +866,8 @@
           "australia"
         ]
       },
-      "duplicate_count": 1,
-      "also_reported_by": [
-        "Rigzone"
-      ],
+      "duplicate_count": 0,
+      "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7f3eb84cc402289787acdf0167cd81341e607848.mp3",
       "spoken": "Woodside to sell Browse L N G stake to XRG."
     },
@@ -2466,56 +2464,6 @@
       "also_reported_by": []
     },
     {
-      "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-      "snippet": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a y",
-      "published_at": "2026-12-23T21:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 31,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 30,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 54.7,
-        "recency_multiplier": 0.41
-      },
-      "matched": {
-        "geopolitics": [
-          "conflict",
-          "strait of hormuz"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 12,
-      "thread_started_at": "2026-12-11T15:00:51+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/871e9abedbfd70838571f216ab832542d4a14c22.mp3",
-      "spoken": "Update. L N G Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027."
-    },
-    {
       "title": "Mideast LNG Export Recovery Hinges on Aging Fleet",
       "url": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/?rss=true",
       "snippet": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region.",
@@ -2884,6 +2832,56 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "snippet": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a y",
+      "published_at": "2026-12-23T21:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "geopolitics",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 30,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 54.7,
+        "recency_multiplier": 0.41
+      },
+      "matched": {
+        "geopolitics": [
+          "conflict",
+          "strait of hormuz"
+        ],
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 12,
+      "thread_started_at": "2026-12-11T15:00:51+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/871e9abedbfd70838571f216ab832542d4a14c22.mp3",
+      "spoken": "Update. L N G Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027."
     },
     {
       "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
