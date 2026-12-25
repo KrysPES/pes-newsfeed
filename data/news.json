@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:32:51.283198+00:00",
+  "generated_at": "2026-12-25T20:38:11.338701+00:00",
   "item_count": 294,
   "alert_counts": {
     "critical": 0,
@@ -8,7 +8,7 @@
   },
   "superseded_count": 142,
   "sources": {
-    "healthy": 12,
+    "healthy": 11,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1545
+        "ms": 1014
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 226831
+        "ms": 249495
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 2,
         "error": null,
-        "ms": 21386
+        "ms": 16188
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 561
+        "ms": 222
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 317
+        "ms": 1042
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 150
+        "ms": 182
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 41,
         "error": null,
-        "ms": 988
+        "ms": 980
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 125
+        "ms": 120
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 439
+        "ms": 755
       },
       {
         "id": "rigzone",
-        "ok": true,
-        "count": 20,
-        "error": null,
-        "ms": 17726
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
+        "ms": 20221
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 623
+        "ms": 587
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 24,
         "error": null,
-        "ms": 89
+        "ms": 170
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 102
+        "ms": 117
       }
     ]
   },
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 0.84
+        "recency_multiplier": 0.83
       },
       "matched": {
         "supply_disruption": [
@@ -591,49 +591,6 @@
       "spoken": "Trinidad Is Feeding Its L N G Plant and Starving Its Chemical Industry."
     },
     {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "snippet": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "published_at": "2026-12-25T17:30:13+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 44,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 38.6,
-        "recency_multiplier": 0.92
-      },
-      "matched": {
-        "supply_disruption": [
-          "disrupted"
-        ],
-        "unplanned": [
-          "delayed"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 6,
-      "thread_started_at": "2026-12-15T11:15:07+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/95a6ef938012bc2b21d08074521fb868901cc802.mp3",
-      "spoken": "Update. US storms leave over 200,000 without power and travel disrupted on Christmas Day."
-    },
-    {
       "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
       "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
       "snippet": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
@@ -675,6 +632,49 @@
       "thread_started_at": "2026-12-12T06:51:55+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21948a84fcfb49f4a9adcfd1002fb1462789f954.mp3",
       "spoken": "Update. Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq."
+    },
+    {
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "snippet": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "published_at": "2026-12-25T17:30:13+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 43,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.2,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 38.6,
+        "recency_multiplier": 0.92
+      },
+      "matched": {
+        "supply_disruption": [
+          "disrupted"
+        ],
+        "unplanned": [
+          "delayed"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 6,
+      "thread_started_at": "2026-12-15T11:15:07+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/95a6ef938012bc2b21d08074521fb868901cc802.mp3",
+      "spoken": "Update. US storms leave over 200,000 without power and travel disrupted on Christmas Day."
     },
     {
       "title": "India’s coal mine disaster: Families clash with government over delays",
@@ -1468,7 +1468,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 27.4,
-        "recency_multiplier": 0.95
+        "recency_multiplier": 0.94
       },
       "matched": {
         "geopolitics": [
