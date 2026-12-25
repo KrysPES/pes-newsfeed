@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T11:14:24.220553+00:00",
-  "item_count": 303,
+  "generated_at": "2026-12-25T11:19:32.848901+00:00",
+  "item_count": 304,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 11
+    "high": 0,
+    "normal": 13
   },
   "superseded_count": 146,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 869
+        "ms": 1251
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 247557
+        "ms": 255109
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3153
+        "ms": 4092
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 291
+        "ms": 190
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 652
+        "ms": 390
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 148
+        "ms": 134
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 46,
         "error": null,
-        "ms": 1245
+        "ms": 1173
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 92
+        "ms": 322
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 335
+        "ms": 435
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 350
+        "ms": 378
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 459
+        "ms": 477
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 26,
         "error": null,
-        "ms": 86
+        "ms": 155
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 126
+        "ms": 212
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
@@ -493,6 +493,46 @@
       "thread_started_at": "2026-12-10T07:04:12+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b3086f0fbfdbc449eac6bfa6ade426b83262174c.mp3",
       "spoken": "Update. PGN seeks Lampung FSRU tugs."
+    },
+    {
+      "title": "Pakistan seeks spot LNG cargo for next week",
+      "url": "https://lngprime.com/asia/pakistan-seeks-spot-lng-cargo-for-next-week/202221/",
+      "snippet": "State-owned Pakistan LNG has released a new tender inviting firms to bid for one spot liquefied natural gas (LNG) shipment for delivery next week. According to a document released on Thursday, Pakistan LNG is seeking one 140,000-cbm cargo on a delivered ex-ship (DES) basis. The delivery window is De",
+      "published_at": "2026-12-25T11:18:25+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 47,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 26,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 39.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargo",
+          "lng cargo"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/64de3e92e016089660c32316488c3d26a132d33a.mp3",
+      "spoken": "Pakistan seeks spot L N G cargo for next week."
     },
     {
       "title": "Probe into Beirut blast arrests former military officials",
@@ -2141,6 +2181,46 @@
       "also_reported_by": []
     },
     {
+      "title": "Atlantic LNG rates flat, Pacific rates down this week",
+      "url": "https://lngprime.com/americas/atlantic-lng-rates-flat-pacific-rates-down-this-week/202183/",
+      "snippet": "Atlantic spot liquefied natural gas (LNG) shipping rates remained unchanged this week, while Pacific rates dropped compared to the previous week, according to Spark Commodities.",
+      "published_at": "2026-12-25T11:19:59+00:00",
+      "type": "news",
+      "source": "lng_prime",
+      "source_name": "LNG Prime",
+      "authority": 18,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 31,
+      "tags": [
+        "lng",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 13.1,
+        "themes": 10,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 23.1,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "oil_macro": [
+          "rates"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
       "title": "Mideast LNG Export Recovery Hinges on Aging Fleet",
       "url": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/?rss=true",
       "snippet": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region.",
@@ -2465,46 +2545,6 @@
         ],
         "urgency": [
           "shut"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
-      "title": "Atlantic LNG rates flat, Pacific rates down this week",
-      "url": "https://lngprime.com/americas/atlantic-lng-rates-flat-pacific-rates-down-this-week/202183/",
-      "snippet": "Atlantic spot liquefied natural gas (LNG) shipping rates remained unchanged this week, while Pacific rates dropped compared to the previous week, according to Spark Commodities.",
-      "published_at": "2026-12-25T08:49:59+00:00",
-      "type": "news",
-      "source": "lng_prime",
-      "source_name": "LNG Prime",
-      "authority": 18,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 13.1,
-        "themes": 10,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 23.1,
-        "recency_multiplier": 0.97
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "oil_macro": [
-          "rates"
         ]
       },
       "duplicate_count": 0,
