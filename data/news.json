@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T16:20:55.982230+00:00",
+  "generated_at": "2026-12-25T16:25:52.850661+00:00",
   "item_count": 299,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 13
+    "high": 1,
+    "normal": 12
   },
   "superseded_count": 143,
   "sources": {
@@ -17,95 +17,141 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1019
+        "ms": 1397
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 284559
+        "ms": 281591
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3517
+        "ms": 3733
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 572
+        "ms": 254
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 237
+        "ms": 160
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 194
+        "ms": 151
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 42,
         "error": null,
-        "ms": 1069
+        "ms": 984
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 328
+        "ms": 81
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 755
+        "ms": 709
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 274
+        "ms": 270
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 602
+        "ms": 427
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 112
+        "ms": 108
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 132
+        "ms": 117
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, NL, FLEVO 4",
+      "url": "https://umm.nordpoolgroup.com/#/messages/f2e20c2b-4416-49c5-a556-15e288f946b6/1",
+      "snippet": "Published: 25.12.2026 17:16:25 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or Test",
+      "published_at": "2026-12-25T16:16:25+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 4,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-25T02:17:19+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/004e352affee160cabf529ef929abf72f6d29281.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, Flevo 4."
+    },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
       "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
@@ -250,52 +296,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/12eea4284da79bd193f34115f7dfd89e69d856a9.mp3",
       "spoken": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
-      "url": "https://umm.nordpoolgroup.com/#/messages/6a112a4a-3df5-4f33-b702-934a93cf3737/2",
-      "snippet": "Published: 25.12.2026 10:14:30 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Un",
-      "published_at": "2026-12-25T09:14:30+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 51,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 3,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-25T02:17:19+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/304f0e4ce40a451213ca64ae7b4f446f93ae20eb.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
     },
     {
       "title": "European Gas Prices Crash 5% On Record LNG Influx",
@@ -2091,46 +2091,6 @@
       "also_reported_by": []
     },
     {
-      "title": "VEN Grants Shell Exploration License for Offshore Field",
-      "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
-      "snippet": "Venezuela granted Shell exploration rights to a large offshore natural gas field.",
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 31,
-      "tags": [
-        "infrastructure",
-        "regulation"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.9,
-        "themes": 16.2,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 27.1,
-        "recency_multiplier": 0.83
-      },
-      "matched": {
-        "infrastructure": [
-          "gas field"
-        ],
-        "regulation": [
-          "license"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": []
-    },
-    {
       "title": "LNG Prime announces collective breaks",
       "url": "https://lngprime.com/corporate/lng-prime-announces-collective-breaks/201611/",
       "snippet": "US-based LNG Prime, the world’s premier LNG news and marketing platform, will be taking a collective two-week break during the upcoming holiday period, covering the final week of December 2026 and the first full week of January 2027. During this period, we will temporarily suspend all editorial and ",
@@ -2495,6 +2455,46 @@
         ],
         "urgency": [
           "shut"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "VEN Grants Shell Exploration License for Offshore Field",
+      "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
+      "snippet": "Venezuela granted Shell exploration rights to a large offshore natural gas field.",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 30,
+      "tags": [
+        "infrastructure",
+        "regulation"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 16.2,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 27.1,
+        "recency_multiplier": 0.83
+      },
+      "matched": {
+        "infrastructure": [
+          "gas field"
+        ],
+        "regulation": [
+          "license"
         ]
       },
       "duplicate_count": 0,
@@ -6931,7 +6931,7 @@
       "authority": 14,
       "tier": 2,
       "has_magnitude": false,
-      "score": 1,
+      "score": 0,
       "tags": [
         "supply_disruption",
         "weather"
