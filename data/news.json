@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T02:30:49.848082+00:00",
+  "generated_at": "2026-12-26T02:36:00.598945+00:00",
   "item_count": 295,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 11
+    "high": 0,
+    "normal": 12
   },
   "superseded_count": 143,
   "sources": {
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1523
+        "ms": 1300
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 264435
+        "ms": 284159
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 2,
         "error": null,
-        "ms": 3504
+        "ms": 2694
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 729
+        "ms": 435
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 706
+        "ms": 301
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 139
+        "ms": 134
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 41,
         "error": null,
-        "ms": 933
+        "ms": 840
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 140
+        "ms": 142
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 765
+        "ms": 656
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 267
+        "ms": 221
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 543
+        "ms": 339
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 77
+        "ms": 249
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 138
+        "ms": 198
       }
     ]
   },
@@ -117,11 +117,11 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 66,
+      "score": 65,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -132,7 +132,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.3,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.99
       },
       "matched": {
         "supply_disruption": [
@@ -855,7 +855,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 38.6,
-        "recency_multiplier": 0.78
+        "recency_multiplier": 0.77
       },
       "matched": {
         "supply_disruption": [
@@ -6751,6 +6751,67 @@
       "also_reported_by": []
     },
     {
+      "title": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
+      "url": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
+      "snippet": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites Western intelligence officials who had previously linked the incident to Russia",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 23,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 56.7,
+        "recency_multiplier": 0.38
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "attack"
+        ],
+        "supply_disruption": [
+          "explosion"
+        ],
+        "geography": [
+          "russia",
+          "russian"
+        ],
+        "unplanned": [
+          "explosion",
+          "incident"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 2,
+      "thread_started_at": "2026-12-19T12:00:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fc8e0138efcb91b2cbaeef9338aaaaeef38b024.mp3",
+      "spoken": "Update. Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+        "published_at": "2026-12-26T01:27:27+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "snippet": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
@@ -6991,67 +7052,6 @@
       "thread_started_at": "2026-12-13T13:52:09+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9173797059f27ec7033c3e684f64921da7e4bf9e.mp3",
       "spoken": "Update. Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-        "published_at": "2026-12-26T01:27:27+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
-      "url": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
-      "snippet": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites Western intelligence officials who had previously linked the incident to Russia",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 23,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 56.7,
-        "recency_multiplier": 0.38
-      },
-      "matched": {
-        "geopolitics": [
-          "drone",
-          "attack"
-        ],
-        "supply_disruption": [
-          "explosion"
-        ],
-        "geography": [
-          "russia",
-          "russian"
-        ],
-        "unplanned": [
-          "explosion",
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-12-19T12:00:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fc8e0138efcb91b2cbaeef9338aaaaeef38b024.mp3",
-      "spoken": "Update. Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk.",
       "superseded": true,
       "superseded_by": {
         "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
