@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T08:51:06.940687+00:00",
+  "generated_at": "2026-12-26T08:56:04.334602+00:00",
   "item_count": 297,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 12
+    "high": 1,
+    "normal": 11
   },
   "superseded_count": 144,
   "sources": {
@@ -17,95 +17,141 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1425
+        "ms": 1625
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 274131
+        "ms": 271007
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 2,
         "error": null,
-        "ms": 3214
+        "ms": 4176
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 524
+        "ms": 209
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 339
+        "ms": 726
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 175
+        "ms": 176
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 41,
         "error": null,
-        "ms": 1288
+        "ms": 1003
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 137
+        "ms": 119
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 781
+        "ms": 711
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 374
+        "ms": 349
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 618
+        "ms": 621
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 85
+        "ms": 149
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 141
+        "ms": 216
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
+      "url": "https://umm.nordpoolgroup.com/#/messages/6a112a4a-3df5-4f33-b702-934a93cf3737/3",
+      "snippet": "Published: 26.12.2026 09:50:12 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Un",
+      "published_at": "2026-12-26T08:50:12+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-26T00:31:01+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/18ae95e4578ac99c9324bec84a7c1c09f6a5e0b2.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
+    },
     {
       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
@@ -133,7 +179,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 66.5,
-        "recency_multiplier": 0.77
+        "recency_multiplier": 0.76
       },
       "matched": {
         "geopolitics": [
@@ -309,51 +355,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/25cbf35a8fc53c62fff636bae340ed2664abe325.mp3",
       "spoken": "Inpex uses robot for Naoetsu L N G terminal inspections."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Dublin Bay - GU_400500 (DB1)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/c9dd0e54-84af-4ae0-8e61-324308144f94/2",
-      "snippet": "Published: 26.12.2026 01:31:01 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Bearing issue Remarks: Bearing issue Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel Typ",
-      "published_at": "2026-12-26T00:31:01+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 48,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.61
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b5f99e5d4604b807190d65f26a63d2d7664c56df.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Dublin Bay, GU_400500, DB1."
     },
     {
       "title": "AET secures charters for LNG-powered VLCCs",
@@ -827,47 +828,6 @@
       "spoken": "Shell completes first containership L N G bunkering in Le Havre."
     },
     {
-      "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-      "snippet": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-      "published_at": "2026-12-26T03:30:33+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 38,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.77
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9e32b106f9d1a783dc7ebb8240fa67ecfecfe333.mp3",
-      "spoken": "Fire engulfs commercial stores in the Philippines as fireworks explode."
-    },
-    {
       "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
       "snippet": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
@@ -1045,6 +1005,47 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/054bcb5bc7f8ee328dbd021253819f563a469093.mp3",
       "spoken": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey."
+    },
+    {
+      "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+      "snippet": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+      "published_at": "2026-12-26T03:30:33+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 37,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.77
+      },
+      "matched": {
+        "supply_disruption": [
+          "fire"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9e32b106f9d1a783dc7ebb8240fa67ecfecfe333.mp3",
+      "spoken": "Fire engulfs commercial stores in the Philippines as fireworks explode."
     },
     {
       "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
