@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T09:18:24.930302+00:00",
-  "item_count": 293,
+  "generated_at": "2026-12-27T09:29:30.723002+00:00",
+  "item_count": 294,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "normal": 11
   },
-  "superseded_count": 143,
+  "superseded_count": 144,
   "sources": {
-    "healthy": 11,
+    "healthy": 12,
     "total": 13,
     "degraded": true,
     "detail": [
@@ -17,95 +17,187 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 914
+        "ms": 1203
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 213076
+        "ms": 286762
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 1,
         "error": null,
-        "ms": 4124
+        "ms": 11875
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 27
+        "ms": 138
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 139
+        "ms": 101
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 156
+        "ms": 135
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 41,
         "error": null,
-        "ms": 1392
+        "ms": 994
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 25
+        "ms": 51
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 715
+        "ms": 741
       },
       {
         "id": "rigzone",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='www.rigzone.com', port=443): Read timed out. (read timeout=20)",
-        "ms": 20288
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "ms": 345
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 652
+        "ms": 514
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 32,
         "error": null,
-        "ms": 39
+        "ms": 34
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 61
+        "ms": 73
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
+      "url": "https://umm.nordpoolgroup.com/#/messages/6a112a4a-3df5-4f33-b702-934a93cf3737/4",
+      "snippet": "Published: 27.12.2026 10:20:59 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Un",
+      "published_at": "2026-12-27T09:20:59+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-26T08:50:12+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/66972b6c5726de2cddf3090e2c9a05aefff67fd3.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
+    },
+    {
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "snippet": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+      "published_at": "2026-12-27T09:15:20+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 58,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 53.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "suspended"
+        ],
+        "unplanned": [
+          "suspended"
+        ],
+        "urgency": [
+          "suspended"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 2,
+      "thread_started_at": "2026-12-21T21:05:29+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f1c14383f34623488797b9bd7473c13234da0152.mp3",
+      "spoken": "Update. Israel kills Hezbollah commander, Lebanon protests suspended. What we know."
+    },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
       "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
@@ -431,7 +523,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 67.8,
-        "recency_multiplier": 0.57
+        "recency_multiplier": 0.56
       },
       "matched": {
         "geopolitics": [
@@ -595,49 +687,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3f7043360780fdcbfd67a87e0d280356dbb48abe.mp3",
       "spoken": "Trinidad Is Feeding Its L N G Plant and Starving Its Chemical Industry."
-    },
-    {
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "snippet": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-      "published_at": "2026-12-24T19:36:19+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 44,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.93
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion"
-        ],
-        "unplanned": [
-          "explosion"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-21T21:05:29+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21948a84fcfb49f4a9adcfd1002fb1462789f954.mp3",
-      "spoken": "Update. Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq."
     },
     {
       "title": "India’s coal mine disaster: Families clash with government over delays",
@@ -2421,51 +2470,6 @@
       "thread_started_at": "2026-12-21T18:30:00+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f8ff97e1807bacda5bf5f874b34a7b0773e6ad7d.mp3",
       "spoken": "Update. At least 14 elderly killed in retirement home fire in southern Brazil."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
-      "url": "https://umm.nordpoolgroup.com/#/messages/6a112a4a-3df5-4f33-b702-934a93cf3737/3",
-      "snippet": "Published: 26.12.2026 09:50:12 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time. Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Un",
-      "published_at": "2026-12-26T08:50:12+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.33
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/18ae95e4578ac99c9324bec84a7c1c09f6a5e0b2.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
     },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -6624,6 +6628,56 @@
       "also_reported_by": []
     },
     {
+      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "snippet": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "published_at": "2026-12-24T19:36:19+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 13,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 9.5,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 37.9,
+        "recency_multiplier": 0.93
+      },
+      "matched": {
+        "supply_disruption": [
+          "explosion"
+        ],
+        "unplanned": [
+          "explosion"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-21T21:05:29+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/21948a84fcfb49f4a9adcfd1002fb1462789f954.mp3",
+      "spoken": "Update. Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+        "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+        "published_at": "2026-12-27T09:15:20+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
       "snippet": "Iran’s Abbas Araghchi says no serious ceasefire talks are under way with the US after the midterm elections.",
@@ -8174,9 +8228,9 @@
       "spoken": "Update. Four people killed in drone attack on Iraq highway.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-        "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-        "published_at": "2026-12-24T19:36:19+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+        "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+        "published_at": "2026-12-27T09:15:20+00:00"
       },
       "hidden": true
     },
