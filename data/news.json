@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T15:51:02.025827+00:00",
-  "item_count": 276,
+  "generated_at": "2026-12-28T18:32:43.518321+00:00",
+  "item_count": 281,
   "alert_counts": {
     "critical": 0,
     "high": 0,
-    "normal": 9
+    "normal": 12
   },
   "superseded_count": 135,
   "sources": {
@@ -17,95 +17,245 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1780
+        "ms": 1835
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 258986
+        "ms": 261582
       },
       {
         "id": "gie_agsi",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "error": null,
-        "ms": 21483
+        "ms": 53506
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 277
+        "ms": 580
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 208
+        "ms": 370
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 185
+        "ms": 269
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 37,
         "error": null,
-        "ms": 1036
+        "ms": 1241
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 140
+        "ms": 78
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 426
+        "ms": 358
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 280
+        "ms": 242
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 610
+        "ms": 330
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 116
+        "ms": 223
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 124
+        "ms": 140
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, BE, SAINT-GHISLAIN 1",
+      "url": "https://umm.nordpoolgroup.com/#/messages/fbd99044-ca21-4a38-b016-ce34c0e3acdb/2",
+      "snippet": "Published: 28.12.2026 17:09:40 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: Unavailability update. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or T",
+      "published_at": "2026-12-28T16:09:40+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 65,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 0.97
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-28T10:49:12+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/dd966d0681edd0ed6349ff84cdcd15ca3778fb0a.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, BE, Saint-Ghislain 1."
+    },
+    {
+      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+      "snippet": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washingto",
+      "published_at": "2026-12-28T18:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 60,
+      "tags": [
+        "lng"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 7.3,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 57,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "russia",
+          "ukraine",
+          "middle east"
+        ],
+        "unplanned": [
+          "emergency"
+        ],
+        "urgency": [
+          "emergency"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d09f8df950d8990e72e91183cce3c02a31eb047d.mp3",
+      "spoken": "Trump’s L N G Play to Pull Iraq Out of Iran’s Orbit."
+    },
+    {
+      "title": "Petroecuador Halts Output at Key Refinery",
+      "url": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/?rss=true",
+      "snippet": "Petroecuador suspended operations at Ecuador's largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño.",
+      "published_at": "2026-12-28T15:21:41+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 59,
+      "tags": [
+        "supply_disruption",
+        "weather",
+        "oil_macro"
+      ],
+      "alert": "normal",
+      "nature": "unplanned",
+      "why": {
+        "authority": 10.9,
+        "themes": 13.7,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 60.6,
+        "recency_multiplier": 0.91
+      },
+      "matched": {
+        "supply_disruption": [
+          "suspended"
+        ],
+        "weather": [
+          "flooding"
+        ],
+        "oil_macro": [
+          "refinery"
+        ],
+        "unplanned": [
+          "emergency",
+          "suspended"
+        ],
+        "urgency": [
+          "emergency",
+          "suspended"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/25b2c84d84a67155eb3a459474c386949daa2e90.mp3",
+      "spoken": "Petroecuador Halts Output at Key Refinery."
+    },
     {
       "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
@@ -117,7 +267,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 58,
+      "score": 55,
       "tags": [
         "oil_macro"
       ],
@@ -132,7 +282,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 53.7,
-        "recency_multiplier": 1
+        "recency_multiplier": 0.92
       },
       "matched": {
         "oil_macro": [
@@ -150,51 +300,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3ec05f528f04af1eea602eb839cace758eb269e8.mp3",
       "spoken": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, BE, SAINT-GHISLAIN 1",
-      "url": "https://umm.nordpoolgroup.com/#/messages/fbd99044-ca21-4a38-b016-ce34c0e3acdb/1",
-      "snippet": "Published: 28.12.2026 11:49:12 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Awaiting information Remarks: New unavailability. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or Test",
-      "published_at": "2026-12-28T10:49:12+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 57,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.79
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/eb7302eb50c9d3e13cf77b1b1c89b6a7d4654e47.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, BE, Saint-Ghislain 1."
     },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
@@ -352,56 +457,6 @@
       "spoken": "European Gas Prices Crash 5 percent On Record L N G Influx."
     },
     {
-      "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
-      "snippet": "Europe’s benchmark natural gas prices rose early on Monday in Amsterdam, but they remain near the lowest levels in four months as strong LNG imports and milder weather in northwest Europe have slowed the depletion of inventories in recent weeks. The front-month price at the Dutch Title Transfer Faci",
-      "published_at": "2026-12-28T12:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 50,
-      "tags": [
-        "lng",
-        "gas_storage"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 28.9,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 47.6,
-        "recency_multiplier": 0.9
-      },
-      "matched": {
-        "lng": [
-          "lng",
-          "lng imports"
-        ],
-        "gas_storage": [
-          "inventories",
-          "depletion"
-        ],
-        "geography": [
-          "europe",
-          "european",
-          "dutch"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b609eef66fb9fdebe51bdd9b341a580ecc1842ff.mp3",
-      "spoken": "European Gas Prices Near Four-Month Low as Stock Draws Slow."
-    },
-    {
       "title": "Probe into Beirut blast arrests former military officials",
       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
       "snippet": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
@@ -543,6 +598,98 @@
       "spoken": "Trinidad Is Feeding Its L N G Plant and Starving Its Chemical Industry."
     },
     {
+      "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+      "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+      "snippet": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diploma",
+      "published_at": "2026-12-28T17:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 26.9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 35.6,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "sanctions",
+          "war",
+          "diplomatic"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 18,
+      "thread_started_at": "2026-12-14T18:44:48+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2122f13cc673339889588832cc23e44d532bbffa.mp3",
+      "spoken": "Update. War and Sanctions Are Driving Iran Into the Arms of the Taliban."
+    },
+    {
+      "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+      "snippet": "Europe’s benchmark natural gas prices rose early on Monday in Amsterdam, but they remain near the lowest levels in four months as strong LNG imports and milder weather in northwest Europe have slowed the depletion of inventories in recent weeks. The front-month price at the Dutch Title Transfer Faci",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 43,
+      "tags": [
+        "lng",
+        "gas_storage"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 28.9,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 47.6,
+        "recency_multiplier": 0.73
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "lng imports"
+        ],
+        "gas_storage": [
+          "inventories",
+          "depletion"
+        ],
+        "geography": [
+          "europe",
+          "european",
+          "dutch"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b609eef66fb9fdebe51bdd9b341a580ecc1842ff.mp3",
+      "spoken": "European Gas Prices Near Four-Month Low as Stock Draws Slow."
+    },
+    {
       "title": "India’s coal mine disaster: Families clash with government over delays",
       "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
       "snippet": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
@@ -588,6 +735,131 @@
       "thread_started_at": "2026-12-18T09:45:03+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7023e763f70102bbac5fa165ae0e4735617b9f03.mp3",
       "spoken": "Update. India’s coal mine disaster. Families clash with government over delays."
+    },
+    {
+      "title": "India Adds Record Renewable Energy Capacity in 2026",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+      "snippet": "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026. India added 51.69 gigawatts (GW) of renewable energy between January and November, up from 44.58 GW renewable power cap",
+      "published_at": "2026-12-28T18:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 40,
+      "tags": [
+        "regulation"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 6.2,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 31.9,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "regulation": [
+          "cap"
+        ],
+        "geography": [
+          "india"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+      "snippet": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators priority status on par with other energy-intensive industries. ",
+      "published_at": "2026-12-28T17:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 40,
+      "tags": [
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 6.7,
+        "geo_band": "primary",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "infrastructure": [
+          "grid"
+        ],
+        "geography": [
+          "uk"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+      "snippet": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early construction work, while Niger, whose terr",
+      "published_at": "2026-12-28T16:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 40,
+      "tags": [
+        "lng",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 17.6,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 31.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "final investment decision"
+        ],
+        "infrastructure": [
+          "pipeline"
+        ],
+        "geography": [
+          "algeria",
+          "nigeria"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
     },
     {
       "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
@@ -690,6 +962,46 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a9cfbdc9fb402e538b82d22a6fe7b71ae795473.mp3",
       "spoken": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers."
+    },
+    {
+      "title": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+      "url": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/?rss=true",
+      "snippet": "Gazprom began construction on two natural gas pipelines in Russia's north, part of a domestic expansion that comes as the European Union's total ban on Russian gas looms in 2027.",
+      "published_at": "2026-12-28T15:51:14+00:00",
+      "type": "news",
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 39,
+      "tags": [
+        "regulation"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.9,
+        "themes": 11.4,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 32.4,
+        "recency_multiplier": 0.95
+      },
+      "matched": {
+        "regulation": [
+          "ban on"
+        ],
+        "geography": [
+          "european"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
     },
     {
       "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
@@ -1096,58 +1408,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
-      "url": "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
-      "snippet": "Commercial oil inventories in OECD countries fell by 38.7 million barrels in October to 2.74 billion barrels, OPEC said in its monthly report on Monday. That leaves stocks 205.5 million barrels below the 2015-2019 average and 89.8 million barrels lower than a year earlier. The U.S. Strategic Petrole",
-      "published_at": "2026-12-14T16:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 36,
-      "tags": [
-        "gas_storage",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 18.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 63.6,
-        "recency_multiplier": 0.44
-      },
-      "matched": {
-        "gas_storage": [
-          "stocks",
-          "inventories"
-        ],
-        "oil_macro": [
-          "opec",
-          "barrels"
-        ],
-        "unplanned": [
-          "emergency"
-        ],
-        "urgency": [
-          "emergency"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-09T21:02:37+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bd3b9bf2f341eac7070730c6af52835ee599e91c.mp3",
-      "spoken": "Update. OECD Oil Stocks Keep Draining as US Emergency Reserve Falls."
     },
     {
       "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
@@ -1575,6 +1835,48 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
+    },
+    {
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "snippet": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+      "published_at": "2026-12-28T17:12:17+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 32,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 14,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 23.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "attack"
+        ],
+        "supply_disruption": [
+          "halt"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 3,
+      "thread_started_at": "2026-12-28T00:17:14+00:00"
     },
     {
       "title": "China’s Cosco Shipping to order nine LNG-powered car carriers",
@@ -2033,94 +2335,6 @@
       },
       "duplicate_count": 0,
       "also_reported_by": []
-    },
-    {
-      "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-      "snippet": "President Donald Trump launched military strikes on Cuba early Monday, nearly a year after Washington cut off the island's access to Venezuelan oil and began pressuring other countries to halt fuel shipments in an effort to force political change in Havana. Trump claimed the strikes destroyed a mili",
-      "published_at": "2026-12-28T10:31:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 30,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 14,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 22.8,
-        "recency_multiplier": 0.96
-      },
-      "matched": {
-        "geopolitics": [
-          "blockade"
-        ],
-        "supply_disruption": [
-          "halt"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-28T00:17:14+00:00"
-    },
-    {
-      "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-      "snippet": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Interm",
-      "published_at": "2026-12-28T05:55:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 30,
-      "tags": [
-        "oil_macro",
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 18.8,
-        "geography": 0,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 39.6,
-        "recency_multiplier": 0.55
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "brent",
-          "barrel"
-        ],
-        "geopolitics": [
-          "peace talks"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 17,
-      "thread_started_at": "2026-12-14T18:44:48+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/292ed6f868d89e9f1b488bad8e0e93c8ec035462.mp3",
-      "spoken": "Update. Oil Prices Hold Steady as US Pushes for Direct Talks With Iran."
     },
     {
       "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -6237,6 +6451,155 @@
       "thread_started_at": "2026-12-11T02:04:58+00:00"
     },
     {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "snippet": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+      "published_at": "2026-12-28T16:35:06+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 12,
+      "tags": [
+        "geopolitics",
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 20.7,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 30.2,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "military strike"
+        ],
+        "gas_storage": [
+          "stocks"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "published_at": "2026-12-28T17:12:17+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+      "snippet": "President Donald Trump launched military strikes on Cuba early Monday, nearly a year after Washington cut off the island's access to Venezuelan oil and began pressuring other countries to halt fuel shipments in an effort to force political change in Havana. Trump claimed the strikes destroyed a mili",
+      "published_at": "2026-12-28T10:31:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 9,
+      "tags": [
+        "geopolitics",
+        "supply_disruption"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 14,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 22.8,
+        "recency_multiplier": 0.96
+      },
+      "matched": {
+        "geopolitics": [
+          "blockade"
+        ],
+        "supply_disruption": [
+          "halt"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 1,
+      "thread_started_at": "2026-12-28T00:17:14+00:00",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "published_at": "2026-12-28T17:12:17+00:00"
+      },
+      "hidden": true
+    },
+    {
+      "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+      "snippet": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Interm",
+      "published_at": "2026-12-28T05:55:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 9,
+      "tags": [
+        "oil_macro",
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 18.8,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 39.6,
+        "recency_multiplier": 0.55
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "brent",
+          "barrel"
+        ],
+        "geopolitics": [
+          "peace talks"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 17,
+      "thread_started_at": "2026-12-14T18:44:48+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/292ed6f868d89e9f1b488bad8e0e93c8ec035462.mp3",
+      "spoken": "Update. Oil Prices Hold Steady as US Pushes for Direct Talks With Iran.",
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
+      },
+      "hidden": true
+    },
+    {
       "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
       "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
       "snippet": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
@@ -6274,9 +6637,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-        "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
-        "published_at": "2026-12-28T10:31:00+00:00"
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "published_at": "2026-12-28T17:12:17+00:00"
       },
       "hidden": true
     },
@@ -6335,9 +6698,9 @@
       "spoken": "Update. Iran war live. Tehran to boost defence spending, claims to down US drone.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -6484,9 +6847,9 @@
       "thread_started_at": "2026-12-14T05:35:32+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -7056,9 +7419,9 @@
       "spoken": "Update. Iran's Oil Blockade Could Reignite the War, DBS Warns.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -7231,9 +7594,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/f2a2541752bed123831906f8efa7b2b86c1107dd.mp3",
@@ -7339,9 +7702,9 @@
       "spoken": "Update. Iran war live. IRGC says 2 tankers on fire after hitting mines in Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -7451,9 +7814,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7ca4b50ae35610b70822229f2e3a6fab65dc6871.mp3",
@@ -7606,9 +7969,9 @@
       "thread_started_at": "2026-12-08T20:32:03+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -7869,9 +8232,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bfe132d6736a08a749ce865257931f7a1b45f10a.mp3",
@@ -8854,9 +9217,9 @@
       "spoken": "Update. Iran war live. Araghchi says Iranians will not kneel despite US sanctions.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -9510,9 +9873,9 @@
       "spoken": "Update. Iran war live. IRGC says 2 tankers on fire in Hormuz after hitting mines.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -9776,9 +10139,9 @@
       "spoken": "Update. Iran’s Escalation Threatens to Send Oil Prices Even Higher.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -10526,9 +10889,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3b7adc77c943949f33ff23a5eaf95e5a347f8fd7.mp3",
@@ -10801,9 +11164,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/97348cf90b9fe2614409ad789654ce38db803b9c.mp3",
@@ -10854,9 +11217,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -11971,9 +12334,9 @@
       "spoken": "Update. Why have sanctions failed to make Iran and Russia back down?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -13266,9 +13629,9 @@
       "thread_started_at": "2026-12-02T15:30:00+00:00",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     },
@@ -13314,167 +13677,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "published_at": "2026-12-28T05:55:00+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-      "snippet": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "published_at": "2026-12-14T18:07:22+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 38.6,
-        "recency_multiplier": 0.56
-      },
-      "matched": {
-        "supply_disruption": [
-          "blast"
-        ],
-        "unplanned": [
-          "damage"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 2,
-      "thread_started_at": "2026-12-13T06:34:05+00:00",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-        "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-        "published_at": "2026-12-26T03:26:31+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "snippet": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "published_at": "2026-12-14T17:55:28+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 10.2,
-        "themes": 14,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 44.2,
-        "recency_multiplier": 0.51
-      },
-      "matched": {
-        "geopolitics": [
-          "sabotage"
-        ],
-        "supply_disruption": [
-          "explosion"
-        ],
-        "unplanned": [
-          "failure",
-          "explosion",
-          "sabotage"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-        "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-        "published_at": "2026-12-24T19:36:19+00:00"
-      },
-      "hidden": true
-    },
-    {
-      "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
-      "url": "https://oilprice.com/Energy/Energy-General/UK-Fuel-Retailers-Under-Fire-Over-Wartime-Pump-Prices.html",
-      "snippet": "Supermarkets boosted their profits from fuel during the Iran war at the expense of motorists who were left to “bear the brunt” of soaring oil prices, according to the UK’s competition watchdog. The Competition and Markets Authority (CMA) has found that fuel retailers have widened their margins since",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "geopolitics",
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 14,
-        "geo_band": "primary",
-        "geography": 16,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 58.8,
-        "recency_multiplier": 0.48
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "uk"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 5,
-      "thread_started_at": "2026-12-05T19:06:12+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fc2433fd356a1db0bf91a1e6e37806b5ed448a1.mp3",
-      "spoken": "Update. UK Fuel Retailers Under Fire Over Wartime Pump Prices.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-        "published_at": "2026-12-21T00:00:00+00:00"
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "published_at": "2026-12-28T17:00:00+00:00"
       },
       "hidden": true
     }
