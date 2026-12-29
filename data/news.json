@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T07:28:14.543006+00:00",
+  "generated_at": "2026-12-29T07:33:20.803964+00:00",
   "item_count": 278,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 6
+    "high": 1,
+    "normal": 5
   },
   "superseded_count": 131,
   "sources": {
@@ -17,95 +17,155 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 929
+        "ms": 991
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 250444
+        "ms": 246006
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 1,
         "error": null,
-        "ms": 14992
+        "ms": 25533
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 110
+        "ms": 186
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 346
+        "ms": 300
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 21,
         "error": null,
-        "ms": 82
+        "ms": 120
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 37,
         "error": null,
-        "ms": 712
+        "ms": 651
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 93
+        "ms": 110
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 362
+        "ms": 333
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 80
+        "ms": 107
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 415
+        "ms": 336
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 66
+        "ms": 68
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 83
+        "ms": 128
       }
     ]
   },
   "items": [
+    {
+      "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+      "snippet": "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, the Peninsula reported. The company said the tanker was damaged, but the extent of",
+      "published_at": "2026-12-29T07:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 78,
+      "tags": [
+        "lng",
+        "geopolitics"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 31.8,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 92.6,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "tanker",
+          "carrier"
+        ],
+        "geopolitics": [
+          "strait of hormuz"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ],
+        "unplanned": [
+          "damage"
+        ],
+        "urgency": [
+          "confirmed"
+        ]
+      },
+      "duplicate_count": 1,
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "first_seen_at": "2026-12-29T06:37:58+00:00",
+      "update_count": 11,
+      "thread_started_at": "2026-12-15T09:45:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/957ea4de5a5f49b3dd1afccb4d008fd8a4c098ae.mp3",
+      "spoken": "Update. Another Qatari L N G Carrier Hit in the Strait of Hormuz."
+    },
     {
       "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
       "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
@@ -154,55 +214,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c78781238971dbe4c53ee51fc9c6c0f5f0e0e9dd.mp3",
       "spoken": "UK far-right activist Tommy Robinson handed suspended 12-month prison term."
-    },
-    {
-      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-      "snippet": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-      "published_at": "2026-12-29T06:37:58+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 53,
-      "tags": [
-        "geopolitics",
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 9.5,
-        "themes": 21,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 46.5,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "geopolitics": [
-          "strait of hormuz"
-        ],
-        "lng": [
-          "carrier"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 11,
-      "thread_started_at": "2026-12-15T09:45:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/703d2d83c961ae79e87f071aeaba220630976243.mp3",
-      "spoken": "Update. Qatari gas carrier struck by unidentified objects in Strait of Hormuz."
     },
     {
       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
@@ -1390,56 +1401,6 @@
       "also_reported_by": []
     },
     {
-      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
-      "snippet": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washingto",
-      "published_at": "2026-12-28T18:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 32,
-      "tags": [
-        "lng"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 7.3,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 57,
-        "recency_multiplier": 0.41
-      },
-      "matched": {
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "russia",
-          "ukraine",
-          "middle east"
-        ],
-        "unplanned": [
-          "emergency"
-        ],
-        "urgency": [
-          "emergency"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d09f8df950d8990e72e91183cce3c02a31eb047d.mp3",
-      "spoken": "Trump’s L N G Play to Pull Iraq Out of Iran’s Orbit."
-    },
-    {
       "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
       "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
       "snippet": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diploma",
@@ -1693,6 +1654,56 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/782bc5203463c9541df2abdaa42e59ffffdfc1ad.mp3",
       "spoken": "Melania Trump and IAEA unveil nuclear educational initiative."
+    },
+    {
+      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+      "snippet": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washingto",
+      "published_at": "2026-12-28T18:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 31,
+      "tags": [
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 7.3,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 57,
+        "recency_multiplier": 0.41
+      },
+      "matched": {
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "russia",
+          "ukraine",
+          "middle east"
+        ],
+        "unplanned": [
+          "emergency"
+        ],
+        "urgency": [
+          "emergency"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/d09f8df950d8990e72e91183cce3c02a31eb047d.mp3",
+      "spoken": "Trump’s L N G Play to Pull Iraq Out of Iran’s Orbit."
     },
     {
       "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
@@ -6571,9 +6582,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/6c0954591573bcdc968543c1181dec732ce6bfed.mp3",
@@ -7269,9 +7280,9 @@
       "spoken": "Update. Oil Wavers as Hormuz Flows Hold Steady.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -7752,9 +7763,9 @@
       "spoken": "Update. Goldman. Middle East Oil Exports Hold Up Despite Hormuz Slowdown.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -7804,9 +7815,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/378d91d71b6cde7eeb2411839191bcbc4c14a3f2.mp3",
@@ -9556,9 +9567,9 @@
       "spoken": "Update. Oil Exports through Hormuz Have Rebounded, At A Cost.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9657,9 +9668,9 @@
       "spoken": "Update. Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -9874,9 +9885,9 @@
       "spoken": "Update. Iran war live. Rubio says no closer to ending conflict, Hormuz flows at 80 percent.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -10732,9 +10743,9 @@
       "spoken": "Update. The Red Sea Could Become the Next Strait of Hormuz.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -12185,9 +12196,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fd2d37de4e0cdff1aff55e29454e9fcf22f26fe.mp3",
@@ -12978,9 +12989,9 @@
       "spoken": "Update. Who’s in control of the Strait of Hormuz?",
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     },
@@ -13507,9 +13518,9 @@
       "also_reported_by": [],
       "superseded": true,
       "superseded_by": {
-        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-        "published_at": "2026-12-29T06:37:58+00:00"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+        "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "published_at": "2026-12-29T07:30:00+00:00"
       },
       "hidden": true
     }
