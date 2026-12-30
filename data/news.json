@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T05:22:13.916311+00:00",
+  "generated_at": "2026-12-30T05:27:54.062995+00:00",
   "item_count": 278,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 9
+    "high": 1,
+    "normal": 8
   },
   "superseded_count": 136,
   "sources": {
@@ -17,70 +17,70 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 999
+        "ms": 1283
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 167615
+        "ms": 183489
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 3794
+        "ms": 28404
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 247
+        "ms": 86
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 188
+        "ms": 250
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 22,
         "error": null,
-        "ms": 201
+        "ms": 151
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 32,
         "error": null,
-        "ms": 1040
+        "ms": 1016
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 70
+        "ms": 135
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 733
+        "ms": 459
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 324
+        "ms": 350
       },
       {
         "id": "oilprice",
@@ -94,18 +94,66 @@
         "ok": true,
         "count": 28,
         "error": null,
-        "ms": 147
+        "ms": 127
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 193
+        "ms": 166
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Corduff Flexgen (FG2) (GU_403680)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/56e531b8-1e4d-4387-b24c-fed7d025881c/1",
+      "snippet": "Published: 30.12.2026 06:24:05 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Fuel System Fault Remarks: Fuel System Fault Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity ",
+      "published_at": "2026-12-30T05:24:05+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 70,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 16.8,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 74.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned",
+          "fault"
+        ],
+        "unplanned": [
+          "unplanned",
+          "fault",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-29T14:28:09+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d8cbd0d101bf5f5649f7a1219ad967f36e1ba76.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Corduff Flexgen, FG2, GU_403680."
+    },
     {
       "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
@@ -133,7 +181,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 86.4,
-        "recency_multiplier": 0.6
+        "recency_multiplier": 0.59
       },
       "matched": {
         "geopolitics": [
@@ -357,52 +405,6 @@
       "spoken": "European Gas Prices Crash 5 percent On Record L N G Influx."
     },
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Poolbeg Flexgen (PB7) (GU_403620)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/16203c20-a288-4a11-9794-234573c4e5c4/3",
-      "snippet": "Published: 29.12.2026 20:23:58 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Foreseen maintenance Reason for the Unavailability: loss of communications Remarks: loss of communications Production Units Unit Name Unit EIC Area Installed Capacity Available Capacit",
-      "published_at": "2026-12-29T19:23:58+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 48,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 74.7,
-        "recency_multiplier": 0.54
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "maintenance"
-        ],
-        "unplanned": [
-          "unplanned"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 1,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-29T14:28:09+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/8f48ed5edfb16a01bc2d5901758ef481c9ea513f.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Poolbeg Flexgen, PB7, GU_403620."
-    },
-    {
       "title": "Probe into Beirut blast arrests former military officials",
       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
       "snippet": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
@@ -459,7 +461,7 @@
       "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 43,
+      "score": 42,
       "tags": [
         "geopolitics",
         "regulation"
@@ -723,7 +725,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 41.4,
-        "recency_multiplier": 0.74
+        "recency_multiplier": 0.73
       },
       "matched": {
         "geopolitics": [
