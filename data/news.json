@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T16:33:05.197688+00:00",
-  "item_count": 273,
+  "generated_at": "2026-12-30T18:42:47.972263+00:00",
+  "item_count": 274,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 13
+    "high": 1,
+    "normal": 9
   },
   "superseded_count": 131,
   "sources": {
@@ -17,95 +17,192 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1019
+        "ms": 1558
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 279108
+        "ms": 245388
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 11344
+        "ms": 36022
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 212
+        "ms": 249
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 277
+        "ms": 122
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 269
+        "ms": 132
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 31,
         "error": null,
-        "ms": 585
+        "ms": 878
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 51
+        "ms": 224
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 358
+        "ms": 721
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 68
+        "ms": 203
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 246
+        "ms": 496
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 31,
+        "count": 32,
         "error": null,
-        "ms": 94
+        "ms": 86
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 229
+        "ms": 165
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
+      "url": "https://umm.nordpoolgroup.com/#/messages/d217a0ab-d0d5-4bdc-9cf6-0caa9efb97b6/3",
+      "snippet": "Published: 30.12.2026 19:22:40 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Una",
+      "published_at": "2026-12-30T18:22:40+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 2,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-30T06:40:19+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/59635f642680c56d3904957b15aa6bbbd45fe374.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
+    },
+    {
+      "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+      "snippet": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, down from six in the same week last year, and none had been recorded since, Germa",
+      "published_at": "2026-12-30T18:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 59,
+      "tags": [
+        "lng",
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 36,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 54.7,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "lng": [
+          "lng",
+          "cargoes",
+          "lng plant"
+        ],
+        "geopolitics": [
+          "yamal"
+        ],
+        "geography": [
+          "european",
+          "eu"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 2,
+      "thread_started_at": "2026-12-29T23:24:49+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ecc2ec94ee29c93bc0211c0ede2857c0d6882b2e.mp3",
+      "spoken": "Update. Russia's Biggest Arctic L N G Plant Slows Before E U Ban."
+    },
     {
       "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
@@ -117,7 +214,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 62,
+      "score": 56,
       "tags": [
         "geopolitics",
         "lng"
@@ -134,7 +231,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 81.1,
-        "recency_multiplier": 0.75
+        "recency_multiplier": 0.63
       },
       "matched": {
         "geopolitics": [
@@ -156,109 +253,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/e1961ea5acdb03cc94d3bdc630586541355748b8.mp3",
       "spoken": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, NL, EEMS 5",
-      "url": "https://umm.nordpoolgroup.com/#/messages/8e5c92a2-447f-4904-8971-4bd432344032/3",
-      "snippet": "Published: 30.12.2026 12:13:23 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Overhaul Remarks: Unavailability update. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or TestProfile; ",
-      "published_at": "2026-12-30T11:13:23+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 61,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 16.8,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 74.7,
-        "recency_multiplier": 0.77
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "overhaul"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 2,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-30T06:40:19+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c341c4cf4e6265b9ae358983e481778d41c6e3db.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, EEMS 5."
-    },
-    {
-      "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
-      "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
-      "snippet": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place. Five people, including a 14-year-ol",
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 55,
-      "tags": [
-        "geopolitics",
-        "supply_disruption",
-        "infrastructure"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 16.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 50.1,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "supply_disruption": [
-          "fire"
-        ],
-        "infrastructure": [
-          "grid"
-        ],
-        "geography": [
-          "russia",
-          "ukraine"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 1,
-      "thread_started_at": "2026-12-29T23:24:49+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b957efd850c4cf8b161893ed2708561f7f7739a5.mp3",
-      "spoken": "Update. Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire."
     },
     {
       "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
@@ -412,103 +406,6 @@
       "spoken": "European Gas Prices Crash 5 percent On Record L N G Influx."
     },
     {
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-      "snippet": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "published_at": "2026-12-30T12:49:36+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 49,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 47.9,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "supply_disruption": [
-          "explosion"
-        ],
-        "geography": [
-          "german"
-        ],
-        "unplanned": [
-          "explosion",
-          "incident"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ce9200d939d6a9454591eb0f2800aed581246b6d.mp3",
-      "spoken": "German police suspect Leverkusen explosion that killed eight was deliberate."
-    },
-    {
-      "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
-      "snippet": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns. The front-month price at the Dutch Title T",
-      "published_at": "2026-12-30T13:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 45,
-      "tags": [
-        "weather",
-        "lng"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 22,
-        "geo_band": "secondary",
-        "geography": 10,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 40.7,
-        "recency_multiplier": 0.92
-      },
-      "matched": {
-        "weather": [
-          "warmer",
-          "cold spell"
-        ],
-        "lng": [
-          "lng"
-        ],
-        "geography": [
-          "europe",
-          "european",
-          "dutch"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 3,
-      "thread_started_at": "2026-12-28T15:30:00+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4424236277d24623ef5db3a910e0a73e41aed6d8.mp3",
-      "spoken": "Update. Europe's Gas Prices Sink to Their Lowest Level Since August."
-    },
-    {
       "title": "Probe into Beirut blast arrests former military officials",
       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
       "snippet": "Judge leading investigation into 2020 port explosion orders several former senior military officials detained.",
@@ -595,93 +492,50 @@
       "spoken": "Construction of innovative Chinese nuclear project fully under way."
     },
     {
-      "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
-      "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
-      "snippet": "Europe's jet fuel market is flashing signs of ample availability.",
-      "published_at": "2026-12-30T15:31:39+00:00",
+      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+      "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+      "snippet": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
+      "published_at": "2026-12-30T12:49:36+00:00",
       "type": "news",
-      "source": "rigzone",
-      "source_name": "Rigzone",
-      "authority": 15,
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
       "tier": 2,
       "has_magnitude": false,
-      "score": 43,
+      "score": 44,
       "tags": [
-        "geopolitics",
-        "oil_macro"
+        "supply_disruption"
       ],
       "alert": "normal",
-      "nature": "",
+      "nature": "unplanned",
       "why": {
-        "authority": 10.9,
-        "themes": 14,
+        "authority": 9.5,
+        "themes": 8.4,
         "geo_band": "secondary",
         "geography": 10,
-        "event_nature": 0,
+        "event_nature": 20,
         "urgency": 0,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 34.9,
-        "recency_multiplier": 1
+        "raw": 47.9,
+        "recency_multiplier": 0.74
       },
       "matched": {
-        "geopolitics": [
-          "war"
-        ],
-        "oil_macro": [
-          "crack spread"
+        "supply_disruption": [
+          "explosion"
         ],
         "geography": [
-          "europe"
+          "german"
+        ],
+        "unplanned": [
+          "explosion",
+          "incident"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d6d005bcf48319263cb26028153b2f6d90f69a6.mp3",
-      "spoken": "Europe Jet Fuel Crack Spread Back to Pre-War Levels."
-    },
-    {
-      "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
-      "snippet": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily leve",
-      "published_at": "2026-12-30T15:30:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": true,
-      "score": 43,
-      "tags": [
-        "oil_macro"
-      ],
-      "alert": "normal",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 9,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 12,
-        "speculative": 0,
-        "raw": 34.7,
-        "recency_multiplier": 1
-      },
-      "matched": {
-        "oil_macro": [
-          "crude",
-          "barrels"
-        ],
-        "geography": [
-          "nigeria"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/588ccb0e5089261588b8dca16b7be51ff3d722c5.mp3",
-      "spoken": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/ce9200d939d6a9454591eb0f2800aed581246b6d.mp3",
+      "spoken": "German police suspect Leverkusen explosion that killed eight was deliberate."
     },
     {
       "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
@@ -781,46 +635,144 @@
       "spoken": "Update. India’s coal mine disaster. Families clash with government over delays."
     },
     {
-      "title": "NGL Energy Partners Sells Crude Logistics Business",
-      "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
-      "snippet": "NGL Energy Partners said it had divested substantially all its crude oil logistics assets in four transactions that generated around $500 million in combined proceeds, including its 34.09 percent stake in the Grand Mesa Pipeline.",
-      "published_at": "2026-12-30T14:09:42+00:00",
+      "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+      "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+      "snippet": "Europe's jet fuel market is flashing signs of ample availability.",
+      "published_at": "2026-12-30T15:31:39+00:00",
       "type": "news",
       "source": "rigzone",
       "source_name": "Rigzone",
       "authority": 15,
       "tier": 2,
-      "has_magnitude": true,
+      "has_magnitude": false,
       "score": 40,
       "tags": [
-        "infrastructure",
+        "geopolitics",
         "oil_macro"
       ],
       "alert": "low",
       "nature": "",
       "why": {
         "authority": 10.9,
-        "themes": 9.4,
-        "geography": 0,
+        "themes": 14,
+        "geo_band": "secondary",
+        "geography": 10,
         "event_nature": 0,
         "urgency": 0,
-        "magnitude": 12,
+        "magnitude": 0,
         "speculative": 0,
-        "raw": 32.4,
-        "recency_multiplier": 0.97
+        "raw": 34.9,
+        "recency_multiplier": 0.91
       },
       "matched": {
-        "infrastructure": [
-          "pipeline"
+        "geopolitics": [
+          "war"
         ],
         "oil_macro": [
-          "crude"
+          "crack spread"
+        ],
+        "geography": [
+          "europe"
         ]
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 30,
-      "thread_started_at": "2026-12-16T20:00:00+00:00"
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/5d6d005bcf48319263cb26028153b2f6d90f69a6.mp3",
+      "spoken": "Europe Jet Fuel Crack Spread Back to Pre-War Levels."
+    },
+    {
+      "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+      "snippet": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily leve",
+      "published_at": "2026-12-30T15:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 40,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 9,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 34.7,
+        "recency_multiplier": 0.91
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrels"
+        ],
+        "geography": [
+          "nigeria"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/588ccb0e5089261588b8dca16b7be51ff3d722c5.mp3",
+      "spoken": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year."
+    },
+    {
+      "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+      "snippet": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns. The front-month price at the Dutch Title T",
+      "published_at": "2026-12-30T13:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 40,
+      "tags": [
+        "weather",
+        "lng"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 22,
+        "geo_band": "secondary",
+        "geography": 10,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 40.7,
+        "recency_multiplier": 0.78
+      },
+      "matched": {
+        "weather": [
+          "warmer",
+          "cold spell"
+        ],
+        "lng": [
+          "lng"
+        ],
+        "geography": [
+          "europe",
+          "european",
+          "dutch"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 3,
+      "thread_started_at": "2026-12-28T15:30:00+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4424236277d24623ef5db3a910e0a73e41aed6d8.mp3",
+      "spoken": "Update. Europe's Gas Prices Sink to Their Lowest Level Since August."
     },
     {
       "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
@@ -1240,49 +1192,46 @@
       "also_reported_by": []
     },
     {
-      "title": "US Petroleum Inventories See Major Growth As Year Ends",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-      "snippet": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to gove",
-      "published_at": "2026-12-30T15:56:00+00:00",
+      "title": "NGL Energy Partners Sells Crude Logistics Business",
+      "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+      "snippet": "NGL Energy Partners said it had divested substantially all its crude oil logistics assets in four transactions that generated around $500 million in combined proceeds, including its 34.09 percent stake in the Grand Mesa Pipeline.",
+      "published_at": "2026-12-30T14:09:42+00:00",
       "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
+      "source": "rigzone",
+      "source_name": "Rigzone",
+      "authority": 15,
       "tier": 2,
-      "has_magnitude": false,
+      "has_magnitude": true,
       "score": 35,
       "tags": [
-        "oil_macro",
-        "gas_storage"
+        "infrastructure",
+        "oil_macro"
       ],
       "alert": "low",
       "nature": "",
       "why": {
-        "authority": 8.8,
-        "themes": 13,
-        "geo_band": "tertiary",
-        "geography": 5,
+        "authority": 10.9,
+        "themes": 9.4,
+        "geography": 0,
         "event_nature": 0,
         "urgency": 0,
-        "magnitude": 0,
+        "magnitude": 12,
         "speculative": 0,
-        "raw": 26.8,
-        "recency_multiplier": 1
+        "raw": 32.4,
+        "recency_multiplier": 0.82
       },
       "matched": {
+        "infrastructure": [
+          "pipeline"
+        ],
         "oil_macro": [
-          "crude",
-          "barrels"
-        ],
-        "gas_storage": [
-          "inventories"
-        ],
-        "geography": [
-          "united states"
+          "crude"
         ]
       },
       "duplicate_count": 0,
-      "also_reported_by": []
+      "also_reported_by": [],
+      "update_count": 30,
+      "thread_started_at": "2026-12-16T20:00:00+00:00"
     },
     {
       "title": "Fire breaks out as fighter jets collide on US airport runway",
@@ -1361,8 +1310,8 @@
       },
       "duplicate_count": 0,
       "also_reported_by": [],
-      "update_count": 5,
-      "thread_started_at": "2026-12-16T16:30:00+00:00",
+      "update_count": 4,
+      "thread_started_at": "2026-12-18T08:44:43+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b286c986a5bc30258e7169adf377c381faab3d3c.mp3",
       "spoken": "Update. Fire engulfs retirement home in Brazil, killing more than a dozen residents."
     },
@@ -1483,6 +1432,87 @@
         "geopolitics": [
           "drone",
           "attack"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+      "snippet": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's third-largest field after Búzios and Tupi, reached 804,600 barrels a day on Monday, the state",
+      "published_at": "2026-12-30T17:30:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": true,
+      "score": 33,
+      "tags": [
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 4.5,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 12,
+        "speculative": 0,
+        "raw": 25.2,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "oil_macro": [
+          "barrels"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": []
+    },
+    {
+      "title": "US Petroleum Inventories See Major Growth As Year Ends",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+      "snippet": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to gove",
+      "published_at": "2026-12-30T15:56:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 33,
+      "tags": [
+        "oil_macro",
+        "gas_storage"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 13,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 26.8,
+        "recency_multiplier": 0.94
+      },
+      "matched": {
+        "oil_macro": [
+          "crude",
+          "barrels"
+        ],
+        "gas_storage": [
+          "inventories"
+        ],
+        "geography": [
+          "united states"
         ]
       },
       "duplicate_count": 0,
@@ -6286,6 +6316,67 @@
       "spoken": "Update. Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day."
     },
     {
+      "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+      "snippet": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place. Five people, including a 14-year-ol",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 15,
+      "tags": [
+        "geopolitics",
+        "supply_disruption",
+        "infrastructure"
+      ],
+      "alert": "low",
+      "nature": "unplanned",
+      "why": {
+        "authority": 8.8,
+        "themes": 16.4,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 20,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 50.1,
+        "recency_multiplier": 0.88
+      },
+      "matched": {
+        "geopolitics": [
+          "war"
+        ],
+        "supply_disruption": [
+          "fire"
+        ],
+        "infrastructure": [
+          "grid"
+        ],
+        "geography": [
+          "russia",
+          "ukraine"
+        ],
+        "unplanned": [
+          "fire"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "superseded": true,
+      "superseded_by": {
+        "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+        "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+        "published_at": "2026-12-30T18:00:00+00:00"
+      },
+      "hidden": true,
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b957efd850c4cf8b161893ed2708561f7f7739a5.mp3",
+      "spoken": "Update. Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire."
+    },
+    {
       "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
       "snippet": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; ",
@@ -6296,7 +6387,7 @@
       "authority": 20,
       "tier": 2,
       "has_magnitude": false,
-      "score": 16,
+      "score": 14,
       "tags": [
         "geopolitics",
         "oil_macro"
@@ -6313,7 +6404,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 49.9,
-        "recency_multiplier": 0.96
+        "recency_multiplier": 0.81
       },
       "matched": {
         "geopolitics": [
@@ -6350,7 +6441,7 @@
       "authority": 12,
       "tier": 2,
       "has_magnitude": false,
-      "score": 11,
+      "score": 10,
       "tags": [
         "geopolitics"
       ],
@@ -6366,7 +6457,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 41.4,
-        "recency_multiplier": 0.68
+        "recency_multiplier": 0.57
       },
       "matched": {
         "geopolitics": [
@@ -6494,9 +6585,9 @@
       "spoken": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack.",
       "superseded": true,
       "superseded_by": {
-        "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
-        "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
-        "published_at": "2026-12-30T15:00:00+00:00"
+        "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+        "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+        "published_at": "2026-12-30T18:00:00+00:00"
       },
       "hidden": true
     },
@@ -13252,56 +13343,6 @@
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/4fd2d37de4e0cdff1aff55e29454e9fcf22f26fe.mp3",
       "spoken": "Update. Oman Pitches AI Investors Cheap Power Outside Hormuz."
-    },
-    {
-      "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-      "snippet": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
-      "published_at": "2026-12-16T18:22:32+00:00",
-      "type": "news",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "authority": 13,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 9.5,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 37.9,
-        "recency_multiplier": 0.67
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 6,
-      "thread_started_at": "2026-12-05T19:06:12+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/281c29c89b902a90455e35588211d1dc1729919a.mp3",
-      "spoken": "Update. UN Chief Guterres mourns two peacekeepers killed by Israeli fire.",
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-        "title": "Israeli forces fire stun grenades at Al Jazeera crew",
-        "published_at": "2026-12-18T13:27:16+00:00"
-      },
-      "hidden": true
     }
   ]
 }
