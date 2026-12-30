@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T11:13:56.699608+00:00",
+  "generated_at": "2026-12-30T11:18:46.707884+00:00",
   "item_count": 276,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 9
+    "high": 2,
+    "normal": 8
   },
   "superseded_count": 133,
   "sources": {
@@ -17,35 +17,35 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1028
+        "ms": 1498
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 283023
+        "ms": 253260
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 28163
+        "ms": 30082
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 295
+        "ms": 83
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 205
+        "ms": 285
       },
       {
         "id": "eia_today",
@@ -59,49 +59,49 @@
         "ok": true,
         "count": 34,
         "error": null,
-        "ms": 592
+        "ms": 627
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 82
+        "ms": 97
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 329
+        "ms": 318
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 73
+        "ms": 132
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 423
+        "ms": 269
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 179
+        "ms": 142
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 120
+        "ms": 169
       }
     ]
   },
@@ -158,36 +158,37 @@
       "spoken": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit."
     },
     {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, Lithuanian PP - G-9",
-      "url": "https://umm.nordpoolgroup.com/#/messages/d217a0ab-d0d5-4bdc-9cf6-0caa9efb97b6/2",
-      "snippet": "Published: 30.12.2026 09:50:14 Publisher: AB &#x201c;Ignitis gamyba&#x201c; Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Failure Remarks: Updated event stop time Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Una",
-      "published_at": "2026-12-30T08:50:14+00:00",
+      "title": "Unplanned, Unavailability of electricity facilities: Production, NL, EEMS 5",
+      "url": "https://umm.nordpoolgroup.com/#/messages/8e5c92a2-447f-4904-8971-4bd432344032/3",
+      "snippet": "Published: 30.12.2026 12:13:23 Publisher: Electrabel SA Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Overhaul Remarks: Unavailability update. This UMM contains multiple capacity values to reflect a situation of RampUp, RampDown or TestProfile; ",
+      "published_at": "2026-12-30T11:13:23+00:00",
       "type": "outage",
       "source": "nordpool_umm",
       "source_name": "Nord Pool REMIT UMM",
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 65,
+      "score": 70,
       "tags": [
         "supply_disruption"
       ],
-      "alert": "normal",
+      "alert": "high",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
-        "themes": 8.4,
+        "themes": 16.8,
         "geography": 0,
         "event_nature": 20,
         "urgency": 16,
         "magnitude": 0,
         "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.97
+        "raw": 74.7,
+        "recency_multiplier": 1
       },
       "matched": {
         "supply_disruption": [
-          "unplanned"
+          "unplanned",
+          "overhaul"
         ],
         "unplanned": [
           "unplanned",
@@ -197,11 +198,11 @@
           "unplanned"
         ]
       },
-      "duplicate_count": 2,
+      "duplicate_count": 3,
       "also_reported_by": [],
       "first_seen_at": "2026-12-29T19:23:58+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/18fb08a0e760851794fc94a03c510b470d006d93.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Lithuanian PP, G-9."
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/c341c4cf4e6265b9ae358983e481778d41c6e3db.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, NL, EEMS 5."
     },
     {
       "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
@@ -710,7 +711,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 40.8,
-        "recency_multiplier": 0.78
+        "recency_multiplier": 0.77
       },
       "matched": {
         "geopolitics": [
@@ -1390,7 +1391,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 27.1,
-        "recency_multiplier": 0.93
+        "recency_multiplier": 0.92
       },
       "matched": {
         "geopolitics": [
