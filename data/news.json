@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T20:42:21.752985+00:00",
+  "generated_at": "2026-12-31T21:33:18.870690+00:00",
   "item_count": 247,
   "alert_counts": {
     "critical": 0,
-    "high": 1,
-    "normal": 6
+    "high": 0,
+    "normal": 8
   },
-  "superseded_count": 115,
+  "superseded_count": 114,
   "sources": {
     "healthy": 12,
     "total": 13,
@@ -17,91 +17,91 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 943
+        "ms": 1351
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 302552
+        "ms": 272221
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 15385
+        "ms": 2719
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 148
+        "ms": 357
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 281
+        "ms": 299
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 196
+        "ms": 200
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 669
+        "ms": 710
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 177
+        "ms": 126
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 364
+        "ms": 577
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 94
+        "ms": 109
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 245
+        "ms": 422
       },
       {
         "id": "bbc_world",
         "ok": true,
-        "count": 34,
+        "count": 35,
         "error": null,
-        "ms": 98
+        "ms": 283
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 208
+        "ms": 150
       }
     ]
   },
@@ -117,13 +117,13 @@
       "authority": 30,
       "tier": 1,
       "has_magnitude": false,
-      "score": 67,
+      "score": 64,
       "tags": [
         "supply_disruption",
         "infrastructure",
         "regulation"
       ],
-      "alert": "high",
+      "alert": "normal",
       "nature": "unplanned",
       "why": {
         "authority": 21.9,
@@ -134,7 +134,7 @@
         "magnitude": 0,
         "speculative": 0,
         "raw": 72.5,
-        "recency_multiplier": 0.94
+        "recency_multiplier": 0.88
       },
       "matched": {
         "supply_disruption": [
@@ -411,6 +411,46 @@
       "spoken": "Update. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast."
     },
     {
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "snippet": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "published_at": "2026-12-31T20:34:16+00:00",
+      "type": "news",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "authority": 13,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 44,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "normal",
+      "nature": "",
+      "why": {
+        "authority": 9.5,
+        "themes": 26.9,
+        "geography": 0,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 36.4,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "geopolitics": [
+          "drone",
+          "offensive",
+          "attack"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/b87586cefccdabb6d32e3dc50b35a8b137ab6fe7.mp3",
+      "spoken": "Colombian president warns of ‘intensified offensive’ after new drone attack."
+    },
+    {
       "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
       "snippet": "Australia faces power outage risks in some parts as extreme heat and dangerous winds have created catastrophic fire danger conditions, authorities and power distribution companies have warned. SA Power Networks, the electricity distributor in Southern Australia, has warned that it might need to disc",
@@ -554,58 +594,6 @@
       "spoken": "Update. India’s coal mine disaster. Families clash with government over delays."
     },
     {
-      "title": "Oil’s War Premium Returns With a Vengeance",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
-      "snippet": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy faci",
-      "published_at": "2026-12-31T11:12:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 40,
-      "tags": [
-        "geopolitics",
-        "lng",
-        "oil_macro"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 8.8,
-        "themes": 31.5,
-        "geo_band": "chokepoint",
-        "geography": 16,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 56.3,
-        "recency_multiplier": 0.56
-      },
-      "matched": {
-        "geopolitics": [
-          "war",
-          "strait of hormuz"
-        ],
-        "lng": [
-          "tanker"
-        ],
-        "oil_macro": [
-          "crude"
-        ],
-        "geography": [
-          "strait of hormuz",
-          "hormuz"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7a4a23063dbd0316eb9009bac5175ded5d86ab69.mp3",
-      "spoken": "Oil’s War Premium Returns With a Vengeance."
-    },
-    {
       "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
       "snippet": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
@@ -706,6 +694,58 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/9a9cfbdc9fb402e538b82d22a6fe7b71ae795473.mp3",
       "spoken": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers."
+    },
+    {
+      "title": "Oil’s War Premium Returns With a Vengeance",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+      "snippet": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy faci",
+      "published_at": "2026-12-31T11:12:00+00:00",
+      "type": "news",
+      "source": "oilprice",
+      "source_name": "OilPrice.com",
+      "authority": 12,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 38,
+      "tags": [
+        "geopolitics",
+        "lng",
+        "oil_macro"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 8.8,
+        "themes": 31.5,
+        "geo_band": "chokepoint",
+        "geography": 16,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 56.3,
+        "recency_multiplier": 0.53
+      },
+      "matched": {
+        "geopolitics": [
+          "war",
+          "strait of hormuz"
+        ],
+        "lng": [
+          "tanker"
+        ],
+        "oil_macro": [
+          "crude"
+        ],
+        "geography": [
+          "strait of hormuz",
+          "hormuz"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7a4a23063dbd0316eb9009bac5175ded5d86ab69.mp3",
+      "spoken": "Oil’s War Premium Returns With a Vengeance."
     },
     {
       "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
@@ -12009,58 +12049,6 @@
       "hidden": true,
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/3b7adc77c943949f33ff23a5eaf95e5a347f8fd7.mp3",
       "spoken": "Update. Iran war live. Eight oil tankers hit in Hormuz in record single-day toll."
-    },
-    {
-      "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
-      "url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
-      "snippet": "Coal was once called “king,” but today most energy market observers declare it “dead.” While true by popular consensus, that statement is in fact wrong. The fossil fuel once supplied over half of global primary energy, far above its modern share, though in absolute electricity terms, total coal-fire",
-      "published_at": "2026-12-17T21:00:00+00:00",
-      "type": "news",
-      "source": "oilprice",
-      "source_name": "OilPrice.com",
-      "authority": 12,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 0,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "low",
-      "nature": "unplanned",
-      "why": {
-        "authority": 8.8,
-        "themes": 8.4,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 20,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 42.2,
-        "recency_multiplier": 0.52
-      },
-      "matched": {
-        "supply_disruption": [
-          "fire"
-        ],
-        "geography": [
-          "asia"
-        ],
-        "unplanned": [
-          "fire"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "superseded": true,
-      "superseded_by": {
-        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-        "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-        "published_at": "2026-12-23T21:00:00+00:00"
-      },
-      "hidden": true,
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/eb2f2ec6d72df83827d6dbf8f69275333c497092.mp3",
-      "spoken": "Asia Set to Drive Coal Consumption to Record High in 2027."
     }
   ]
 }
