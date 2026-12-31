@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T16:12:25.582207+00:00",
+  "generated_at": "2026-12-31T16:17:55.030296+00:00",
   "item_count": 254,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 8
+    "high": 1,
+    "normal": 7
   },
   "superseded_count": 119,
   "sources": {
@@ -17,95 +17,149 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1017
+        "ms": 1304
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 231099
+        "ms": 223432
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 18763
+        "ms": 54381
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 213
+        "ms": 318
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 301
+        "ms": 365
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 181
+        "ms": 239
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 634
+        "ms": 691
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 69
+        "ms": 229
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 355
+        "ms": 365
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 86
+        "ms": 103
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 342
+        "ms": 260
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 33,
         "error": null,
-        "ms": 195
+        "ms": 99
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 134
+        "ms": 146
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Aghada - GU_400183 (AT14)",
+      "url": "https://umm.nordpoolgroup.com/#/messages/188e0d62-1f56-4f90-a3e4-960236c1e72a/1",
+      "snippet": "Published: 31.12.2026 17:08:19 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Network switch issue Remarks: Network switch issue Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Cap",
+      "published_at": "2026-12-31T16:08:19+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 69,
+      "tags": [
+        "supply_disruption",
+        "infrastructure",
+        "regulation"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 14.6,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 72.5,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "infrastructure": [
+          "network"
+        ],
+        "regulation": [
+          "cap"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 4,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-30T22:16:32+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/2a718db6db8c8e4cc24fa3a82fcb2fa2005c52ef.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Aghada, GU_400183, AT14."
+    },
     {
       "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
@@ -158,56 +212,6 @@
       "thread_started_at": "2026-12-17T16:28:01+00:00",
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/bdfc6f5e807ee2b7395f554a7eba28ace9ae0582.mp3",
       "spoken": "Update. Iran war live. More tankers catch fire after hitting Strait of Hormuz mines."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Aghada - GU_400182 (AT12)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/c353456f-c072-483d-8cd3-bfa324158deb/1",
-      "snippet": "Published: 31.12.2026 08:02:50 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Fire Safety Fault Remarks: Fire Safety Fault Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity ",
-      "published_at": "2026-12-31T07:02:50+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 54,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 25.2,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 83.1,
-        "recency_multiplier": 0.58
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned",
-          "fault",
-          "fire"
-        ],
-        "unplanned": [
-          "unplanned",
-          "fault",
-          "failure",
-          "fire"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 3,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-30T22:16:32+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/07fb05099a7e8a2a76845ebc01ee053216c06121.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Aghada, GU_400182, AT12."
     },
     {
       "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
@@ -1495,7 +1499,7 @@
         "magnitude": 0,
         "speculative": -12,
         "raw": 30.7,
-        "recency_multiplier": 0.76
+        "recency_multiplier": 0.75
       },
       "matched": {
         "geopolitics": [
