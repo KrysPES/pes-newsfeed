@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T07:54:13.530048+00:00",
+  "generated_at": "2027-01-01T07:58:49.272623+00:00",
   "item_count": 244,
   "alert_counts": {
     "critical": 0,
-    "high": 0,
-    "normal": 8
+    "high": 1,
+    "normal": 7
   },
   "superseded_count": 113,
   "sources": {
@@ -17,95 +17,141 @@
         "ok": true,
         "count": 80,
         "error": null,
-        "ms": 1578
+        "ms": 1315
       },
       {
         "id": "entsoe_outages",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 186906
+        "ms": 146885
       },
       {
         "id": "gie_agsi",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 10367
+        "ms": 24974
       },
       {
         "id": "ofgem",
         "ok": true,
         "count": 0,
         "error": null,
-        "ms": 118
+        "ms": 556
       },
       {
         "id": "ec_energy",
         "ok": true,
         "count": 30,
         "error": null,
-        "ms": 318
+        "ms": 295
       },
       {
         "id": "eia_today",
         "ok": true,
         "count": 23,
         "error": null,
-        "ms": 362
+        "ms": 142
       },
       {
         "id": "world_nuclear_news",
         "ok": true,
         "count": 27,
         "error": null,
-        "ms": 951
+        "ms": 1142
       },
       {
         "id": "offshore_energy",
         "ok": false,
         "count": 0,
         "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.offshore-energy.biz/feed/",
-        "ms": 97
+        "ms": 134
       },
       {
         "id": "lng_prime",
         "ok": true,
         "count": 10,
         "error": null,
-        "ms": 361
+        "ms": 815
       },
       {
         "id": "rigzone",
         "ok": true,
         "count": 20,
         "error": null,
-        "ms": 267
+        "ms": 280
       },
       {
         "id": "oilprice",
         "ok": true,
         "count": 15,
         "error": null,
-        "ms": 661
+        "ms": 498
       },
       {
         "id": "bbc_world",
         "ok": true,
         "count": 37,
         "error": null,
-        "ms": 145
+        "ms": 673
       },
       {
         "id": "aljazeera",
         "ok": true,
         "count": 25,
         "error": null,
-        "ms": 149
+        "ms": 138
       }
     ]
   },
   "items": [
+    {
+      "title": "Unplanned, Unavailability of electricity facilities: Production, LT, ORLEN LT Power Plant - TG-1",
+      "url": "https://umm.nordpoolgroup.com/#/messages/544dd606-1e68-4c9c-b7cf-0a0c4ac97ac9/1",
+      "snippet": "Published: 01.01.2027 08:52:27 Publisher: AB ORLEN Lietuva Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: T-1 turbine failure Production Units Unit Name Unit EIC Area Installed Capacity Available Capacity Unavailable Capacity Fuel Type Power Feed",
+      "published_at": "2027-01-01T07:52:27+00:00",
+      "type": "outage",
+      "source": "nordpool_umm",
+      "source_name": "Nord Pool REMIT UMM",
+      "authority": 30,
+      "tier": 1,
+      "has_magnitude": false,
+      "score": 66,
+      "tags": [
+        "supply_disruption"
+      ],
+      "alert": "high",
+      "nature": "unplanned",
+      "why": {
+        "authority": 21.9,
+        "themes": 8.4,
+        "geography": 0,
+        "event_nature": 20,
+        "urgency": 16,
+        "magnitude": 0,
+        "speculative": 0,
+        "raw": 66.3,
+        "recency_multiplier": 1
+      },
+      "matched": {
+        "supply_disruption": [
+          "unplanned"
+        ],
+        "unplanned": [
+          "unplanned",
+          "failure"
+        ],
+        "urgency": [
+          "unplanned"
+        ]
+      },
+      "duplicate_count": 3,
+      "also_reported_by": [],
+      "first_seen_at": "2026-12-31T17:55:50+00:00",
+      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/7cac23db1d6622f2b5bde67535d9c13e4575058c.mp3",
+      "spoken": "Unplanned, Unavailability of electricity facilities. Production, LT, Orlen LT Power Plant, TG-1."
+    },
     {
       "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
@@ -309,52 +355,6 @@
       "also_reported_by": [],
       "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/45892d0d7388fb0e97419d6e7bd435b6cfd81db8.mp3",
       "spoken": "European Gas Prices Crash 5 percent On Record L N G Influx."
-    },
-    {
-      "title": "Unplanned, Unavailability of electricity facilities: Production, IE, Poolbeg - GU_400324 (PBA)",
-      "url": "https://umm.nordpoolgroup.com/#/messages/53fb026d-d064-47b6-b146-65a516fb1d35/6",
-      "snippet": "Published: 31.12.2026 23:41:30 Publisher: ESB Trading Status: Active Type of Unavailability: Unplanned Reason Code: Failure Reason for the Unavailability: Unit is available in Open Cycle only . Remarks: Unit is available in Open Cycle only Production Units Unit Name Unit EIC Area Installed Capacity ",
-      "published_at": "2026-12-31T22:41:30+00:00",
-      "type": "outage",
-      "source": "nordpool_umm",
-      "source_name": "Nord Pool REMIT UMM",
-      "authority": 30,
-      "tier": 1,
-      "has_magnitude": false,
-      "score": 46,
-      "tags": [
-        "supply_disruption"
-      ],
-      "alert": "normal",
-      "nature": "unplanned",
-      "why": {
-        "authority": 21.9,
-        "themes": 8.4,
-        "geography": 0,
-        "event_nature": 20,
-        "urgency": 16,
-        "magnitude": 0,
-        "speculative": 0,
-        "raw": 66.3,
-        "recency_multiplier": 0.57
-      },
-      "matched": {
-        "supply_disruption": [
-          "unplanned"
-        ],
-        "unplanned": [
-          "unplanned",
-          "failure"
-        ],
-        "urgency": [
-          "unplanned"
-        ]
-      },
-      "duplicate_count": 2,
-      "also_reported_by": [],
-      "first_seen_at": "2026-12-31T17:55:50+00:00",
-      "audio_url": "https://kimeobcaeuhnhxxwygxh.supabase.co/storage/v1/object/public/squawk-audio/546401fee69abb626933c9743ae7f9a296b01e50.mp3",
-      "spoken": "Unplanned, Unavailability of electricity facilities. Production, IE, Poolbeg, GU_400324, PBA."
     },
     {
       "title": "Probe into Beirut blast arrests former military officials",
@@ -965,53 +965,6 @@
       "spoken": "PV Gas seeks fresh spot L N G cargo."
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published_at": "2027-01-01T04:10:27+00:00",
-      "type": "news",
-      "source": "bbc_world",
-      "source_name": "BBC World",
-      "authority": 14,
-      "tier": 2,
-      "has_magnitude": false,
-      "score": 35,
-      "tags": [
-        "geopolitics"
-      ],
-      "alert": "low",
-      "nature": "",
-      "why": {
-        "authority": 10.2,
-        "themes": 26.9,
-        "geo_band": "tertiary",
-        "geography": 5,
-        "event_nature": 0,
-        "urgency": 0,
-        "magnitude": 0,
-        "speculative": -12,
-        "raw": 30.1,
-        "recency_multiplier": 0.88
-      },
-      "matched": {
-        "geopolitics": [
-          "escalation",
-          "war",
-          "tariffs"
-        ],
-        "geography": [
-          "china"
-        ],
-        "speculative": [
-          "could"
-        ]
-      },
-      "duplicate_count": 0,
-      "also_reported_by": [],
-      "update_count": 9,
-      "thread_started_at": "2026-12-28T00:17:14+00:00"
-    },
-    {
       "title": "Fire breaks out as fighter jets collide on US airport runway",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
       "snippet": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona.",
@@ -1136,6 +1089,53 @@
       },
       "duplicate_count": 10,
       "also_reported_by": []
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published_at": "2027-01-01T04:10:27+00:00",
+      "type": "news",
+      "source": "bbc_world",
+      "source_name": "BBC World",
+      "authority": 14,
+      "tier": 2,
+      "has_magnitude": false,
+      "score": 34,
+      "tags": [
+        "geopolitics"
+      ],
+      "alert": "low",
+      "nature": "",
+      "why": {
+        "authority": 10.2,
+        "themes": 26.9,
+        "geo_band": "tertiary",
+        "geography": 5,
+        "event_nature": 0,
+        "urgency": 0,
+        "magnitude": 0,
+        "speculative": -12,
+        "raw": 30.1,
+        "recency_multiplier": 0.87
+      },
+      "matched": {
+        "geopolitics": [
+          "escalation",
+          "war",
+          "tariffs"
+        ],
+        "geography": [
+          "china"
+        ],
+        "speculative": [
+          "could"
+        ]
+      },
+      "duplicate_count": 0,
+      "also_reported_by": [],
+      "update_count": 9,
+      "thread_started_at": "2026-12-28T00:17:14+00:00"
     },
     {
       "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
